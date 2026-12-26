@@ -520,3 +520,9 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 .intro p + p{margin-top:14px}
 figcaption{max-width:30em}
 @media (max-width:679px){.foot .kol a[href="mailto:info@nordic-marine.dk"]{white-space:nowrap;font-size:15px}}
+
+/* front page: before the repair, words left and the firm's own photo right */
+.faar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:40px clamp(40px,8vw,130px);align-items:center}
+.faar p{margin-top:24px;max-width:34em}
+.faar .go{margin-top:20px}
+@media (max-width:900px){.faar .wrap{grid-template-columns:minmax(0,1fr)}.faar figure{max-width:430px}}
