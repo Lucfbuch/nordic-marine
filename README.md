@@ -2,7 +2,7 @@
 
 Ren HTML uden byggetrin. Se siden lokalt med `python3 -m http.server` og åbn http://localhost:8000.
 
-- `index.html`: forsiden. `?start=1` til `?start=4` viser fire åbninger. Nummer 3 (film i fuld skærm) er standard.
+- `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
 - `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
 - `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.

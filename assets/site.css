@@ -475,3 +475,4 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
   [data-start="4"] #main > .clients{order:2;border-bottom:0}
   [data-start="4"] .scene{order:3}
 }
+.valg a{padding:0 14px}

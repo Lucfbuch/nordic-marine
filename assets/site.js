@@ -7,12 +7,12 @@
       saver=!!(navigator.connection&&navigator.connection.saveData),
       paused=still.matches||saver, films=[];
 
-  /* Four openings to choose between, shown with ?start=1 to 4. Number 3 is the standard. */
+  /* Two openings to choose between: 3 is the film in full screen (standard), 1 has the film to the right (?start=1) */
   var nr=root.getAttribute('data-start'), film=['dock','windsea','fjord','bow'][nr-1], scene=document.querySelector('.scene');
   if(scene){scene.querySelector('video').dataset.film=film;scene.querySelector('img').dataset.still=film}
   if(scene&&/[?&]start=/.test(location.search)){
     var bar=document.createElement('nav');bar.className='valg';bar.setAttribute('aria-label','Opening');bar.innerHTML='Opening ';
-    [1,2,3,4].forEach(function(n){var l=document.createElement('a');l.textContent=n;l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
+    [3,1].forEach(function(n){var l=document.createElement('a');l.textContent=n==3?'Full film':'Film to the right';l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
     document.body.appendChild(bar);
   }
 
