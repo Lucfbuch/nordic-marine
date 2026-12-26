@@ -1,12 +1,12 @@
 # Bruges, hvis siden lægges på det nuværende webhotel (LiteSpeed/Apache). GitHub Pages læser ikke filen.
 # Sender de gamle adresser videre, så placeringer og links i Google følger med.
-RedirectMatch 301 ^/insurance-claims/?$ /insurers.html
-RedirectMatch 301 ^/marine-services/?$ /services.html
-RedirectMatch 301 ^/land-based-services/?$ /wind-and-power.html
-RedirectMatch 301 ^/about-us/?$ /about.html
-RedirectMatch 301 ^/meet-the-team/?$ /about.html
-RedirectMatch 301 ^/privacy-policy/?$ /privacy.html
-RedirectMatch 301 ^/cookie-policy/?$ /privacy.html
+Redirect 301 /insurance-claims /insurers.html
+Redirect 301 /marine-services /services.html
+Redirect 301 /land-based-services /wind-and-power.html
+Redirect 301 /about-us /about.html
+Redirect 301 /meet-the-team /about.html
+Redirect 301 /privacy-policy /privacy.html
+Redirect 301 /cookie-policy /privacy.html
 RedirectMatch 301 ^/services/?$ /services.html
 RedirectMatch 301 ^/contact/?$ /contact.html
 # Tomme skabelonsider uden indhold
