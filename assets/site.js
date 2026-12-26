@@ -1,0 +1,124 @@
+(function(){
+  var root=document.documentElement, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
+
+  /* Films. One plays at a time: the one that fills most of the screen. */
+  var small=matchMedia('(max-width: 760px)').matches,
+      still=matchMedia('(prefers-reduced-motion: reduce)'),
+      saver=!!(navigator.connection&&navigator.connection.saveData),
+      paused=still.matches||saver, films=[];
+
+  /* Four openings to choose between, shown with ?start=1 to 4 */
+  var nr=root.getAttribute('data-start'), film=['dock','windsea','fjord','bow'][nr-1], scene=document.querySelector('.scene');
+  if(scene){scene.querySelector('video').dataset.film=film;scene.querySelector('img').dataset.still=film}
+  if(scene&&/[?&]start=/.test(location.search)){
+    var bar=document.createElement('nav');bar.className='valg';bar.setAttribute('aria-label','Opening');bar.innerHTML='Opening ';
+    [1,2,3,4].forEach(function(n){var l=document.createElement('a');l.textContent=n;l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
+    document.body.appendChild(bar);
+  }
+
+  $$('video[data-film]').forEach(function(v){
+    var f={v:v,box:v.parentNode,panel:v.closest('.panel'),px:0};
+    v.muted=true;
+    v.addEventListener('playing',function(){v.classList.add('on')});
+    films.push(f);
+  });
+  /* Films and stills lie together in one file per screen size. Each part is fetched when it is needed. */
+  var size=small?'small':'large', parts={};
+  function part(name,type){
+    if(!parts[name]){
+      var p=FILM.pos[size][name];
+      parts[name]=fetch('assets/film/'+size+'.bin',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
+        if(!r.ok)throw new Error(r.status);
+        return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
+      }).then(function(b){return URL.createObjectURL(new Blob([b],{type:type}))});
+      parts[name].catch(function(){delete parts[name]});
+    }
+    return parts[name];
+  }
+  function load(f){
+    if(f.asked)return;
+    f.asked=true;
+    part(f.v.dataset.film,'video/mp4').then(function(u){f.v.src=u;sync()},function(){f.asked=false});
+  }
+  function picture(img){
+    var n=img.dataset.still;
+    if(FILM.still[n])img.src=FILM.still[n];
+    else part('s-'+n,'image/webp').then(function(u){img.src=u},function(){});
+  }
+  var near='IntersectionObserver' in window&&new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){near.unobserve(e.target);picture(e.target)}});
+  },{rootMargin:'900px 0px'});
+  $$('img[data-still]').forEach(function(i){if(!near||i.closest('.scene'))picture(i);else near.observe(i)});
+  function setPaused(p){
+    paused=p;
+    root.classList.toggle('paused',p);
+    $$('.pause span').forEach(function(s){s.textContent=p?'Play film':'Pause film'});
+  }
+  function sync(){
+    var best=null;
+    films.forEach(function(f){
+      if(f.panel&&!f.panel.classList.contains('open'))return;
+      if(f.px>60&&(!best||f.px>best.px))best=f;
+    });
+    films.forEach(function(f){
+      if(f===best&&!paused&&!document.hidden){
+        load(f);
+        if(!f.v.getAttribute('src'))return;
+        var p=f.v.play();
+        if(p)p.catch(function(e){if(e.name==='NotAllowedError'&&!paused){setPaused(true);sync()}});
+      }else if(!f.v.paused)f.v.pause();
+    });
+  }
+  if('IntersectionObserver' in window){
+    var steps=[];for(var i=0;i<=20;i++)steps.push(i/20);
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){films.forEach(function(f){
+        if((f.panel?f.panel.parentNode:f.box)===e.target)f.px=e.isIntersecting?e.intersectionRect.height:0;
+      })});
+      sync();
+    },{threshold:steps,rootMargin:"-70px 0px 0px 0px"});
+    films.forEach(function(f){io.observe(f.panel?f.panel.parentNode:f.box)});
+  }
+  $$('.pause').forEach(function(b){b.addEventListener('click',function(){setPaused(!paused);sync()})});
+  if(still.addEventListener)still.addEventListener('change',function(){setPaused(still.matches);sync()});
+  document.addEventListener('visibilitychange',sync);
+  setPaused(paused);
+
+  /* Panels. One is always open. */
+  var row=document.querySelector('.panels'), panels=$$('.panel'), wait;
+  function open(p){
+    clearTimeout(wait);
+    if(p.classList.contains('open'))return;
+    row.classList.add('moved');
+    panels.forEach(function(q){
+      q.classList.toggle('open',q===p);
+      q.querySelector('.name').setAttribute('aria-expanded',q===p);
+    });
+    sync();
+  }
+  panels.forEach(function(p){
+    var b=p.querySelector('.name'), f=films.filter(function(f){return f.panel===p})[0];
+    b.addEventListener('click',function(){if(p.classList.contains('open')&&row.dataset.ready!=='no')location.href=p.querySelector('.more').href;else{row.dataset.ready='no';open(p);setTimeout(function(){row.dataset.ready=''},400)}});
+    b.addEventListener('focus',function(){if(b.matches(':focus-visible'))open(p)});
+    p.addEventListener('pointerenter',function(e){
+      if(e.pointerType!=='mouse')return;
+      if(!paused)load(f);
+      clearTimeout(wait);wait=setTimeout(function(){open(p)},110);
+    });
+    p.addEventListener('pointerleave',function(){clearTimeout(wait)});
+  });
+
+  /* Empty places for client logos and cases are shown only on the address with ?draft */
+  if(/[?&]draft\b/.test(location.search)){
+    $$('[data-draft]').forEach(function(e){e.hidden=false});
+    $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
+  }
+
+  /* Phone menu */
+  var top=document.querySelector('.top'), menu=document.querySelector('.menu');
+  function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'Close':'Menu'}
+  menu.addEventListener('click',function(){show(!top.classList.contains('show'))});
+  $$('nav a',top).forEach(function(a){a.addEventListener('click',function(){show(false)})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('show')){show(false);menu.focus()}});
+  document.addEventListener('click',function(e){if(!top.contains(e.target))show(false)});
+})();
