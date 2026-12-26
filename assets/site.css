@@ -443,7 +443,7 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 .rul:hover ul,.paused .rul ul{animation-play-state:paused}
 @keyframes rul{to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.clients .rul{-webkit-mask:none;mask:none}.clients .rul ul{animation:none;flex:1;flex-wrap:wrap}}
-@media (min-width:901px){[data-start="1"] .start:has(+ .clients:not([hidden])){min-height:max(520px,calc(100svh - var(--head) - 149px))}}
+@media (min-width:901px){.start:has(+ .clients:not([hidden])){min-height:max(520px,calc(100svh - var(--head) - 149px))}}
 /* opening 2, and all phones: words, clients, film */
 [data-start="2"] #main{display:flex;flex-direction:column}
 [data-start="2"] #main > *{order:4}
@@ -464,3 +464,14 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
   .clients li{height:68px;padding:0 22px}
 }
 @media (min-width:901px){.valg{left:auto;right:16px;top:calc(var(--head) + 16px);bottom:auto;transform:none}}
+
+/* opening 3 and 4: the film fills the screen, clients follow right below */
+@media (max-width:900px){
+  [data-start="3"] .start:has(+ .clients:not([hidden])){min-height:calc(100svh - var(--head) - 150px)}
+  [data-start="4"] #main{display:flex;flex-direction:column}
+  [data-start="4"] #main > *{order:4}
+  [data-start="4"] #main > .start{display:contents}
+  [data-start="4"] .ord{order:1}
+  [data-start="4"] #main > .clients{order:2;border-bottom:0}
+  [data-start="4"] .scene{order:3}
+}
