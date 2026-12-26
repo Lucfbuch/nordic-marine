@@ -165,7 +165,6 @@ figure img{width:100%;height:auto;background:var(--mist)}
 .trust a{display:inline;padding:10px 0;font-weight:600}
 .clients{padding:44px 0 48px}
 .clients h2{font:600 18px/1.4 Franklin,"Libre Franklin",Arial,sans-serif}
-.clients ul{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:20px}
 .clients li{display:flex;align-items:center;justify-content:center;gap:12px;height:84px;color:#46546C;font-size:19px;line-height:1.1}
 .clients svg{flex:none}
 .clients .l-s{font:400 20px/1.1 Caslon,"Libre Caslon Text",Georgia,serif;font-variant-ligatures:none}
@@ -259,7 +258,6 @@ figure img{width:100%;height:auto;background:var(--mist)}
   .top nav a{min-height:54px;font-size:20px;border-bottom:1px solid var(--rule)}
   html:not(.js) .menu{display:none}
   .group{grid-template-columns:1fr}
-  .clients ul{grid-template-columns:repeat(3,minmax(0,1fr))}
   .cases .first{grid-template-columns:minmax(0,1fr);gap:26px}
   .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
@@ -324,8 +322,6 @@ figure img{width:100%;height:auto;background:var(--mist)}
   .foot ul{flex-direction:column}
   .cases .first,.cases .two{grid-template-columns:minmax(0,1fr)}
   .cases dl div{grid-template-columns:7.6rem minmax(0,1fr)}
-  .clients ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .clients li{height:68px;justify-content:flex-start}
   .trust ul{gap:22px 20px}
   .trust span{font-size:16px}
   .sub{margin-top:44px}
@@ -433,3 +429,38 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 .big{font-size:clamp(40px,4.8vw,80px)}
 .ord-stor p{font-size:clamp(29px,3.3vw,56px);line-height:1.26}
 @media (max-width:679px){.ord h1,[data-start] .ord h1{font-size:clamp(33px,9.4vw,46px)}.hoved h1{font-size:clamp(33px,9.4vw,46px)}}
+
+/* clients: a slow band right under the opening */
+.clients{padding:0;border-bottom:1px solid var(--rule)}
+.clients .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,4vw,70px);align-items:center;min-height:148px}
+.clients .ex{margin-top:4px;font-size:14px;line-height:1.4}
+.rul{display:flex;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 60px calc(100% - 60px),transparent);mask:linear-gradient(90deg,transparent,#000 60px calc(100% - 60px),transparent)}
+.clients .rul ul{display:flex;flex:none;margin:0}
+.clients li{height:84px;padding:0 clamp(24px,2.6vw,44px);font-size:21px;white-space:nowrap}
+.clients .l-s{font-size:23px}
+.clients .l-c{font-size:20px}
+.rul.kan ul{animation:rul var(--tid,40s) linear infinite}
+.rul:hover ul,.paused .rul ul{animation-play-state:paused}
+@keyframes rul{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.clients .rul{-webkit-mask:none;mask:none}.clients .rul ul{animation:none;flex:1;flex-wrap:wrap}}
+@media (min-width:901px){[data-start="1"] .start:has(+ .clients:not([hidden])){min-height:max(520px,calc(100svh - var(--head) - 149px))}}
+/* opening 2, and all phones: words, clients, film */
+[data-start="2"] #main{display:flex;flex-direction:column}
+[data-start="2"] #main > *{order:4}
+[data-start="2"] #main > .start{display:contents}
+[data-start="2"] .ord{order:1}
+[data-start="2"] #main > .clients{order:2;border-bottom:0}
+[data-start="2"] .scene{order:3}
+[data-start="2"] #main:has(.clients:not([hidden])) .ord{padding-bottom:clamp(36px,6vh,64px)}
+@media (max-width:900px){
+  [data-start="1"] #main{display:flex;flex-direction:column}
+  [data-start="1"] #main > *{order:4}
+  [data-start="1"] #main > .start{display:contents}
+  [data-start="1"] .ord{order:1}
+  [data-start="1"] #main > .clients{order:2;border-bottom:0}
+  [data-start="1"] .scene{order:3}
+  .clients .wrap{grid-template-columns:minmax(0,1fr);gap:4px;padding-top:20px;padding-bottom:10px;min-height:0}
+  .clients .rul{margin:0 calc(var(--edge)*-1)}
+  .clients li{height:68px;padding:0 22px}
+}
+@media (min-width:901px){.valg{left:auto;right:16px;top:calc(var(--head) + 16px);bottom:auto;transform:none}}

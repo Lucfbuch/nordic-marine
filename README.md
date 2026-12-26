@@ -2,7 +2,7 @@
 
 Ren HTML uden byggetrin. Se siden lokalt med `python3 -m http.server` og åbn http://localhost:8000.
 
-- `index.html`: forsiden. `?start=1` til `?start=4` viser fire åbninger.
+- `index.html`: forsiden. `?start=1` og `?start=2` viser to åbninger.
 - `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
 - `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.

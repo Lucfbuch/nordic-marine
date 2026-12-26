@@ -7,12 +7,12 @@
       saver=!!(navigator.connection&&navigator.connection.saveData),
       paused=still.matches||saver, films=[];
 
-  /* Four openings to choose between, shown with ?start=1 to 4 */
-  var nr=root.getAttribute('data-start'), film=['dock','windsea','fjord','bow'][nr-1], scene=document.querySelector('.scene');
+  /* Two openings to choose between, shown with ?start=1 and 2 */
+  var nr=root.getAttribute('data-start'), film=['dock','windsea'][nr-1], scene=document.querySelector('.scene');
   if(scene){scene.querySelector('video').dataset.film=film;scene.querySelector('img').dataset.still=film}
   if(scene&&/[?&]start=/.test(location.search)){
     var bar=document.createElement('nav');bar.className='valg';bar.setAttribute('aria-label','Opening');bar.innerHTML='Opening ';
-    [1,2,3,4].forEach(function(n){var l=document.createElement('a');l.textContent=n;l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
+    [1,2].forEach(function(n){var l=document.createElement('a');l.textContent=n;l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
     document.body.appendChild(bar);
   }
 
@@ -130,6 +130,15 @@
     $$('[data-draft]').forEach(function(e){e.hidden=false});
     $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
   }
+
+  /* Clients roll slowly. The list is repeated so the band never runs empty. */
+  $$('.rul').forEach(function(r){
+    var ul=r.querySelector('ul'), w=ul.scrollWidth;
+    if(!w||still.matches)return;
+    for(var n=Math.ceil(r.clientWidth/w);n>0;n--){var k=ul.cloneNode(true);k.setAttribute('aria-hidden','true');r.appendChild(k)}
+    r.style.setProperty('--tid',Math.round(w/32)+'s');
+    r.classList.add('kan');
+  });
 
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
