@@ -11,4 +11,13 @@ Ren HTML uden byggetrin. Se siden lokalt med `python3 -m http.server` og åbn ht
 - `assets/photo/`: firmaets egne billeder.
 - `assets/film/`: baggrundsfilm fra Adobe Stock, samlet i én fil til computer og én til telefon. De er licenseret til denne side og må ikke tages ud og bruges andre steder.
 - `assets/logo/`, `assets/fonts/`: logo og skrifter (Libre Caslon og Libre Franklin, OFL).
-- Siderne har `noindex`, så længe det er et udkast. Linjen fjernes ved lancering.
+- `sitemap.xml`, `robots.txt`: til Google og AI-søgning. Kommer der en ny side, skal den ind i `sitemap.xml`.
+- `.htaccess`: sender den gamle sides adresser videre til de nye. Virker kun på et webhotel med LiteSpeed eller Apache.
+
+## Ved lancering på nordic-marine.dk
+
+1. Fjern linjen `<meta name="robots" content="noindex">` på alle sider. Den holder siden ude af Google, så længe den er et udkast.
+2. Prøv de gamle adresser, fx `/insurance-claims/`, og se, at de fører til den rigtige nye side.
+3. Send `https://nordic-marine.dk/sitemap.xml` ind i Google Search Console og Bing Webmaster Tools.
+
+Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.dk. Ændres telefon, adresse eller medarbejdere, så ret det også i `application/ld+json` øverst i `index.html`.
