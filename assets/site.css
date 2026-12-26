@@ -476,3 +476,17 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
   [data-start="4"] .scene{order:3}
 }
 .valg a{padding:0 14px}
+
+/* header: larger logo so the line under the name is readable, and the 24-hour number */
+.top .tel small{font-weight:400;font-size:15px;margin-right:9px}
+@media (min-width:1180px){
+  :root{--head:88px}
+  .top .logo img{width:350px}
+}
+@media (min-width:901px) and (max-width:1179px){
+  .top{gap:22px}
+  .top nav{gap:20px;font-size:16px}
+  .top .logo img{width:300px}
+  .top .tel{font-size:16px}
+}
+@media (min-width:901px) and (max-width:1020px){.top .tel small{display:none}.top .logo img{width:280px}}
