@@ -96,16 +96,33 @@
     });
     sync();
   }
-  panels.forEach(function(p){
-    var b=p.querySelector('.name'), f=films.filter(function(f){return f.panel===p})[0];
-    b.addEventListener('click',function(){if(p.classList.contains('open')&&row.dataset.ready!=='no')location.href=p.querySelector('.more').href;else{row.dataset.ready='no';open(p);setTimeout(function(){row.dataset.ready=''},400)}});
-    b.addEventListener('focus',function(){if(b.matches(':focus-visible'))open(p)});
-    p.addEventListener('pointerenter',function(e){
+  /* A panel opens only when the mouse itself is moved and rests on it. Scrolling past changes nothing. */
+  var x=null, y=null, moved=0, scrolled=0, target=null, touch=false;
+  function rest(){clearTimeout(wait);target=null}
+  if(row){
+    addEventListener('scroll',function(){scrolled=Date.now();moved=0;row.classList.remove('aim');rest()},{passive:true});
+    document.addEventListener('pointerdown',function(e){touch=e.pointerType!=='mouse'},true);
+    document.addEventListener('pointermove',function(e){
       if(e.pointerType!=='mouse')return;
-      if(!paused)load(f);
-      clearTimeout(wait);wait=setTimeout(function(){open(p)},110);
+      if(x!==null&&Date.now()-scrolled>250)moved+=Math.abs(e.screenX-x)+Math.abs(e.screenY-y);
+      x=e.screenX;y=e.screenY;
+      var p=e.target.closest&&e.target.closest('.panel');
+      if(!p||e.target.closest('.pause')){rest();return}
+      if(moved<30)return;
+      row.classList.add('aim');
+      if(p!==target){rest();target=p;wait=setTimeout(function(){open(p)},200)}
     });
-    p.addEventListener('pointerleave',function(){clearTimeout(wait)});
+    row.addEventListener('pointerleave',rest);
+  }
+  panels.forEach(function(p){
+    var b=p.querySelector('.name'), wasOpen=false;
+    b.addEventListener('pointerdown',function(){wasOpen=p.classList.contains('open')});
+    b.addEventListener('click',function(e){
+      /* A mouse click goes to the page. A tap opens a closed panel first. */
+      if(e.detail===0?p.classList.contains('open'):(!touch||wasOpen))location.href=p.querySelector('.more').href;
+      else open(p);
+    });
+    b.addEventListener('focus',function(){if(b.matches(':focus-visible'))open(p)});
   });
 
   /* Empty places for client logos and cases are shown only on the address with ?draft */

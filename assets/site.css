@@ -94,7 +94,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .panel::before{background:rgba(11,31,63,.14);z-index:1}
 .panel::after{background:linear-gradient(to top,rgba(7,20,43,.88) 0,rgba(7,20,43,.66) 150px,rgba(7,20,43,.2) 250px,rgba(7,20,43,0) 320px);z-index:1}
 .panel.open::before{opacity:0}
-.panel:not(.open):hover::before{opacity:.4}
+.aim .panel:not(.open):hover::before{opacity:.4}
 .panel:not(.open)::after{opacity:.8}
 .panel .in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:0 clamp(16px,1.7vw,28px) clamp(18px,2.6vh,28px)}
 .name{display:block;width:100%;color:#fff;font-family:Caslon,"Libre Caslon Text",Georgia,serif;font-weight:700;font-variant-ligatures:none;font-size:clamp(17px,1.4vw,23px);line-height:1.2}
