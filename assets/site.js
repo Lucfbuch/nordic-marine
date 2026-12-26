@@ -140,6 +140,22 @@
     r.classList.add('kan');
   });
 
+  /* A way round the mail program: copy the address and the checklist */
+  $$('.kopi').forEach(function(b){
+    b.addEventListener('click',function(){
+      var l=b.closest('section').querySelector('a[href^="mailto:"][href*="body="]'), t={}, ok=b.parentNode.querySelector('.kopi-ok');
+      l.getAttribute('href').split('?')[1].split('&').forEach(function(p){var i=p.indexOf('=');t[p.slice(0,i)]=decodeURIComponent(p.slice(i+1))});
+      var text='info@nordic-marine.dk\n\n'+t.subject+'\n\n'+t.body.replace(/\r\n/g,'\n')+'\n';
+      function done(){ok.textContent='Copied';setTimeout(function(){ok.textContent=''},4000)}
+      function old(){
+        var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
+        try{if(document.execCommand('copy'))done()}catch(e){}
+        document.body.removeChild(a);
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(done,old);else old();
+    });
+  });
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'Close':'Menu'}
