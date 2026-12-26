@@ -490,3 +490,5 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
   .top .tel{font-size:16px}
 }
 @media (min-width:901px) and (max-width:1020px){.top .tel small{display:none}.top .logo img{width:280px}}
+.by{padding-top:0}
+.by .rows dt{white-space:nowrap}
