@@ -4,7 +4,7 @@ Ren HTML uden byggetrin. Se siden lokalt med `python3 -m http.server` og åbn ht
 
 - `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
 - `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
-- `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`: resten af siderne.
+- `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
 - Søg efter `UDKAST` for logopladser og cases, der skal udfyldes af firmaet. De vises kun med `?draft` i adressen.
 - `assets/site.css` og `assets/site.js`: fælles udseende og funktion.
