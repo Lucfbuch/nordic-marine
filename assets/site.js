@@ -120,7 +120,7 @@
       if(!p||e.target.closest('.pause')){rest();return}
       if(moved<30)return;
       row.classList.add('aim');
-      if(p!==target){rest();target=p;wait=setTimeout(function(){open(p)},200)}
+      if(p!==target){rest();target=p;wait=setTimeout(function(){open(p)},120)}
     });
     row.addEventListener('pointerleave',rest);
   }
@@ -174,9 +174,21 @@
       e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch')vis(d)});
       e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
-      e.addEventListener('click',function(){
-        if(finger)vis(svg&&nu===d?'':d);
-        else if(svg)t.querySelector('li[data-d="'+d+'"] a').click();
+      /* the hand shows only on parts that lead to a page */
+      if(svg&&t.querySelector('li[data-d="'+d+'"] a'))e.classList.add('gaar');
+      e.addEventListener('click',function(ev){
+        if(finger&&!svg&&!ev.target.closest('a')){
+          /* phone: the drawing is brought back into view before the part is drawn up */
+          var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=b.top<over;
+          if(vent){vis('');scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
+          setTimeout(function(){vis(d)},vent&&!still.matches?450:0);
+        }
+        else if(finger)vis(svg&&nu===d?'':d);
+        else if(svg){var l=t.querySelector('li[data-d="'+d+'"] a');if(l)l.click();else vis(d)}
+        /* phone: the text under a wide drawing brings its part into view */
+        var rul=t.querySelector('.rul'), m=t.querySelector('.mark[data-d="'+d+'"]');
+        if(finger&&!svg&&rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
+          rul.scrollTo({left:rul.scrollLeft+k.left+k.width/2-r.left-r.width/2,behavior:still.matches?'auto':'smooth'})}
       });
       if(!svg){e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')})}
     });
