@@ -13,7 +13,7 @@
   --ease:cubic-bezier(.3,.05,.1,1); --move:.75s;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--head)}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--over)}
 body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 Franklin,"Libre Franklin",Arial,sans-serif}
 h1,h2,h3,.serif{font-family:Caslon,"Libre Caslon Text",Georgia,serif;font-weight:700;font-variant-ligatures:none;color:var(--navy);line-height:1.12;margin:0;text-wrap:balance}
 p{margin:0;text-wrap:pretty}
@@ -47,7 +47,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .moerk{display:none}
 
 /* opening */
-.start{position:relative;display:flex;align-items:center;min-height:calc(100vh - var(--head));min-height:calc(100svh - var(--head));background:#fff}
+.start{position:relative;display:flex;align-items:center;min-height:calc(100vh - var(--over));min-height:calc(100svh - var(--over));background:#fff}
 .scene{position:absolute;inset:0;overflow:hidden;background:#DDE2E0}
 .ord{position:relative;z-index:2;padding:clamp(40px,8vh,96px) var(--edge)}
 .ord h1{font-size:clamp(34px,3.5vw,60px);line-height:1.14;letter-spacing:-.006em;max-width:12.6em}
@@ -443,7 +443,7 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 .rul:hover ul,.paused .rul ul{animation-play-state:paused}
 @keyframes rul{to{transform:translateX(-100%)}}
 @media (prefers-reduced-motion:reduce){.clients .rul{-webkit-mask:none;mask:none}.clients .rul ul{animation:none;flex:1;flex-wrap:wrap}}
-@media (min-width:901px){.start:has(+ .clients:not([hidden])){min-height:max(520px,calc(100svh - var(--head) - 149px))}}
+@media (min-width:901px){.start:has(+ .clients:not([hidden])){min-height:max(520px,calc(100svh - var(--over) - 149px))}}
 /* opening 2, and all phones: words, clients, film */
 [data-start="2"] #main{display:flex;flex-direction:column}
 [data-start="2"] #main > *{order:4}
@@ -463,11 +463,11 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
   .clients .rul{margin:0 calc(var(--edge)*-1)}
   .clients li{height:68px;padding:0 22px}
 }
-@media (min-width:901px){.valg{left:auto;right:16px;top:calc(var(--head) + 16px);bottom:auto;transform:none}}
+@media (min-width:901px){.valg{left:auto;right:16px;top:calc(var(--over) + 16px);bottom:auto;transform:none}}
 
 /* opening 3 and 4: the film fills the screen, clients follow right below */
 @media (max-width:900px){
-  [data-start="3"] .start:has(+ .clients:not([hidden])){min-height:calc(100svh - var(--head) - 150px)}
+  [data-start="3"] .start:has(+ .clients:not([hidden])){min-height:calc(100svh - var(--over) - 150px)}
   [data-start="4"] #main{display:flex;flex-direction:column}
   [data-start="4"] #main > *{order:4}
   [data-start="4"] #main > .start{display:contents}
@@ -796,53 +796,6 @@ nav.andre a::after{content:none}
 }
 
 @media (min-width:1240px) and (max-width:1359px){.top{gap:26px}.top nav{gap:24px}}
-@media (max-width:1239px){[data-top="4"] .top .tel .x{display:none}}
-@media (min-width:901px) and (max-width:1010px){[data-top="4"] .top nav{gap:13px}}
-/* VALG: five whole headers, on the address with ?top=1 to 5. 1 is the standard above. Texts are set in site.js */
-[data-top] .top nav .sprog{white-space:nowrap}
-@media (min-width:901px){
-  [data-top="2"] .top nav .sprog::before,[data-top="3"] .top nav .sprog::before,[data-top="4"] .top nav .sprog::before{content:none}
-  [data-top="2"] .top nav .sprog b{font-weight:600}
-  [data-top="2"] .top nav .sprog i{font-style:normal;opacity:.5;margin:0 1px}
-  [data-top="2"] .top nav .sprog u{text-underline-offset:.3em;text-decoration-thickness:1px}
-  [data-top="3"] .top nav .sprog{min-height:30px;align-self:center;padding:0 9px;border:1px solid currentColor;border-radius:2px;font-size:14px;font-weight:600;letter-spacing:.04em}
-  [data-top="4"] .top nav .sprog{gap:0;font-size:14px;font-weight:600;letter-spacing:.04em}
-  [data-top="4"] .top nav .sprog b,[data-top="4"] .top nav .sprog u{display:inline-flex;align-items:center;height:30px;padding:0 9px;border:1px solid currentColor;text-decoration:none;font-weight:600}
-  [data-top="4"] .top nav .sprog b{background:var(--navy);color:#fff;border-color:var(--navy)}
-  [data-start="3"][data-top="4"] .top nav .sprog b{background:#fff;color:var(--navy);border-color:#fff}
-  [data-top="4"] .top nav .sprog u{border-left:0}
-  [data-top="5"] .top nav .sprog{display:none}
-}
-[data-top="2"] .top .tel{background:#AD121E;border-color:#AD121E;color:#fff;font-weight:600}
-[data-top="2"] .top .tel:hover{background:#8E0E18;border-color:#8E0E18}
-[data-top="3"] .top .tel{border:0;padding:0;background:none}
-[data-top="3"] .top .tel .l,[data-top="3"] .top .tel .s{flex-direction:column;align-items:flex-end;line-height:1.15}
-[data-top="3"] .top .tel small{margin:0 0 3px;font:600 11.5px/1.2 Franklin,"Libre Franklin",Arial,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:#AD121E}
-[data-start="3"][data-top="3"] .top .tel small{color:#fff;opacity:.78}
-[data-top="3"] .top .tel b{font-weight:600;font-size:19px}
-[data-top="3"] .top .tel:hover b{text-decoration:underline;text-underline-offset:.2em}
-@media (min-width:680px){[data-top="3"] .top .tel .l{display:flex}}
-@media (max-width:679px){[data-top="3"] .top .tel .s{display:flex}[data-top="3"] .top .tel b{font-size:16px;text-decoration:underline;text-underline-offset:.2em}[data-top="3"] .top .tel small{font-size:10.5px}}
-[data-top="4"] .top .tel .prik{display:inline-block;width:8px;height:8px;border-radius:50%;background:#E23B45;margin-right:10px;vertical-align:.08em}
-[data-top="4"] .top .tel .l{display:inline-grid;grid-template-columns:auto auto;align-items:center}
-[data-top="4"] .top .tel .a,[data-top="4"] .top .tel .b{grid-column:2;grid-row:1}
-[data-top="4"] .top .tel .b{visibility:hidden;text-align:center;font-weight:600}
-[data-top="4"] .top .tel:hover .a,[data-top="4"] .top .tel:focus-visible .a{visibility:hidden}
-[data-top="4"] .top .tel:hover .b,[data-top="4"] .top .tel:focus-visible .b{visibility:visible}
-@media (max-width:679px){[data-top="4"] .top .tel .l{display:none}}
-[data-top="5"] .top .tel{display:none}
-[data-top="5"] .top{top:36px}
-.haste{position:sticky;top:0;z-index:21;display:flex;align-items:center;justify-content:space-between;gap:16px;height:36px;padding:0 var(--edge);background:#07142B;color:#fff;font-size:15px;white-space:nowrap}
-.haste a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;height:36px}
-.haste b{font-weight:600;margin-left:.4em}
-.haste a:hover b,.haste a:hover u{text-decoration:underline;text-underline-offset:.2em}
-.haste .spr{gap:7px}
-.haste .spr::before{content:"";width:15px;height:15px;background:currentColor;opacity:.85;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Ccircle cx='10' cy='10' r='8.2'/%3E%3Cellipse cx='10' cy='10' rx='3.6' ry='8.2'/%3E%3Cpath d='M1.8 10h16.4M3 5.6h14M3 14.4h14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Ccircle cx='10' cy='10' r='8.2'/%3E%3Cellipse cx='10' cy='10' rx='3.6' ry='8.2'/%3E%3Cpath d='M1.8 10h16.4M3 5.6h14M3 14.4h14'/%3E%3C/svg%3E") center/contain no-repeat}
-.haste .spr b{margin:0}
-.haste .spr i{font-style:normal;opacity:.5}
-.haste .spr u{text-decoration:none}
-.haste .s{display:none}
-@media (max-width:679px){.haste .l{display:none}.haste .s{display:inline}}
 /* numerals in running text: Franklin's figures are as tall as capitals and look larger than the words around them.
    The figures alone are set a little smaller. Phone numbers keep the full height */
 @font-face{font-family:FranklinTal;src:url(fonts/franklin-400.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+30-39;size-adjust:91%}
@@ -861,6 +814,28 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (max-width:900px){.foot .kol li.nr{padding:10px 0 2px}.foot .kol li.nr a{padding:2px 0 8px}}
 /* Bold address lines keep full-height figures */
 .contact dd,.kontakt dd{font-family:Franklin,"Libre Franklin",Arial,sans-serif}
+
+/* The line above the header: language to the left, the urgent number to the right. The header itself holds only logo and menu */
+:root{--linje:36px;--over:calc(var(--head) + var(--linje))}
+.haste{position:sticky;top:0;z-index:21;display:flex;align-items:center;justify-content:space-between;gap:16px;height:var(--linje);padding:0 var(--edge);background:#07142B;color:#fff;font-size:15px;line-height:1;white-space:nowrap}
+.top{top:var(--linje)}
+.haste a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;height:var(--linje)}
+.haste .ring b{font-weight:600;margin-left:.4em}
+.haste a:hover,.haste .ring:hover b{text-decoration:underline;text-underline-offset:.22em}
+.haste .ring:hover{text-decoration:none}
+.haste .spr{display:inline-flex;align-items:center;gap:7px}
+.haste .spr::before{content:"";width:15px;height:15px;background:currentColor;opacity:.85;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Ccircle cx='10' cy='10' r='8.2'/%3E%3Cellipse cx='10' cy='10' rx='3.6' ry='8.2'/%3E%3Cpath d='M1.8 10h16.4M3 5.6h14M3 14.4h14'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23000' stroke-width='1.3'%3E%3Ccircle cx='10' cy='10' r='8.2'/%3E%3Cellipse cx='10' cy='10' rx='3.6' ry='8.2'/%3E%3Cpath d='M1.8 10h16.4M3 5.6h14M3 14.4h14'/%3E%3C/svg%3E") center/contain no-repeat}
+.haste .spr b{font-weight:600}
+.haste .spr i{font-style:normal;opacity:.5}
+.haste .s{display:none}
+@media (max-width:679px){:root{--linje:40px}.haste .l{display:none}.haste .s{display:inline}}
+@media print{.haste{display:none}}
+/* With the line above the header the first screen is a little lower: Services still shows all four tiles */
+@media (min-width:1000px){.kort a{height:clamp(220px,calc(40vh - 24px),400px)}}
+@media (max-width:679px){.hoved.lav{padding:16px 0 12px}}
+@media (max-width:359px){.ord .slogan,[data-start] .ord .slogan{font-size:11.5px}}
+/* The narrowest phones (320 px): nothing wider than the screen */
+@media (max-width:359px){.big{font-size:35px}.f-top .f-om + .kol{grid-column:1/-1}.foot .kol a[href="mailto:info@nordic-marine.dk"]{font-size:14px}}
 
 /* service pages: hull and machinery side by side with the firm's own photos, and one list under the other */
 .skrog .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(40px,5vw,80px);margin-top:clamp(28px,4.5vh,44px)}
