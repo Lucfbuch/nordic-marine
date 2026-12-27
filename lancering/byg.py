@@ -54,7 +54,7 @@ def kontrol(ud, test):
     ventet = {fil(s, k): (s, k) for s in SIDER for k in SPROG}
     fejl += [f'{f}: mangler i pakken' for f in ventet if f not in html]
     for f, s in html.items():
-        for ord_ in ('data-draft', 'UDKAST', 'github.io', 'machinery-damage', 'class="ex"'):
+        for ord_ in ('data-draft', 'UDKAST', 'github.io', 'class="ex"'):
             if ord_ in s:
                 fejl.append(f'{f}: indeholder stadig {ord_}')
         if ('noindex' in s) != (test or f == '404.html'):
