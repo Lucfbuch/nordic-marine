@@ -823,3 +823,110 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .acts .go{margin-top:0}
 /* Links in a running list are inline, so a comma never starts a line */
 .omr a,.cases dd a,.rows dd a{display:inline}
+
+/* Impeccable: ro i detaljerne */
+::selection{background:var(--navy);color:#fff}
+.dark ::selection,.film ::selection,.ord-stor ::selection{background:#fff;color:var(--navy)}
+.intro{padding:clamp(88px,14vh,150px) 0 clamp(80px,12vh,124px)}
+.felter{padding-bottom:clamp(88px,13vh,140px)}
+.sag.luft{padding:clamp(72px,11vh,116px) 0}
+.faar.luft{padding:clamp(88px,14vh,150px) 0 clamp(96px,16vh,170px)}
+.ord-stor{padding:clamp(88px,14vh,150px) 0}
+.crew{padding:clamp(88px,14vh,150px) 0 clamp(72px,11vh,120px)}
+@media (min-width:680px){.sag li{grid-template-columns:9rem minmax(0,1fr)}}
+@media (max-width:359px){.foot .kol a{overflow-wrap:anywhere}}
+.sag time,.sag li b,.tid b,.big,.nb{font-variant-numeric:lining-nums tabular-nums}
+.fotos{padding-bottom:clamp(80px,12vh,130px)}
+.sagkort{padding-bottom:clamp(88px,13vh,140px)}
+.faar p,.intro p,.to>div>p{max-width:34em}
+@media (max-width:679px){.intro{padding:64px 0 56px}.felter{padding-bottom:64px}.sag.luft{padding:56px 0 60px}.faar.luft,.ord-stor,.crew{padding:68px 0}}
+
+/* Emil Kowalski: svar på tryk, og én rolig åbning */
+:root{--ud:cubic-bezier(.23,1,.32,1);--skift:cubic-bezier(.77,0,.175,1);--ease:var(--ud);--move:.5s}
+.btn{transition:background-color .16s ease,transform .16s var(--ud)}
+.btn:active,.kopi:active,.menu:active{transform:scale(.97)}
+.kopi,.menu{transition:transform .16s var(--ud)}
+.go,.more,.foot a,.folk a,.faces a{transition:text-decoration-color .16s ease}
+@media (hover:hover) and (pointer:fine){
+  .kort a img{transition:transform .5s var(--ud)}
+  .kort a:hover img{transform:scale(1.025)}
+}
+@media (prefers-reduced-motion:no-preference){
+  .ord h1,.ord p:not(.slogan){animation:op .7s var(--ud) both}
+  .ord .acts{animation:op .6s .12s var(--ud) both;--y:8px}
+  @keyframes op{from{opacity:0;transform:translateY(var(--y,14px))}}
+  .kopi-ok:not(:empty){animation:op .2s var(--ud);--y:4px;display:inline-block}
+}
+@media (max-width:900px) and (prefers-reduced-motion:no-preference){
+  .top.show nav{animation:ned .22s var(--ud)}
+  @keyframes ned{from{opacity:0;transform:translateY(-8px)}}
+}
+
+/* Taste Skill: ét stort billede midt på siden */
+.stort{padding:clamp(88px,14vh,150px) 0}
+.stort .par{display:grid;grid-template-columns:minmax(0,62fr) minmax(0,38fr);gap:clamp(36px,5vw,80px);align-items:end;padding-right:var(--edge)}
+.stort .par>figure img{width:100%;aspect-ratio:1.5;object-fit:cover;object-position:35% 50%}
+.stort figcaption{margin-top:10px}
+.stort .par>figure figcaption{padding-left:var(--edge)}
+.stort h2{font-size:clamp(34px,3.5vw,58px);line-height:1.08}
+.stort p{margin-top:20px;max-width:32em}
+.stort .go{margin-top:18px}
+.stort .lille-f{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:end;margin-top:36px}
+.stort .lille-f img{width:150px;aspect-ratio:3/4;object-fit:cover}
+.stort .lille-f figcaption{margin:0}
+@media (max-width:900px){.stort .par{grid-template-columns:minmax(0,1fr);padding-right:0;gap:32px}.stort .par>div{padding:0 var(--pad)}.stort .par>figure img{aspect-ratio:1.3}.stort{padding:0 0 72px}.stort .lille-f{grid-template-columns:112px minmax(0,1fr);margin-top:28px}.stort .lille-f img{width:112px}}
+
+/* Awwwards: stor skrift og foto griber ind i hinanden */
+.ord-stor.foto{position:relative;overflow:hidden;padding:clamp(96px,17vh,180px) 0}
+.ord-stor.foto>img{position:absolute;top:0;right:0;width:58%;height:100%;object-fit:cover;object-position:60% 40%}
+.ord-stor.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,var(--navy) 42%,rgba(11,31,63,.9) 54%,rgba(11,31,63,.45) 76%,rgba(11,31,63,.3))}
+.ord-stor.foto .wrap{position:relative;z-index:1}
+.ord-stor.foto p:first-child{font-size:clamp(33px,4.3vw,74px);line-height:1.12;max-width:15.5em}
+.ord-stor.foto p.lille{max-width:30em}
+@media (max-width:900px){.ord-stor.foto{padding:0 0 64px}.ord-stor.foto>img{position:relative;width:100%;height:auto;aspect-ratio:1.5}.ord-stor.foto::after{inset:0 0 auto;height:calc(100vw/1.5 + 1px);background:linear-gradient(to top,var(--navy),rgba(11,31,63,.1) 60%)}.ord-stor.foto .wrap{margin-top:-34px}}
+
+/* Dimensional Drawing: skibet som indgang til ydelserne */
+.tegn{padding:clamp(40px,7vh,72px) 0 clamp(72px,11vh,120px)}
+.tegn h2{font-size:clamp(32px,3.1vw,52px);line-height:1.12}
+.skib{display:block;width:100%;height:auto;margin-top:clamp(20px,3vh,36px);overflow:visible}
+.skib *{vector-effect:non-scaling-stroke}
+.skib path,.skib circle,.skib ellipse{fill:none;stroke:var(--navy)}
+.skib .o{stroke-width:1.5}.skib .t{stroke-width:.7;stroke:#5B6B86}
+.skib .p{fill:#fff}.skib .f{fill:var(--mist)}
+.skib .v{stroke-width:.9;stroke-dasharray:14 4 3 4}.skib .s{stroke-width:.8;stroke-dasharray:5 4;stroke:#5B6B86}
+.skib .c{stroke-width:.9;stroke-dasharray:9 3 2 3}.skib .e{stroke-width:.5;stroke:#8391A8}
+.skib .kaj{fill:url(#skr);stroke:none}
+.skib .l{stroke:var(--red);stroke-width:1.1}.skib .pkt{fill:var(--red);stroke:none}
+.skib .mk rect{fill:var(--red)}.skib .mk text{fill:#fff;font:600 19px Franklin,Arial,sans-serif;text-anchor:middle}
+.skib .kode text{fill:#4A5870;font:400 14px Franklin,Arial,sans-serif;text-anchor:middle}.skib .hvid{fill:#fff}
+.tegnf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px clamp(24px,3vw,48px);margin-top:clamp(28px,4vh,44px)}
+.tegnf li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:0 14px;align-items:start;align-content:start}
+.tegnf i{display:grid;place-items:center;width:26px;height:26px;background:var(--red);color:#fff;font:600 15px/1 Franklin,Arial,sans-serif}
+.tegnf b{font:400 23px/1.15 Caslon,"Libre Caslon Text",Georgia,serif;color:var(--navy)}
+.tegnf span{grid-column:2;margin-top:8px;font-size:17px;line-height:1.45}
+.tegnf a{grid-column:2;justify-self:start;margin-top:6px;padding:8px 0;font-weight:600;font-size:17px}
+.tegn .note{margin-top:30px;font-size:15px;color:#4A5870}
+@media (max-width:1000px){.tegnf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:679px){.tegnf{grid-template-columns:minmax(0,1fr);gap:22px}.skib{width:calc(100% + 2*var(--pad));margin-left:calc(-1*var(--pad))}.skib .kode,.skib .e{display:none}.skib .mk{transform:scale(2.1)}.skib .o{stroke-width:1}.skib .t{stroke-width:.45}.tegn{padding:36px 0 64px}}
+
+/* Stageshow: mailen, som den ser ud, når den er sendt */
+.post{margin-top:26px;max-width:600px;background:#fff;border:1px solid #C3CCD9;border-radius:6px;box-shadow:0 14px 34px -16px rgba(11,31,63,.28);font-size:16px;line-height:1.4;color:var(--navy);overflow:hidden}
+.post .hd{display:grid;grid-template-columns:4.6rem minmax(0,1fr);border-bottom:1px solid var(--rule);padding:12px 20px}
+.post .hd span{color:#4A5870}
+.post ul{padding:14px 20px 18px}
+.post li{display:grid;grid-template-columns:minmax(0,15.5rem) minmax(0,1fr);gap:16px;align-items:center;padding:7px 0}
+.post li::after{content:"";height:9px;border-radius:2px;background:#CFD7E3;width:var(--w,70%);transform-origin:0 50%}
+.post + .acts{margin-top:26px}
+@media (prefers-reduced-motion:no-preference){
+  .post.ny li::after{animation:skriv .5s cubic-bezier(.77,0,.175,1) both;animation-delay:calc(.25s + var(--n)*.38s)}
+  @keyframes skriv{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+}
+@media (max-width:679px){.post li{grid-template-columns:minmax(0,1fr);gap:6px;padding:8px 0}.post .hd{padding:11px 16px}.post ul{padding:10px 16px 14px}}
+
+/* Oil UI, retning A: sagen begynder i første skærm */
+.sagtop{padding:clamp(40px,7vh,72px) 0 0}
+.sagtop + .cases{padding-top:clamp(28px,4vh,44px)}
+.sagtop .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,7vw,110px);align-items:baseline}
+.sagtop h1{font-size:clamp(40px,4.3vw,74px);line-height:1.08}
+.sagtop p{font-size:clamp(18px,1.3vw,20px);color:var(--navy)}
+@media (max-width:900px){.sagtop .wrap{grid-template-columns:minmax(0,1fr);gap:12px}.sagtop{padding-top:36px}}
