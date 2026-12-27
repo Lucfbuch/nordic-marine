@@ -194,6 +194,15 @@
     });
   });
 
+  /* A drawing wider than the phone can be reached with Tab and moved with the arrow keys. Not on a computer, where it all fits */
+  var ruller=$$('.rul');
+  function naa(){ruller.forEach(function(r){
+    var bred=r.scrollWidth>r.clientWidth+1, h=r.closest('[aria-labelledby]');
+    if(!bred){r.removeAttribute('tabindex');r.removeAttribute('role');r.removeAttribute('aria-labelledby');return}
+    r.tabIndex=0;r.setAttribute('role','group');if(h)r.setAttribute('aria-labelledby',h.getAttribute('aria-labelledby'));
+  })}
+  naa();addEventListener('resize',naa);
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}
