@@ -164,6 +164,24 @@
     o.observe(p);
   });
 
+  /* The ship on Services: a part is drawn up in red while the pointer, the keyboard or a tap is on it or its text */
+  $$('.tegn').forEach(function(t){
+    var nu='', dele=$$('[data-d]',t);
+    function vis(d){nu=d;if(d)t.setAttribute('data-on',d);else t.removeAttribute('data-on');
+      dele.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)})}
+    dele.forEach(function(e){
+      var d=e.getAttribute('data-d'), svg=e.tagName!=='LI', finger=false;
+      e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch')vis(d)});
+      e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
+      e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
+      e.addEventListener('click',function(){
+        if(finger)vis(svg&&nu===d?'':d);
+        else if(svg)t.querySelector('li[data-d="'+d+'"] a').click();
+      });
+      if(!svg){e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')})}
+    });
+  });
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}
