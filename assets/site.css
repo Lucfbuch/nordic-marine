@@ -739,3 +739,5 @@ nav.andre a::after{content:none}
   [data-side="5"] .fotos li{flex:none}
   [data-side="5"] .fotos .wrap{padding-left:0}
 }
+/* Lucas, 27 December: no play or pause buttons on the films. Visitors who ask for reduced motion still get a still image */
+.pause,.js .pause,.js .bred .pause,.js .scene .pause{display:none!important}
