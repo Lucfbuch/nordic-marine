@@ -164,6 +164,35 @@
     });
   });
 
+  /* VALG: five whole headers (24-hour line and language choice), shown only on the address with ?top=1 to 5 */
+  var valg=/[?&]top=([1-5])/.exec(location.search), tlf=document.querySelector('.top .tel'), spr=document.querySelector('.top nav .sprog');
+  if(valg&&tlf){
+    var nr5=valg[1], NUM='+45 20 27 70 63', navne=['Globe and quiet frame','EN / DA and red box','DA key and two lines','EN DA boxes, no number','Strip above'],
+        her=(root.lang||'en').slice(0,2).toUpperCase(), der=spr?(spr.getAttribute('hreflang')||'da').toUpperCase():'DA', dernavn=spr?spr.textContent:'';
+    root.setAttribute('data-top',nr5);
+    tlf.innerHTML={
+      1:'<span class="l"><small>24-hour line</small>'+NUM+'</span><span class="s">Call 24h</span>',
+      2:'<span class="l"><small>Call 24/7</small>'+NUM+'</span><span class="s">Call 24/7</span>',
+      3:'<span class="l"><small>Urgent damage? Call 24/7</small><b>'+NUM+'</b></span><span class="s"><small>Urgent?</small><b>Call 24/7</b></span>',
+      4:'<span class="l"><i class="prik"></i><span class="a"><span class="x">Urgent damage? </span>Call 24/7</span><span class="b">'+NUM+'</span></span><span class="s"><i class="prik"></i>Urgent?</span>',
+      5:''}[nr5];
+    if(spr&&matchMedia('(min-width:901px)').matches){
+      if(nr5=='2')spr.innerHTML='<b>'+her+'</b><i>/</i><u>'+der+'</u>';
+      if(nr5=='3')spr.textContent=der;
+      if(nr5=='4')spr.innerHTML='<b>'+her+'</b><u>'+der+'</u>';
+    }
+    if(nr5=='5'){
+      var h=document.createElement('div');h.className='haste';
+      h.innerHTML=(spr?'<a class="spr" href="'+spr.getAttribute('href')+'"><b>'+her+'</b><i>/</i><u>'+dernavn+'</u></a>':'<span></span>')+
+        '<a href="'+tlf.getAttribute('href')+'"><span class="l">Urgent damage? Call 24/7 on <b>'+NUM+'</b></span><span class="s">Urgent? <b>Call 24/7</b></span></a>';
+      document.body.insertBefore(h,document.querySelector('.top'));
+    }
+    var bar5=document.createElement('nav');bar5.className='valg';bar5.setAttribute('aria-label','Header');bar5.appendChild(document.createTextNode('Header '));
+    navne.forEach(function(t,i){var l=document.createElement('a');l.textContent=i+1;l.title=t;l.setAttribute('aria-label',(i+1)+': '+t);l.href='?top='+(i+1);if(i+1==nr5)l.setAttribute('aria-current','true');bar5.appendChild(l)});
+    document.body.appendChild(bar5);
+    $$('a[href]').forEach(function(l){var u=l.getAttribute('href');if(/^(\.\.\/)?([a-z]{2}\/)?[\w-]+\.html$/.test(u))l.setAttribute('href',u+'?top='+nr5)});
+  }
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}

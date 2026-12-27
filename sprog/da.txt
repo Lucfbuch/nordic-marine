@@ -564,9 +564,6 @@ Skade på tredjemands ejendom
 Condition survey
 Tilstandsbesigtigelse
 
-Yard work
-Arbejde på værft
-
 Fishing vessel and yacht surveyors, Denmark | Nordic Marine
 Besigtigelse af fiskefartøjer og yachter | Nordic Marine
 
@@ -809,8 +806,8 @@ Marine surveyors i Svendborg siden 2001 | Nordic Marine
 Marine surveyors in Svendborg, working worldwide
 Marine surveyors fra Svendborg med opgaver i hele verden
 
-Nordic Marine Consult is an independent firm with three surveyors. We travel to where the vessel is, in Denmark and abroad. Our office is on Jessens Mole in Svendborg, the harbour town where Maersk was founded in 1904.
-Nordic Marine Consult er et uafhængigt firma med tre surveyors. Vi rejser derhen, hvor skibet er, i Danmark og udlandet. Kontoret ligger på Jessens Mole i Svendborg, havnebyen hvor Mærsk blev grundlagt i 1904.
+Nordic Marine Consult is an independent firm with three surveyors. We travel to where the vessel is, in Denmark and abroad. Our office is on Jessens Mole in Svendborg, Denmark.
+Nordic Marine Consult er et uafhængigt firma med tre surveyors. Vi rejser derhen, hvor skibet er, i Danmark og udlandet. Kontoret ligger på Jessens Mole i Svendborg.
 
 The office on Jessens Mole
 Kontoret på Jessens Mole
@@ -831,9 +828,6 @@ Ring +45 20 27 70 63 hele døgnet eller til kontoret på +45 62 21 58 63. Skriv 
 
 Contact a marine surveyor, 24 hours | Nordic Marine
 Kontakt en marine surveyor, døgnvagt | Nordic Marine
-
-Our office is on Jessens Mole in Svendborg, the harbour town where Maersk was founded in 1904.
-Vores kontor ligger på Jessens Mole i Svendborg, havnebyen hvor Mærsk blev grundlagt i 1904.
 
 Jessens Mole 1<br>5700 Svendborg, Denmark<br><a>Show on map</a>
 Jessens Mole 1<br>5700 Svendborg<br><a>Vis på kort</a>
@@ -920,3 +914,9 @@ Dataansvarlig
 
 Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg, Denmark. CVR 36423455.
 Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg. CVR 36423455.
+
+24-hour line
+Døgntelefon
+
+Our office on Jessens Mole in Svendborg.
+Vores kontor på Jessens Mole i Svendborg.
