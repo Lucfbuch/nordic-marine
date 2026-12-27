@@ -330,4 +330,5 @@ def main():
     print('Skrevet: ' + (', '.join(aendret) or 'intet, alt var opdateret'))
 
 
-main()
+if __name__ == '__main__':
+    main()
