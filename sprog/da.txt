@@ -396,9 +396,6 @@ Rapport
 A written report with photos on the nature, cause and extent of the damage.
 En skriftlig rapport med fotos om skadens art, årsag og omfang.
 
-Case
-Sag
-
 The wind farm service vessel burnt out off Langeland in December 2015. We represented the hull insurer until a floating crane lifted the wreck in February 2016.
 Vindmølleserviceskibet udbrændte ud for Langeland i december 2015. Vi repræsenterede kaskoforsikringen, indtil en flydekran løftede vraget i februar 2016.
 
@@ -789,8 +786,8 @@ Under reparationen
 Attendance at the yard for the insurer, or supervision for the owner.
 Opfølgning på værftet for forsikringsselskabet eller tilsyn for ejeren.
 
-Wind farm service vessel, burnt out off Langeland
-Vindmølleserviceskib, udbrændt ud for Langeland
+Case: wind farm service vessel, burnt out off Langeland
+Sag: vindmølleserviceskib, udbrændt ud for Langeland
 
 The fire was in December 2015. We represented the hull insurer until the wreck was lifted in February 2016.
 Branden var i december 2015. Vi repræsenterede kaskoforsikringen, indtil vraget blev løftet i februar 2016.
@@ -1278,26 +1275,26 @@ Inde i motoren
 Connecting rod
 Plejlstang
 
-Small end, big end and big-end bolts.
-Topende, plejlleje og plejlbolte.
+Broken or bent rods and bolts, recorded with photos.
+Knækkede eller bøjede plejlstænger og bolte, dokumenteret med fotos.
 
 Crankshaft
 Krumtapaksel
 
-Crankpins, journals and the shells they run in.
-Krumtapsøler, hovedsøler og de lejeskaller, de løber i.
+Damage to pins, journals and bearings. Call us before they are ground.
+Skader på tappe, søler og lejer. Ring til os, før akslen bliver slebet.
 
 Piston and liner
 Stempel og foring
 
-Crown and rings, and the running surface of the liner.
-Stempelkrone og ringe, og foringens løbeflade.
+Damage to crowns, rings and liners, surveyed as found.
+Skader på stempelkroner, ringe og foringer, besigtiget, som de er fundet.
 
 Turbocharger
 Turbolader
 
-Turbine and compressor wheels on one shaft.
-Turbinehjul og kompressorhjul på samme aksel.
+Damage to the turbine and compressor wheels, with a written report.
+Skader på turbinehjul og kompressorhjul, med skriftlig rapport.
 
 Schematic drawing, not to scale. Section through cylinder 1 and side view, cut open over four of six cylinders.
 Skematisk tegning, ikke i skala. Snit gennem cylinder 1 og set fra siden, åbnet over fire af seks cylindre.
@@ -1308,29 +1305,29 @@ Lastrummet i snit
 Hatch covers
 Lugedæksler
 
-Folding panels, seated on the hatch coaming.
-Foldepaneler, der hviler på lugekarmen.
+Damage to covers and coamings, recorded with photos.
+Skader på dæksler og lugekarme, dokumenteret med fotos.
 
 General cargo
 Stykgods
 
-Drawn as steel coils on dunnage, wedged and lashed.
-Tegnet som stålruller på strøtræ, kilet og surret.
+Condition of the goods. Call us before they are moved.
+Varernes tilstand. Ring til os, før de bliver flyttet.
 
 Cargo in bulk
 Bulklast
 
-Drawn as a trimmed stow against the bulkhead.
-Tegnet som trimmet last op mod skottet.
+Extent of the damage, surveyed before the cargo is sorted.
+Skadens omfang, før lasten bliver sorteret.
 
 Tank top and bilges
 Tanktop og rendestene
 
-The bottom of the hold, with bilge wells aft.
-Bunden af lastrummet, med lænsebrønde agter.
+Damage to the bottom of the hold, recorded with photos.
+Skader på bunden af lastrummet, dokumenteret med fotos.
 
-Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right.
-Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre.
+Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. General cargo is drawn as steel coils, bulk cargo as a trimmed stow.
+Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Stykgods er tegnet som stålruller, bulklast som trimmet last.
 
 <b>Damage to something else?</b> The drawing shows examples. Call or write, and we will tell you whether we can survey it.
 <b>Er skaden en anden?</b> Tegningen viser eksempler. Ring eller skriv, så siger vi, om vi kan besigtige den.
