@@ -761,7 +761,7 @@ nav.andre a::after{content:none}
 
 /* logo with the name in Caslon Text 400 and the line in Franklin 500 (chosen by Lucas, 27 December).
    The full logo is shown from 1240 px, the short one below, where the line would be too small to read */
-@media (min-width:1240px){.top .logo img{width:376px}}
+@media (min-width:1240px){:root{--head:80px}.top .logo img{width:316px}}
 @media (min-width:901px) and (max-width:1239px){.top .logo img{width:250px}}
 @media (min-width:680px) and (max-width:900px){.top .logo img{width:230px}}
 @media (max-width:359px){.top{gap:6px}.top .logo img{width:132px}}
