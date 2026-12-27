@@ -31,10 +31,12 @@
     films.push(f);
   });
   /* Films and stills lie together in one file per screen size. Each part is fetched when it is needed. */
-  var size=small?'small':'large', parts={};
+  /* If film.js did not load, the page still works: stills and films are left out, the menu and the rest run */
+  var FILM=window.FILM||{pos:{large:{},small:{}},still:{}}, size=small?'small':'large', parts={};
   function part(name,type){
     if(!parts[name]){
       var p=FILM.pos[size][name];
+      if(!p)return Promise.reject(new Error('no film data'));
       parts[name]=fetch(assets+'film/'+size+'.bin?v=2',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
         if(!r.ok)throw new Error(r.status);
         return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
