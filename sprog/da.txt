@@ -914,3 +914,6 @@ Akut skade? Ring 24/7 på <b>+45 20 27 70 63</b>
 
 Urgent? <b>Call 24/7</b>
 Akut? <b>Ring 24/7</b>
+
+Language and 24-hour line
+Sprog og døgnvagt

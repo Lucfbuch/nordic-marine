@@ -836,3 +836,13 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (max-width:359px){.ord .slogan,[data-start] .ord .slogan{font-size:11.5px}}
 /* The narrowest phones (320 px): nothing wider than the screen */
 @media (max-width:359px){.big{font-size:35px}.f-top .f-om + .kol{grid-column:1/-1}.foot .kol a[href="mailto:info@nordic-marine.dk"]{font-size:14px}}
+
+/* From the browser test, 27 December */
+/* Phone on its side: the open menu scrolls inside the screen */
+@media (max-width:900px){.top nav{max-height:calc(100vh - var(--over));max-height:calc(100dvh - var(--over));overflow-y:auto;overscroll-behavior:contain}}
+/* Tablet upright: the opening text stays readable over the white wake, as on phones */
+@media (min-width:681px) and (max-width:1023px){[data-start="3"] .scene::after{background:linear-gradient(to top,rgba(7,20,43,.82),rgba(7,20,43,.58) 60%,rgba(7,20,43,.15))}}
+/* The phone link beside a button sits on the button's line */
+.acts .go{margin-top:0}
+/* Links in a running list are inline, so a comma never starts a line */
+.omr a,.cases dd a,.rows dd a{display:inline}
