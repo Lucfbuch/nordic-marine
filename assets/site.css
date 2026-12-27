@@ -949,13 +949,39 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .faces p{font-size:16px}
 }
 @media (min-width:1288px){.faces h3{font-size:22px}}
-@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:540px}}
-@media (min-width:1024px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none;gap:0 28px}.faces.fire li{padding-bottom:0}}
-@media (min-width:1180px){.faces.fire h3{font-size:23px}.faces.fire p{font-size:17px}}
-@media (min-width:680px) and (max-width:779px){.faces h3{font-size:20px}}
+@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px}}
+@media (min-width:900px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px;gap:0 22px}.faces.fire li{padding-bottom:0}.faces.fire h3{font-size:20px}.faces.fire p{font-size:16px}}
+/* front page: heading on the left, four small portraits on the right, as it was with three */
+@media (min-width:1260px){
+  .crew.to-sp .wrap{grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(40px,4.4vw,72px)}
+  .crew.to-sp .faces.fire{max-width:none;gap:0 20px}
+}
+@media (min-width:1400px){.faces.fire h3{font-size:22px}}
 @media (max-width:679px){
   .faces img{grid-row:1/span 6}
   .faces .tl{align-self:start}
   .faces .ml{justify-self:start;padding:8px 0 10px}
 }
 @media (max-width:359px){.faces li{grid-template-columns:104px minmax(0,1fr);column-gap:14px}}
+
+/* Skibet: den del, musen er over, tegnes op i rødt, og resten træder tilbage (site.js sætter data-on) */
+.skib .op path{vector-effect:none;stroke:var(--red);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
+.skib .op.on path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .6s cubic-bezier(.3,0,.2,1)}
+.skib .op.on[data-d="C"] path{transition-duration:1.1s}
+.skib .felt{fill:none;stroke:none;pointer-events:all;cursor:pointer}
+.skib .mark{cursor:pointer}.skib .grund,.skib .op{pointer-events:none}
+.skib .grund,.skib .mark{transition:opacity .25s}
+.tegn[data-on] .grund{opacity:.32}.tegn[data-on] .mark:not(.on){opacity:.35}
+@media (max-width:679px){.skib .op path{stroke-width:5}}
+
+/* Skibet i størrelse: overskrift, tegning og de fire tekster skal kunne ses samlet på en bærbar (1288 x 675) */
+.tegn{padding-bottom:clamp(64px,9vh,100px);overflow-x:clip}
+.skib{margin-top:clamp(12px,2vh,28px)}
+.skib .mk text{font-size:21px}.skib .kode text{font-size:18px}
+.tegnf{margin-top:clamp(18px,2.8vh,36px)}
+.tegnf b{font-size:clamp(20px,1.6vw,27px)}.tegnf span,.tegnf a{font-size:clamp(17px,1vw,19px)}
+@media (min-width:1001px){.tegnf{row-gap:0}.tegnf li{grid-row:span 3;grid-template-rows:subgrid}}
+@media (max-width:1000px){.tegnf b{font-size:23px}}
+/* Telefon: skibet fylder bredden, resten af kajen fortsætter ud af skærmen */
+@media (max-width:679px){.skib{width:calc((100% + 2*var(--pad))*1.33);max-width:none;margin-left:calc(-1*var(--pad) - (100% + 2*var(--pad))*.07)}}
+.tegn + .luft{padding-top:0}
