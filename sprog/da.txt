@@ -398,7 +398,7 @@ Direkte numre
 Damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
 Besigtigelse af skader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
 
-Marine survey services in Denmark and worldwide | Nordic Marine
+Marine surveys in Denmark and worldwide | Nordic Marine
 Skibsbesigtigelse i Danmark og hele verden | Nordic Marine
 
 Damage, cargo, liability and condition surveys, repair supervision and invoice review.
@@ -677,7 +677,7 @@ Transport damage
 Transportskader
 
 Wind turbine and power plant damage surveys | Nordic Marine
-Besigtigelse af skader på vindmøller og kraftværker | Nordic Marine
+Besigtigelse af vindmøller og kraftværker | Nordic Marine
 
 Wind turbine and power plant surveys
 Besigtigelse af vindmøller og kraftværker
