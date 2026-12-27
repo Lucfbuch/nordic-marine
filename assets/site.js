@@ -27,7 +27,7 @@
   function part(name,type){
     if(!parts[name]){
       var p=FILM.pos[size][name];
-      parts[name]=fetch('assets/film/'+size+'.bin',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
+      parts[name]=fetch('assets/film/'+size+'.bin?v=2',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
         if(!r.ok)throw new Error(r.status);
         return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
       }).then(function(b){return URL.createObjectURL(new Blob([b],{type:type}))});
