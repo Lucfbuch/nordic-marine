@@ -1156,3 +1156,6 @@ Ansvars- og tingsskader.
 
 Schematic drawing, not to scale. After the survey: <a>Repair invoice review</a>.
 Skematisk tegning, ikke i skala. Efter besigtigelsen: <a>Gennemgang af reparationsregninger</a>.
+
+Schematic drawing, not to scale.
+Skematisk tegning, ikke i skala.

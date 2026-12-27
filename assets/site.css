@@ -973,3 +973,15 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .skib .grund,.skib .mark{transition:opacity .25s}
 .tegn[data-on] .grund{opacity:.32}.tegn[data-on] .mark:not(.on){opacity:.35}
 @media (max-width:679px){.skib .op path{stroke-width:5}}
+
+/* Skibet i størrelse: overskrift, tegning og de fire tekster skal kunne ses samlet på en bærbar (1288 x 675) */
+.tegn{padding-bottom:clamp(64px,9vh,100px);overflow-x:clip}
+.skib{margin-top:clamp(12px,2vh,28px)}
+.skib .mk text{font-size:21px}.skib .kode text{font-size:18px}
+.tegnf{margin-top:clamp(18px,2.8vh,36px)}
+.tegnf b{font-size:clamp(20px,1.6vw,27px)}.tegnf span,.tegnf a{font-size:clamp(17px,1vw,19px)}
+@media (min-width:1001px){.tegnf{row-gap:0}.tegnf li{grid-row:span 3;grid-template-rows:subgrid}}
+@media (max-width:1000px){.tegnf b{font-size:23px}}
+/* Telefon: skibet fylder bredden, resten af kajen fortsætter ud af skærmen */
+@media (max-width:679px){.skib{width:calc((100% + 2*var(--pad))*1.33);max-width:none;margin-left:calc(-1*var(--pad) - (100% + 2*var(--pad))*.07)}}
+.tegn + .luft{padding-top:0}
