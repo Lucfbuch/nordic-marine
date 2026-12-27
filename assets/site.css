@@ -549,3 +549,35 @@ figcaption{max-width:30em}
 }
 .alt a,.contact p .nb{display:inline-block;padding:10px 0}
 .alt{margin-top:6px}
+
+/* draft places: cases in one format, quotes, background, machinery page */
+.sager{width:100%;border-collapse:collapse;margin-top:22px;font-size:17px;line-height:1.45}
+.sager th{text-align:left;font-weight:600;color:var(--navy);padding:0 20px 12px 0;border-bottom:1px solid #C3CCD9}
+.sager td{padding:14px 20px 14px 0;border-bottom:1px solid #C3CCD9;vertical-align:top}
+.sager .tom td{color:#5B6880;font-size:15px}
+.flere .ex a{color:inherit;display:inline-block;padding:8px 0}
+.citat{padding:clamp(72px,12vh,140px) 0}
+.citat h2{font-size:clamp(28px,2.5vw,42px)}
+.citat .ex{margin-top:8px}
+.citat .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,80px);margin-top:36px}
+.citat figure{margin:0;border-top:1px solid var(--rule);padding-top:22px}
+.citat blockquote{margin:0;font:400 clamp(22px,1.9vw,28px)/1.35 CaslonD,"Libre Caslon Display",Georgia,serif;color:#5B6880}
+.citat figcaption{margin-top:16px;font-size:16px;color:#5B6880}
+.faces .bag{margin-top:12px;font-size:15px;line-height:1.5}
+em.ex{display:block;font-style:normal;margin-top:4px}
+dd.ex{font-size:16px}
+.kladde{margin-top:22px}
+.hoved .kladde{grid-column:1/-1;max-width:none;font-size:15px}
+p.wrap.kladde{margin-bottom:40px}
+@media (max-width:679px){
+  .sager thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .sager tr{display:block;padding:12px 0;border-bottom:1px solid #C3CCD9}
+  .sager td{display:grid;grid-template-columns:7.6rem minmax(0,1fr);gap:16px;padding:3px 0;border:0}
+  .sager td[data-l]::before{content:attr(data-l);font-weight:600;color:var(--navy)}
+  .sager .tom td{display:block}
+  .sager .tom td:empty{display:none}
+  .sager .tom td::before{content:none}
+  .citat .par{grid-template-columns:1fr}
+  .faces .bag{grid-column:1/-1}
+}
+.kladde a{display:inline-block;padding:8px 0}

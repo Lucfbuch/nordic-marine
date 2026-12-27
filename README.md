@@ -21,3 +21,13 @@ Ren HTML uden byggetrin. Se siden lokalt med `python3 -m http.server` og åbn ht
 3. Send `https://nordic-marine.dk/sitemap.xml` ind i Google Search Console og Bing Webmaster Tools.
 
 Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.dk. Ændres telefon, adresse eller medarbejdere, så ret det også i `application/ld+json` øverst i `index.html`.
+
+## Pladser, der venter på firmaet (kun på `?draft`)
+
+- `cases.html`: tabellen "More cases" med fast format (skibstype, skade, sted, bestilt af), uden kundenavne.
+- `index.html` og `insurers.html`: to citatpladser under "What clients say".
+- `about.html`: to linjers baggrund under hver surveyor.
+- `insurers.html`: trinene "Conflict check" og "Preliminary report" i forløbet.
+- `machinery-damage.html`: ny side om maskinskader. Den sender videre til `services.html` uden `?draft`. Når den er udfyldt: fjern linjen med `location.replace` i toppen, sæt den i `sitemap.xml`, og link til den fra `services.html`.
+
+Alt er mærket "Example". Fjern `data-draft hidden` på et element, når indholdet er rigtigt og godkendt.
