@@ -673,3 +673,13 @@ nav.andre a::after{content:none}
 .rows dt a{display:inline-block;padding:4px 0;margin:-4px 0}
 .cases dd a,.rows dd a{display:inline-block;padding:7px 0;margin:-7px 0}
 @media (max-width:379px){.top .logo img{width:150px}}
+
+/* front page: the office photo under the heading of the introduction */
+.intro .i-foto{margin:0;max-width:440px}
+.intro .i-foto figcaption{margin-top:8px;font-size:15px;color:#5B6880}
+@media (min-width:901px){
+  .intro .wrap{grid-template-rows:auto 1fr}
+  .intro .wrap > div{grid-column:2;grid-row:1/3}
+  .intro .i-foto{grid-column:1;grid-row:2;align-self:end}
+}
+@media (max-width:900px){.intro .i-foto{margin-top:12px}}
