@@ -229,8 +229,8 @@ Vi hverken sælger eller reparerer skibe, og vi har ingen interesse i skadesagen
 The team
 Vores folk
 
-We travel to where the vessel is. Call any of us directly, or use the 24-hour number.
-Vi rejser derhen, hvor skibet er. Ring direkte til en af os, eller brug døgnnummeret.
+We travel to where the vessel is. Call any of us directly, or use the <span>24-hour</span> number.
+Vi rejser derhen, hvor skibet er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
 
 About the firm
 Om firmaet
