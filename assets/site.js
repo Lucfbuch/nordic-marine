@@ -1,6 +1,14 @@
 (function(){
   var root=document.documentElement, $$=function(s,c){return [].slice.call((c||document).querySelectorAll(s))};
 
+  /* The few words this script writes itself, per language */
+  var TEKST={
+        en:{play:'Play film',pause:'Pause film',copied:'Copied',close:'Close',menu:'Menu'},
+        da:{play:'Afspil film',pause:'Stop film',copied:'Kopieret',close:'Luk',menu:'Menu'}
+      }, ord=TEKST[root.lang]||TEKST.en,
+      /* The other languages lie in their own folder, so the address of assets/ is taken from this script */
+      assets=document.currentScript.src.replace(/site\.js.*$/,'');
+
   /* Films. One plays at a time: the one that fills most of the screen. */
   var small=matchMedia('(max-width: 760px)').matches,
       still=matchMedia('(prefers-reduced-motion: reduce)'),
@@ -27,7 +35,7 @@
   function part(name,type){
     if(!parts[name]){
       var p=FILM.pos[size][name];
-      parts[name]=fetch('assets/film/'+size+'.bin?v=2',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
+      parts[name]=fetch(assets+'film/'+size+'.bin?v=2',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
         if(!r.ok)throw new Error(r.status);
         return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
       }).then(function(b){return URL.createObjectURL(new Blob([b],{type:type}))});
@@ -52,7 +60,7 @@
   function setPaused(p){
     paused=p;
     root.classList.toggle('paused',p);
-    $$('.pause span').forEach(function(s){s.textContent=p?'Play film':'Pause film'});
+    $$('.pause span').forEach(function(s){s.textContent=p?ord.play:ord.pause});
   }
   function sync(){
     var best=null;
@@ -128,7 +136,7 @@
   /* Empty places for client logos and cases are shown only on the address with ?draft */
   if(/[?&]draft\b/.test(location.search)){
     $$('[data-draft]').forEach(function(e){e.hidden=false});
-    $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
+    $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^(\.\.\/)?([a-z]{2}\/)?[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
   }
 
   /* Clients roll slowly. The list is repeated so the band never runs empty. */
@@ -146,7 +154,7 @@
       var l=b.closest('section').querySelector('a[href^="mailto:"][href*="body="]'), t={}, ok=b.parentNode.querySelector('.kopi-ok');
       l.getAttribute('href').split('?')[1].split('&').forEach(function(p){var i=p.indexOf('=');t[p.slice(0,i)]=decodeURIComponent(p.slice(i+1))});
       var text='info@nordic-marine.dk\n\n'+t.subject+'\n\n'+t.body.replace(/\r\n/g,'\n')+'\n';
-      function done(){ok.textContent='Copied';setTimeout(function(){ok.textContent=''},4000)}
+      function done(){ok.textContent=ord.copied;setTimeout(function(){ok.textContent=''},4000)}
       function old(){
         var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();
         try{if(document.execCommand('copy'))done()}catch(e){}
@@ -158,7 +166,7 @@
 
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
-  function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?'Close':'Menu'}
+  function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}
   menu.addEventListener('click',function(){show(!top.classList.contains('show'))});
   $$('nav a',top).forEach(function(a){a.addEventListener('click',function(){show(false)})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('show')){show(false);menu.focus()}});
