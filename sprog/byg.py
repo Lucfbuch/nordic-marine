@@ -204,7 +204,7 @@ def vaelger(s, side, kode):
     head += f'\n<meta property="og:locale" content="{LOCALE[kode]}">'
     head += ''.join(f'\n<meta property="og:locale:alternate" content="{LOCALE[k]}">' for k in SPROG if k != kode) + '\n'
     s = felt(s, 'head', head)
-    a = ''.join(f'<a class="sprog" href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a>' for k, h in links)
+    a = f'<span class="spr"><b>{kode.upper()}</b>' + ''.join(f'<i>/</i><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a>' for k, h in links) + '</span>'
     s = felt(s, 'top', a)
     return felt(s, 'fod', ''.join(f'<li><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a></li>' for k, h in links))
 

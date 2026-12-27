@@ -85,12 +85,6 @@ Om os
 Contact
 Kontakt
 
-Call +45 20 27 70 63, answered 24 hours
-Ring +45 20 27 70 63, døgnvagt
-
-Call 24h
-Døgnvagt
-
 Menu
 Menu
 
@@ -914,3 +908,9 @@ Døgnvagt
 
 Our office on Jessens Mole in Svendborg.
 Vores kontor på Jessens Mole i Svendborg.
+
+Urgent damage? Call 24/7 on <b>+45 20 27 70 63</b>
+Akut skade? Ring 24/7 på <b>+45 20 27 70 63</b>
+
+Urgent? <b>Call 24/7</b>
+Akut? <b>Ring 24/7</b>
