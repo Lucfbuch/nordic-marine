@@ -130,7 +130,7 @@ Dit navn og telefonnummer
 Send an instruction
 Bestil en besigtigelse
 
-24 hours: +45 20 27 70 63
+24-hour line: +45 20 27 70 63
 Døgnvagt: +45 20 27 70 63
 
 Based in Svendborg, working worldwide
@@ -273,12 +273,6 @@ Jessens Mole 1<br>5700 Svendborg
 
 Independent surveyors based in Svendborg, Denmark, working worldwide. Marine and non-marine surveys for insurers and owners.
 Uafhængige surveyors med kontor i Svendborg og opgaver i hele verden. Besigtigelse til søs og på land for forsikringsselskaber og ejere.
-
-24 hours <a>+45 20 27 70 63</a>
-Døgnvagt <a>+45 20 27 70 63</a>
-
-Office <a>+45 62 21 58 63</a>
-Kontor <a>+45 62 21 58 63</a>
 
 Office
 Kontor
@@ -916,7 +910,7 @@ Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg, Denmark. CVR 36423455
 Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg. CVR 36423455.
 
 24-hour line
-Døgntelefon
+Døgnvagt
 
 Our office on Jessens Mole in Svendborg.
 Vores kontor på Jessens Mole i Svendborg.

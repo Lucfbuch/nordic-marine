@@ -591,7 +591,7 @@ p.wrap.kladde{margin-bottom:40px}
 .fotos.op{padding-bottom:0}
 .to figure.ved{margin:30px 0 0;max-width:420px}
 .to figure.ved.hoej{max-width:280px}
-.ved figcaption{margin-top:8px;font-size:15px;color:#5B6880}
+.ved figcaption{margin-top:8px;font-size:15px;color:#4A5870}
 .rows dt a{color:inherit}
 .omr{font-size:17px}
 .omr a{display:inline-block;padding:6px 0}
@@ -676,7 +676,7 @@ nav.andre a::after{content:none}
 .intro .stor + p{margin-top:20px}
 .intro .i-foto{margin:0}
 .intro .i-foto img{display:block;width:100%;height:auto}
-.intro .i-foto figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:#5B6880}
+.intro .i-foto figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:#4A5870}
 @media (min-width:901px){
   .intro .wrap{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,7vw,120px);align-items:center}
 }
@@ -853,3 +853,11 @@ main .nb,main a[href^="tel:"],main .btn,main .go,main .acts,main .folk,main .fac
 .intro .stor{font-size:clamp(20px,1.5vw,23px);line-height:1.55}
 .intro .stor + p{margin-top:16px}
 main p,main dd,main figcaption{text-wrap:pretty}
+
+/* Footer numbers: label on its own line above each number, on every width */
+.foot .kol li.nr span{display:block;font-size:14px;line-height:1.4;color:#AEBBD0}
+.foot .kol li.nr{padding:5px 0 7px}
+.foot .kol li.nr a{font-size:17px}
+@media (max-width:900px){.foot .kol li.nr{padding:10px 0 2px}.foot .kol li.nr a{padding:2px 0 8px}}
+/* Bold address lines keep full-height figures */
+.contact dd,.kontakt dd{font-family:Franklin,"Libre Franklin",Arial,sans-serif}
