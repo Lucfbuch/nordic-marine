@@ -7,7 +7,8 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 - `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
 - `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
-- Søg efter `UDKAST` for logopladser og cases, der skal udfyldes af firmaet. De vises kun med `?draft` i adressen.
+- Siden viser ingen kundenavne, kundelogoer eller kundecitater (besluttet 27.12.2026: fortrolighed frem for kundeliste). Sager beskrives uden kundens navn.
+- Søg efter `data-draft` for pladser, der venter på firmaet. De vises kun med `?draft` i adressen.
 - `assets/site.css` og `assets/site.js`: fælles udseende og funktion.
 - `assets/photo/`: firmaets egne billeder.
 - `assets/film/`: baggrundsfilm fra Adobe Stock, samlet i én fil til computer og én til telefon. De er licenseret til denne side og må ikke tages ud og bruges andre steder.
@@ -38,7 +39,6 @@ Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.
 ## Pladser, der venter på firmaet (kun på `?draft`)
 
 - `cases.html`: tabellen "More cases" med fast format (skibstype, skade, sted, bestilt af), uden kundenavne.
-- `index.html` og `insurers.html`: to citatpladser under "What clients say".
 - `about.html`: to linjers baggrund under hver surveyor.
 - `insurers.html`: trinene "Conflict check" og "Preliminary report" i forløbet.
 - `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: rækker mærket "To be filled in". Skriv svaret ind, fjern `data-draft hidden` og `class="ex"`, og kør `sprog/byg.py`.

@@ -220,8 +220,8 @@ Stævnen af et skib i dok med en dyb, lodret bule i pladerne
 Indented bow, in dock
 Indtrykket stævn, i dok
 
-Independence
-Uafhængighed
+Independence and confidentiality
+Uafhængighed og fortrolighed
 
 We do not sell or repair vessels, and we have no interest in the outcome of the claim.
 Vi hverken sælger eller reparerer skibe, og vi har ingen interesse i skadesagens udfald.
@@ -404,7 +404,7 @@ Efter ydelse
 Damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
 Besigtigelse af skader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
 
-Marine survey services in Denmark and worldwide | Nordic Marine
+Marine surveys in Denmark and worldwide | Nordic Marine
 Skibsbesigtigelse i Danmark og hele verden | Nordic Marine
 
 Damage, cargo, liability and condition surveys, repair supervision and invoice review.
@@ -683,7 +683,7 @@ Transport damage
 Transportskader
 
 Wind turbine and power plant damage surveys | Nordic Marine
-Besigtigelse af skader på vindmøller og kraftværker | Nordic Marine
+Besigtigelse af vindmøller og kraftværker | Nordic Marine
 
 Wind turbine and power plant surveys
 Besigtigelse af vindmøller og kraftværker
@@ -927,8 +927,8 @@ Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på vindm�
 Marine damage survey cases | Nordic Marine
 Sager om skader til søs | Nordic Marine
 
-One case in detail, and photos from other instructions.
-Én sag i detaljer og fotos fra andre opgaver.
+One case in detail, and photos from other instructions. Clients are not named.
+Én sag i detaljer og fotos fra andre opgaver. Kunder nævnes ikke.
 
 Umoe Ventus: fire and wreck removal
 Umoe Ventus: brand og vragfjernelse
@@ -1115,3 +1115,6 @@ Akut? <b>Ring 24/7</b>
 
 Language and 24-hour line
 Sprog og døgnvagt
+
+We do not publish who we work for. You will find no client list and no client logos on this website, and cases are described without naming the client.
+Vi offentliggør ikke, hvem vi arbejder for. Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.

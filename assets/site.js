@@ -141,15 +141,6 @@
     $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^(\.\.\/)?([a-z]{2}\/)?[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
   }
 
-  /* Clients roll slowly. The list is repeated so the band never runs empty. */
-  $$('.rul').forEach(function(r){
-    var ul=r.querySelector('ul'), w=ul.scrollWidth;
-    if(!w||still.matches)return;
-    for(var n=Math.ceil(r.clientWidth/w);n>0;n--){var k=ul.cloneNode(true);k.setAttribute('aria-hidden','true');r.appendChild(k)}
-    r.style.setProperty('--tid',Math.round(w/32)+'s');
-    r.classList.add('kan');
-  });
-
   /* A way round the mail program: copy the address and the checklist */
   $$('.kopi').forEach(function(b){
     b.addEventListener('click',function(){
