@@ -629,10 +629,6 @@ nav.andre a{position:static;display:inline-block;height:auto;overflow:visible;ba
 nav.andre a::after{content:none}
 /* services */
 .kort em{display:inline-block;margin-top:12px;font:600 16px/1.3 Franklin,"Libre Franklin",Arial,sans-serif;font-style:normal;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
-.find{columns:2;column-gap:48px}
-.find li{break-inside:avoid;border-top:1px solid var(--rule)}
-.find a{display:block;padding:14px 0;color:var(--navy);text-decoration:none;font-weight:600}
-.find a:hover{text-decoration:underline;text-underline-offset:.22em}
 /* steps as numbers in a row */
 .trin.tal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px clamp(24px,3vw,48px);margin-top:36px;counter-reset:trin}
 .trin.tal li{display:block;padding:20px 0 0;border-top:1px solid var(--navy);border-bottom:0;counter-increment:trin}
@@ -657,7 +653,7 @@ nav.andre a::after{content:none}
 @media (max-width:679px){
   .top .logo img{width:165px}
   .bred{height:34vh}
-  .baand .felt,.find{columns:1}
+  .baand .felt{columns:1}
   .shots li.hoej img,.fotos li.hoej img{aspect-ratio:3/4}
   .shots{align-items:start}
   .to figure.ved.hoej{max-width:220px}
@@ -674,70 +670,48 @@ nav.andre a::after{content:none}
 .cases dd a,.rows dd a{display:inline-block;padding:7px 0;margin:-7px 0}
 @media (max-width:379px){.top .logo img{width:150px}}
 
-/* front page: the office photo under the heading of the introduction */
-.intro .i-foto{margin:0;max-width:440px}
-.intro .i-foto figcaption{margin-top:8px;font-size:15px;color:#5B6880}
+/* front page introduction: heading and text to the left, the office photo to the right, equal height */
+.intro .wrap{grid-template-columns:minmax(0,1fr);gap:36px}
+.intro h2{margin-bottom:clamp(20px,3vh,32px)}
+.intro .stor + p{margin-top:20px}
+.intro .i-foto{margin:0}
+.intro .i-foto img{display:block;width:100%;height:auto}
+.intro .i-foto figcaption{margin-top:10px;font-size:15px;line-height:1.45;color:#5B6880}
 @media (min-width:901px){
-  .intro .wrap{grid-template-rows:auto 1fr}
-  .intro .wrap > div{grid-column:2;grid-row:1/3}
-  .intro .i-foto{grid-column:1;grid-row:2;align-self:end}
+  .intro .wrap{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(48px,7vw,120px);align-items:center}
 }
-@media (max-width:900px){.intro .i-foto{margin-top:12px}}
 
-/* VALG: five layouts of an area page, shown on ships-and-cargo.html?side=1 to 5. 1 is the standard */
-.v-top,.v-ejer,.to figure.v-ejer{display:none}
-.valg-navn{padding:0 10px 0 8px;font-weight:600}
-@media (max-width:679px){.valg-navn{display:none}}
-/* 2: the film behind the heading, as on the front page */
-[data-side="2"] main{position:relative}
-[data-side="2"] .hoved{position:relative;z-index:2;min-height:min(74vh,700px);display:flex;align-items:flex-end;padding:0 0 clamp(36px,7vh,72px);pointer-events:none}
-[data-side="2"] .hoved a{pointer-events:auto}
-[data-side="2"] .hoved .wrap{width:100%}
-[data-side="2"] .hoved h1,[data-side="2"] .hoved p,[data-side="2"] .hoved .go{color:#fff}
-[data-side="2"] .hoved :focus-visible{outline-color:#fff}
-[data-side="2"] .bred{position:absolute;top:0;left:0;right:0;height:min(74vh,700px);margin:0}
-[data-side="2"] .bred::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,20,43,.86),rgba(7,20,43,.5) 55%,rgba(7,20,43,.2))}
-[data-side="2"] .bred .pause{top:16px;bottom:auto}
-/* 3: the firm's own photo on top, no bought film */
-[data-side="3"] .bred,[data-side="4"] .bred,[data-side="5"] .bred{display:none}
-[data-side="3"] .v-top{display:block;margin:26px 0 0}
-[data-side="3"] .v-top img{aspect-ratio:2.3;object-fit:cover;object-position:50% 60%}
-[data-side="3"] .v-top figcaption,[data-side="4"] .v-top figcaption{margin-top:8px;font-size:15px;color:#5B6880}
-[data-side="3"] .hoved{padding-bottom:0}
-[data-side="3"] .fotos,[data-side="4"] .fotos{display:none}
-[data-side="3"] .to figure.v-ejer{display:block}
-/* 4: text to the left, own photo to the right, the two lists side by side */
-[data-side="4"] .v-top{display:block;margin:20px 0 0}
-[data-side="4"] .krop .luft{padding-top:clamp(28px,5vh,56px)}
-@media (min-width:901px){
-  [data-side="4"] .hoved .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,6vw,96px);align-items:center}
-  [data-side="4"] .hoved .wrap > *{grid-column:1}
-  [data-side="4"] .hoved .v-top{grid-column:2;grid-row:1/4;margin:0}
-  [data-side="4"] .krop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-  [data-side="4"] .krop .to{grid-template-columns:minmax(0,1fr);gap:30px}
-  [data-side="4"] .krop .op0{padding-top:clamp(28px,5vh,56px)}
-  [data-side="4"] .krop .to > div:first-child{min-height:13.5em}
+/* area pages and For insurers: the film lies behind the heading, as on the front page (chosen by Lucas, 27 December) */
+.top-film{position:relative}
+.top-film .hoved{position:relative;z-index:2;min-height:min(74vh,700px);display:flex;align-items:flex-end;padding:0 0 clamp(36px,7vh,72px);pointer-events:none}
+.top-film .hoved a{pointer-events:auto}
+.top-film .hoved .wrap{width:100%}
+.top-film .hoved h1,.top-film .hoved p,.top-film .hoved .go{color:#fff}
+.top-film .hoved :focus-visible{outline-color:#fff}
+.top-film .bred{position:absolute;top:0;left:0;right:0;height:min(74vh,700px);margin:0}
+.top-film .bred::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(7,20,43,.86),rgba(7,20,43,.5) 55%,rgba(7,20,43,.2))}
+
+/* services: a low heading and four tiles that fit on one screen */
+.hoved.lav{padding:clamp(32px,6vh,64px) 0 clamp(22px,3.5vh,36px)}
+.hoved.lav + .kort{padding-bottom:clamp(40px,7vh,80px)}
+@media (min-width:680px){
+  .kort a{height:clamp(200px,30vh,280px)}
+  .kort span{left:22px;right:22px;bottom:20px;font-size:clamp(22px,1.9vw,28px)}
+  .kort small{margin-top:6px;font-size:16px;line-height:1.4}
+  .kort em{margin-top:10px;font-size:15px}
 }
-/* 5: a page to read: one column, larger text, no tables */
-[data-side="5"] .hoved .wrap,[data-side="5"] .krop .to{max-width:calc(47rem + 2*var(--edge))}
-[data-side="5"] .hoved{padding-bottom:clamp(28px,5vh,56px)}
-[data-side="5"] .krop .to{grid-template-columns:minmax(0,1fr);gap:30px}
-[data-side="5"] .krop .luft{padding:clamp(40px,7vh,80px) 0}
-[data-side="5"] .to > div > p{font-size:clamp(20px,1.5vw,23px);line-height:1.6;max-width:none;color:var(--navy)}
-[data-side="5"] .rows > div,[data-side="5"] .rows > div:last-child{grid-template-columns:minmax(0,1fr);gap:2px;border:0;padding:0 0 20px}
-[data-side="5"] .rows dt{font-size:20px}
-[data-side="5"] .rows dd{font-size:19px;line-height:1.55}
-[data-side="5"] .fotos{padding-bottom:0}
-[data-side="5"] .fotos li{max-width:none}
-[data-side="5"] .krop{padding-bottom:clamp(40px,7vh,80px)}
-@media (min-width:901px){
-  [data-side="5"] .krop{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}
-  [data-side="5"] .krop > #scope{grid-column:1;grid-row:1}
-  [data-side="5"] .krop > .op0{grid-column:1;grid-row:2}
-  [data-side="5"] .krop > .fotos{grid-column:2;grid-row:1/3;position:sticky;top:calc(var(--head) + 24px);padding-top:clamp(40px,7vh,80px)}
-  [data-side="5"] .fotos ul{flex-direction:column}
-  [data-side="5"] .fotos li{flex:none}
-  [data-side="5"] .fotos .wrap{padding-left:0}
+@media (min-width:1000px){
+  .kort ul{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+  .kort a{height:clamp(230px,40vh,400px)}
+}
+@media (max-width:679px){
+  .hoved.lav{padding:26px 0 18px}
+  .kort ul{gap:8px}
+  .kort a{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:stretch;min-height:96px}
+  .kort a img{position:relative;inset:auto;width:112px;height:100%;aspect-ratio:auto;object-fit:cover}
+  .kort span{padding:12px 14px 12px 16px;font-size:20px;align-self:center}
+  .kort small{margin-top:3px;font-size:15px;line-height:1.35}
+  .kort em{display:none}
 }
 /* Lucas, 27 December: no play or pause buttons on the films. Visitors who ask for reduced motion still get a still image */
 .pause,.js .pause,.js .bred .pause,.js .scene .pause{display:none!important}
