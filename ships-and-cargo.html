@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="assets/logo/favicon.svg?v=3" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=14">
+<link rel="stylesheet" href="assets/site.css?v=15">
 <link rel="canonical" href="https://nordic-marine.dk/ships-and-cargo.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nordic Marine">
@@ -24,7 +24,7 @@
 </script>
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){d.classList.add('js');d.setAttribute('data-side',(/[?&]side=([1-5])/.exec(location.search)||[0,1])[1])})(document.documentElement)</script>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
@@ -46,6 +46,8 @@
     <h1>Ship and cargo surveys</h1>
     <p>Damage, cargo and condition surveys for hull and cargo insurers, and for owners before docking, conversion or sale.</p>
     <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction%3A%20ship%20or%20cargo&amp;body=Vessel%20name%20and%20type%3A%20%0D%0ACargo%20and%20quantity%2C%20if%20a%20cargo%20claim%3A%20%0D%0APosition%2C%20port%20or%20yard%3A%20%0D%0ADate%20and%20nature%20of%20the%20damage%3A%20%0D%0AContact%20on%20board%20or%20at%20the%20yard%3A%20%0D%0AYour%20claim%20reference%3A%20%0D%0AYour%20name%20and%20phone%20number%3A%20">Send an instruction</a><a class="nb go" href="tel:+4520277063">24 hours: +45 20 27 70 63</a><a class="go" href="#scope">Scope of survey</a></div>
+    <!-- VALG: fem opbygninger af siden, se ?side=1 til 5. Naar Lucas har valgt, fjernes de andre -->
+    <figure class="v-top"><img src="assets/photo/burnt-cargo.jpg" alt="Burnt-out cargo and twisted steel on the open deck of a ship, with the accommodation gutted by fire" width="1240" height="630"><figcaption>Burnt-out cargo on deck</figcaption></figure>
   </div>
 </section>
 <div class="bred film" style="--shut:50% 50%">
@@ -54,6 +56,7 @@
   <button class="pause" type="button"><i aria-hidden="true"></i><span>Pause film</span></button>
 </div>
 
+<div class="krop">
 <section class="luft" id="scope" aria-labelledby="h-scope">
   <div class="wrap to">
     <div>
@@ -82,6 +85,7 @@
     <div>
       <h2 id="h-own">Before docking, conversion or sale</h2>
       <p>Owners use us for condition surveys, dry-docking and supervision at the yard.</p>
+      <figure class="ved v-ejer"><img src="assets/photo/ship-in-dock.jpg" alt="Stern of a large ship in dock, seen from the dock side" width="1240" height="630" loading="lazy"><figcaption>Ship in dock</figcaption></figure>
     </div>
     <div>
       <dl class="rows">
@@ -94,6 +98,7 @@
   </div>
 </section>
 
+</div>
 <section class="baand" id="instruct" aria-labelledby="h-send">
   <div class="wrap">
     <div class="b1">
@@ -125,7 +130,7 @@
     <div class="f-top">
       <div class="f-om">
         <img src="assets/logo/logo-negativ.svg?v=3" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="580" height="85" loading="lazy">
-        <p>Independent surveyors in Svendborg, Denmark. Marine and non-marine surveys for insurers and owners.</p>
+        <p>Independent surveyors based in Svendborg, Denmark, working worldwide. Marine and non-marine surveys for insurers and owners.</p>
       </div>
       <div class="kol">
         <h2>Contact</h2>
@@ -169,5 +174,16 @@
 
 <script src="assets/film/film.js"></script>
 <script src="assets/site.js?v=10"></script>
+<script>
+/* VALG: bjaelken med de fem opbygninger vises kun paa adressen med ?side= */
+(function(){
+  if(!/[?&]side=/.test(location.search))return;
+  var nu=document.documentElement.getAttribute('data-side'),navn=['Film band','Film behind the heading','Own photo on top','Photo to the right','Reading page'];
+  var bar=document.createElement('nav');bar.className='valg';bar.setAttribute('aria-label','Layout');bar.appendChild(document.createTextNode('Layout '));
+  navn.forEach(function(t,i){var l=document.createElement('a');l.textContent=i+1;l.title=t;l.setAttribute('aria-label',(i+1)+': '+t);l.href='?side='+(i+1)+(/[?&]draft\b/.test(location.search)?'&draft':'');if(i+1==nu)l.setAttribute('aria-current','true');bar.appendChild(l)});
+  var n=document.createElement('span');n.className='valg-navn';n.textContent=navn[nu-1];bar.appendChild(n);
+  document.body.appendChild(bar);
+})();
+</script>
 </body>
 </html>
