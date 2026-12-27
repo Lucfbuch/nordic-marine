@@ -715,3 +715,46 @@ nav.andre a::after{content:none}
 }
 /* Lucas, 27 December: no play or pause buttons on the films. Visitors who ask for reduced motion still get a still image */
 .pause,.js .pause,.js .bred .pause,.js .scene .pause{display:none!important}
+
+/* Rettelser fra de to designere, 27-12-2026. Lægges sidst i assets/site.css.
+   Prøvet oven på den live side i 1440 og 390 px (Chromium). */
+
+/* 1. Overskrift på film, telefon */
+@media (max-width:679px){.top-film .bred::after{background:linear-gradient(to top,rgba(7,20,43,.88),rgba(7,20,43,.7) 65%,rgba(7,20,43,.25))}}
+/* 2. Tom hvid stribe under filmen (top-film sidder på main) */
+.top-film > .bred + .luft{padding-top:clamp(56px,8vh,80px)}
+.top-film .hoved p{max-width:40em}
+/* 3. Contact på telefon: mail og adresse før kontorfotoet */
+@media (max-width:900px){.contact .wrap>dl{order:2}.contact .wrap>figure{order:3}}
+/* 4. Samme lodrette linje (x 564 ved 1440) på alle sider */
+@media (min-width:901px){.sagkort .wrap,.sag .wrap,.crew:not(.side1) .wrap,.cases .first{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,7vw,110px)}}
+@media (min-width:680px){.cases .first dl div{grid-template-columns:11rem minmax(0,1fr)}}
+/* 5. Case uden foto på insurers.html */
+.sagkort.uden .wrap{align-items:start}
+.sagkort.uden .hoejre p{margin-top:0;max-width:34em}
+/* 6. Contact: "Direct numbers" må ikke være større end sidens overskrift */
+.contact ~ .crew h2{font-size:clamp(28px,2.5vw,42px)}
+/* 7. Telefon: større trykflade, links på egne linjer, lavere fotos */
+@media (max-width:679px){
+  .folk a{padding:10px 0}
+  .folk li{padding:10px 0}
+  nav.andre span,nav.andre a{flex-basis:100%}
+  .sagkort figure{max-width:none}
+  .sagkort img{aspect-ratio:4/3}
+  .sag img,.faar img{aspect-ratio:1;object-fit:cover;object-position:50% 45%}
+}
+/* 8. Tynd kant under den hvide top, så tekst ikke klippes af ingenting */
+.top{box-shadow:0 1px 0 var(--rule)}
+[data-start="3"] .top{box-shadow:none}
+.ord .ring{font-weight:600}
+
+/* front page: link to the insurers page under the introduction */
+.intro .go{margin-top:14px}
+/* ships and cargo: the owners' own mail link */
+.to .go{margin-top:12px}
+/* phones: the film lies at the top of the heading field and fades into navy, so the subject stands above the heading and the field grows with the text */
+@media (max-width:679px){
+  .top-film .hoved{min-height:0;display:block;padding:238px 0 36px;background:linear-gradient(to bottom,rgba(10,28,58,0) 0,rgba(10,28,58,.12) 130px,#0a1c3a 258px)}
+  .top-film .bred{height:264px;background:#0a1c3a}
+  .top-film .bred::after{background:none}
+}
