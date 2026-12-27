@@ -18,6 +18,7 @@ SITE = 'https://nordic-marine.dk/'
 SIDER = {
     'index.html':                   {'da': 'index.html'},
     'insurers.html':                {'da': 'forsikring.html'},
+    'owners.html':                  {'da': 'ejere.html'},
     'services.html':                {'da': 'ydelser.html'},
     'ships-and-cargo.html':         {'da': 'skibe-og-last.html'},
     'fishing-and-small-craft.html': {'da': 'fiskeri-og-mindre-fartoejer.html'},

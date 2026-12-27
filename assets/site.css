@@ -1021,3 +1021,21 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .luft:has(+ nav.andre){padding-bottom:clamp(40px,6vh,64px)}
   .cases:has(+ .baand){padding-bottom:clamp(56px,8vh,84px)}
 }
+
+/* owners: when to call */
+.naar{margin-top:clamp(28px,4.5vh,44px);font-size:18px;line-height:1.55;table-layout:fixed}
+.naar th:first-child{width:27%}.naar th:nth-child(2){width:29%}
+.naar tbody th,.naar td{padding:20px 36px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+.naar tbody th{font-size:19px;line-height:1.45}
+.naar td span{text-wrap:balance}
+.naar td a{display:block;width:fit-content;margin-top:4px;padding:4px 0}
+.naar td>span{display:block}
+.skrog.ens img{aspect-ratio:3/4;object-fit:cover}
+.sagkort.uden .hoejre p + p{margin-top:14px}
+@media (max-width:679px){
+  .naar tr{padding:18px 0;border-color:var(--rule)}
+  .naar tbody th,.naar th:first-child{display:block;width:auto;padding:0 0 6px;border:0}
+  .naar td{grid-template-columns:6rem minmax(0,1fr);gap:12px;padding:4px 0;border:0;font-size:17px}
+  .naar td a{padding:10px 0;overflow-wrap:anywhere}
+  .skrog.ens img{aspect-ratio:1}
+}
