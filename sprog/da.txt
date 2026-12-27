@@ -398,9 +398,6 @@ Direkte numre
 
 # ===== services.html =====
 
-By service
-Efter ydelse
-
 Damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
 Besigtigelse af skader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
 
@@ -1112,3 +1109,32 @@ Sprog og døgnvagt
 
 We do not publish who we work for. You will find no client list and no client logos on this website, and cases are described without naming the client.
 Vi offentliggør ikke, hvem vi arbejder for. Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.
+
+# ===== nye sætninger, 27-12-2026 =====
+
+Case: Wind farm service vessel, burnt out off Langeland
+Sag: Vindmølleserviceskib, udbrændt ud for Langeland
+
+To
+Til
+
+Subject
+Emne
+
+Machinery
+Maskineri
+
+Engine damage, surveyed before the repair starts.
+Motorskader, besigtiget før reparationen går i gang.
+
+Cargo
+Last
+
+Quays and installations
+Kajer og anlæg
+
+Liability and property damage.
+Ansvars- og tingsskader.
+
+Schematic drawing, not to scale. After the survey: <a>Repair invoice review</a>.
+Skematisk tegning, ikke i skala. Efter besigtigelsen: <a>Gennemgang af reparationsregninger</a>.

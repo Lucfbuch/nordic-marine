@@ -39,13 +39,13 @@ LINKS = {'da': {'https://www.datatilsynet.dk/english': 'https://www.datatilsynet
 ANDRE = [k for k in SPROG if k != 'en']
 
 INLINE = {'a', 'b', 'strong', 'em', 'small', 'br', 'span', 'i'}
-TOMME = {'meta', 'link', 'img', 'br', 'source', 'input', 'hr', 'path', 'circle'}
+TOMME = {'meta', 'link', 'img', 'br', 'source', 'input', 'hr', 'path', 'circle', 'ellipse', 'rect'}
 ATTR = re.compile(r'(\b(?:alt|aria-label|data-l)=")([^"]*)(")')
 TAG = re.compile(r'<!--.*?-->|<[^>]+>', re.S)
 LD_FELTER = {'name', 'description', 'jobTitle', 'serviceType', 'contactType', 'knowsAbout'}
 # Navne, numre og adresser, der er ens på alle sprog
 ENS = re.compile(r'^(?:[\W\d]*|\+45[\d ]+|info@nordic-marine\.dk|Nordic Marine(?: Consult A/S)?|CVR \d+|© Nordic Marine Consult A/S'
-                 r'|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
+                 r'|[A-D]|LPP|T|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
 
 
 def navn(tag):

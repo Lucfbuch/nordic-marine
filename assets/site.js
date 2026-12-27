@@ -157,6 +157,13 @@
     });
   });
 
+  /* The email on For insurers is filled in once, when it comes into view */
+  $$('.post').forEach(function(p){
+    if(!('IntersectionObserver' in window)||still.matches)return;
+    var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){o.disconnect();p.classList.add('ny')}},{threshold:.5});
+    o.observe(p);
+  });
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}
