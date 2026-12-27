@@ -692,7 +692,7 @@ nav.andre a::after{content:none}
 /* 3. Contact på telefon: mail og adresse før kontorfotoet */
 @media (max-width:900px){.contact .wrap>dl{order:2}.contact .wrap>figure{order:3}}
 /* 4. Samme lodrette linje (x 564 ved 1440) på alle sider */
-@media (min-width:901px){.sagkort .wrap,.sag .wrap,.crew:not(.side1) .wrap,.cases .first{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,7vw,110px)}}
+@media (min-width:901px){.sagkort .wrap,.sag .wrap,.cases .first{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,7vw,110px)}}
 @media (min-width:680px){.cases .first dl div{grid-template-columns:11rem minmax(0,1fr)}}
 /* 5. Case uden foto på insurers.html */
 .sagkort.uden .wrap{align-items:start}
@@ -930,3 +930,32 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .sagtop h1{font-size:clamp(40px,4.3vw,74px);line-height:1.08}
 .sagtop p{font-size:clamp(18px,1.3vw,20px);color:var(--navy)}
 @media (max-width:900px){.sagtop .wrap{grid-template-columns:minmax(0,1fr);gap:12px}.sagtop{padding-top:36px}}
+/* people: five in a row, name, title, number and mail on the same lines across the row */
+.crew .wrap{grid-template-columns:minmax(0,1fr);gap:clamp(32px,5vh,52px)}
+.crew .wrap > div > p{max-width:46em}
+.faces span.nb{display:inline-block;padding:10px 0;font-weight:600;color:var(--navy)}
+.faces .tl{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px}
+.faces .tl small{margin-top:-6px}
+.faces .ml{font-weight:400;font-size:16px;padding:4px 0 10px;overflow-wrap:anywhere}
+@media (min-width:680px){
+  .crew .faces,.crew.side1 .faces{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
+  .faces li{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;align-content:start;justify-items:start;padding-bottom:48px}
+  .faces img{grid-row:1}.faces h3{grid-row:2}.faces li > p{grid-row:3}.faces li > .nb,.faces .tl{grid-row:4}.faces .ml{grid-row:5}.faces li > .bag{grid-row:6}
+}
+@media (min-width:1180px){
+  .crew .faces,.crew.side1 .faces{grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px}
+  .faces li{padding-bottom:0}
+  .faces h3{font-size:20px}
+  .faces p{font-size:16px}
+}
+@media (min-width:1288px){.faces h3{font-size:22px}}
+@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:540px}}
+@media (min-width:1024px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none;gap:0 28px}.faces.fire li{padding-bottom:0}}
+@media (min-width:1180px){.faces.fire h3{font-size:23px}.faces.fire p{font-size:17px}}
+@media (min-width:680px) and (max-width:779px){.faces h3{font-size:20px}}
+@media (max-width:679px){
+  .faces img{grid-row:1/span 6}
+  .faces .tl{align-self:start}
+  .faces .ml{justify-self:start;padding:8px 0 10px}
+}
+@media (max-width:359px){.faces li{grid-template-columns:104px minmax(0,1fr);column-gap:14px}}
