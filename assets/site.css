@@ -766,3 +766,16 @@ nav.andre a::after{content:none}
 @media (min-width:680px) and (max-width:900px){.top .logo img{width:230px}}
 @media (max-width:359px){.top{gap:6px}.top .logo img{width:132px}}
 .ord .slogan,[data-start] .ord .slogan{font:400 clamp(12.5px,3.8vw,17px)/1.35 Franklin,"Libre Franklin",Arial,sans-serif;letter-spacing:.01em}
+
+/* language: a quiet link last in the menu. Written by sprog/byg.py */
+.top nav a{white-space:nowrap}
+.top nav .sprog{font-size:15px;padding-left:18px;margin-left:-14px;position:relative}
+.top nav .sprog::before{content:"";position:absolute;left:0;top:50%;height:18px;margin-top:-9px;border-left:1px solid currentColor;opacity:.35}
+@media (max-width:900px){
+  .top nav .sprog{font-size:20px;padding-left:0;margin-left:0}
+  .top nav .sprog::before{content:none}
+}
+@media (min-width:901px) and (max-width:1179px){.top nav .sprog{padding-left:14px;margin-left:-6px}}
+@media (min-width:901px) and (max-width:1010px){.top .logo img{width:200px}.top nav{gap:18px}}
+@media (max-width:379px){.top .tel{padding:0 9px}}
+@media (max-width:359px){.top .logo img{width:120px}.top .tel{font-size:16px}}
