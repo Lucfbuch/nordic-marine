@@ -949,10 +949,14 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .faces p{font-size:16px}
 }
 @media (min-width:1288px){.faces h3{font-size:22px}}
-@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:540px}}
-@media (min-width:1024px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none;gap:0 28px}.faces.fire li{padding-bottom:0}}
-@media (min-width:1180px){.faces.fire h3{font-size:23px}.faces.fire p{font-size:17px}}
-@media (min-width:680px) and (max-width:779px){.faces h3{font-size:20px}}
+@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px}}
+@media (min-width:900px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px;gap:0 22px}.faces.fire li{padding-bottom:0}.faces.fire h3{font-size:20px}.faces.fire p{font-size:16px}}
+/* front page: heading on the left, four small portraits on the right, as it was with three */
+@media (min-width:1260px){
+  .crew.to-sp .wrap{grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(40px,4.4vw,72px)}
+  .crew.to-sp .faces.fire{max-width:none;gap:0 20px}
+}
+@media (min-width:1400px){.faces.fire h3{font-size:22px}}
 @media (max-width:679px){
   .faces img{grid-row:1/span 6}
   .faces .tl{align-self:start}
