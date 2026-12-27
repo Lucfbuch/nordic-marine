@@ -176,7 +176,11 @@
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
       e.addEventListener('click',function(){
         if(finger)vis(svg&&nu===d?'':d);
-        else if(svg)t.querySelector('li[data-d="'+d+'"] a').click();
+        else if(svg){var l=t.querySelector('li[data-d="'+d+'"] a');if(l)l.click();else vis(d)}
+        /* phone: the text under a wide drawing brings its part into view */
+        var rul=t.querySelector('.rul'), m=t.querySelector('.mark[data-d="'+d+'"]');
+        if(finger&&!svg&&rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
+          rul.scrollBy({left:k.left+k.width/2-r.left-r.width/2,behavior:still.matches?'auto':'smooth'})}
       });
       if(!svg){e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')})}
     });

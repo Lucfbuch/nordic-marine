@@ -1159,3 +1159,175 @@ Skematisk tegning, ikke i skala. Efter besigtigelsen: <a>Gennemgang af reparatio
 
 Schematic drawing, not to scale.
 Skematisk tegning, ikke i skala.
+
+# Tegningerne på områdesiderne
+Swipe the drawing sideways to see all of it.
+Skub tegningen til siden for at se det hele.
+
+In dry dock
+I tørdok
+
+Rudder
+Ror
+
+Condition of the blade, horn, stock and steering gear.
+Tilstanden af rorblad, rorhorn, rorstamme og styremaskine.
+
+Propeller
+Skrue
+
+Damage to blades, hub or cap, recorded with photos.
+Skader på blade, nav eller kappe, dokumenteret med fotos.
+
+Shaft line
+Aksellinje
+
+Stern tube, bearings and seals, in the scope of work.
+Stævnrør, lejer og tætninger i arbejdsbeskrivelsen.
+
+Hull plating
+Skrogplader
+
+Nature, cause and extent of the damage.
+Skadens art, årsag og omfang.
+
+Schematic drawing, not to scale. Semi-spade rudder on a horn and oil-lubricated stern tube shown.
+Skematisk tegning, ikke i skala. Vist med halvbalanceret ror på rorhorn og oliesmurt stævnrør.
+
+The vessel, part by part
+Fartøjet, del for del
+
+Rudder and propeller
+Ror og skrue
+
+Damage survey after grounding or collision.
+Skadebesigtigelse efter grundstødning eller kollision.
+
+Engine and shaft
+Motor og aksel
+
+Cause and extent of the damage, and attendance during repairs.
+Skadens årsag og omfang, og tilsyn under reparationen.
+
+Grounding and collision damage, surveyed before repairs start.
+Skader efter grundstødning og kollision, besigtiget før reparationen går i gang.
+
+Whole vessel
+Hele fartøjet
+
+Condition survey for owners, buyers and sellers.
+Tilstandsbesigtigelse for ejere, købere og sælgere.
+
+Schematic drawing, not to scale. A North Sea stern trawler, seen from the side and from astern.
+Skematisk tegning, ikke i skala. En hæktrawler til Nordsøen, set fra siden og agterfra.
+
+Vessel and installation
+Fartøj og anlæg
+
+Damage to engines and propulsion, with a written report.
+Skader på motorer og fremdrivning, med skriftlig rapport.
+
+Damage survey, and the scope of work before docking.
+Skadebesigtigelse, og arbejdsbeskrivelse før dokning.
+
+Boat landing
+Anløb ved fundamentet
+
+Damage to the vessel, the installation or both.
+Skader på fartøjet, anlægget eller begge dele.
+
+Installation
+Anlæg
+
+Liability and property damage when a vessel has struck it.
+Ansvars- og tingsskader, når et fartøj har ramt anlægget.
+
+Schematic drawing, not to scale. The water depth is shortened, and the turbines behind are shown smaller.
+Skematisk tegning, ikke i skala. Vanddybden er forkortet, og møllerne bagved er vist mindre.
+
+Inside the nacelle
+Inde i møllehatten
+
+Blades and hub
+Vinger og nav
+
+Main shaft and bearing
+Hovedaksel og hovedleje
+
+Condition of the component before shipment or after damage in transit.
+Komponentens tilstand før afskibning eller efter en transportskade.
+
+Gearbox
+Gearkasse
+
+Surveyed on site, with attendance during the repairs.
+Besigtiget på stedet, med tilsyn under reparationen.
+
+Generator
+Generator
+
+Damage recorded in a written report.
+Skaden dokumenteret i en skriftlig rapport.
+
+Schematic drawing, not to scale. After the repair: <a>Repair invoice review</a>.
+Skematisk tegning, ikke i skala. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
+
+Inside the engine
+Inde i motoren
+
+Connecting rod
+Plejlstang
+
+Small end, big end and big-end bolts.
+Topende, plejlleje og plejlbolte.
+
+Crankshaft
+Krumtapaksel
+
+Crankpins, journals and the shells they run in.
+Krumtapsøler, hovedsøler og de lejeskaller, de løber i.
+
+Piston and liner
+Stempel og foring
+
+Crown and rings, and the running surface of the liner.
+Stempelkrone og ringe, og foringens løbeflade.
+
+Turbocharger
+Turbolader
+
+Turbine and compressor wheels on one shaft.
+Turbinehjul og kompressorhjul på samme aksel.
+
+Schematic drawing, not to scale. Section through cylinder 1 and side view, cut open over four of six cylinders.
+Skematisk tegning, ikke i skala. Snit gennem cylinder 1 og set fra siden, åbnet over fire af seks cylindre.
+
+The hold in section
+Lastrummet i snit
+
+Hatch covers
+Lugedæksler
+
+Folding panels, seated on the hatch coaming.
+Foldepaneler, der hviler på lugekarmen.
+
+General cargo
+Stykgods
+
+Drawn as steel coils on dunnage, wedged and lashed.
+Tegnet som stålruller på strøtræ, kilet og surret.
+
+Cargo in bulk
+Bulklast
+
+Drawn as a trimmed stow against the bulkhead.
+Tegnet som trimmet last op mod skottet.
+
+Tank top and bilges
+Tanktop og rendestene
+
+The bottom of the hold, with bilge wells aft.
+Bunden af lastrummet, med lænsebrønde agter.
+
+Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right.
+Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre.

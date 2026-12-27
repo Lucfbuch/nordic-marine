@@ -985,3 +985,12 @@ main p,main dd,main figcaption{text-wrap:pretty}
 /* Telefon: skibet fylder bredden, resten af kajen fortsætter ud af skærmen */
 @media (max-width:679px){.skib{width:calc((100% + 2*var(--pad))*1.33);max-width:none;margin-left:calc(-1*var(--pad) - (100% + 2*var(--pad))*.07)}}
 .tegn + .luft{padding-top:0}
+
+/* Tegningerne på områdesiderne: på telefon kan de skubbes sidelæns, så alle bogstaver kan nås */
+.stryg{display:none}
+@media (max-width:679px){
+  .stryg{display:block;margin-top:8px;font-size:15px;color:#4A5870}
+  .rul{overflow-x:auto;overscroll-behavior-x:contain;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 10px}
+  .rul .skib{width:200%;margin-left:0}
+  .rul .skib .mk{transform:scale(1.5)}.rul .skib .op path{stroke-width:3.4}
+}
