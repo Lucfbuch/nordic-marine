@@ -14,7 +14,7 @@ from urllib.parse import quote, unquote
 ROD = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://nordic-marine.dk/'
 
-# Side -> adresse på hvert sprog. En ny side skal ind her. machinery-damage.html er kun en kladde og er ikke med.
+# Side -> adresse på hvert sprog. En ny side skal ind her.
 SIDER = {
     'index.html':                   {'da': 'index.html'},
     'insurers.html':                {'da': 'forsikring.html'},
@@ -23,6 +23,9 @@ SIDER = {
     'fishing-and-small-craft.html': {'da': 'fiskeri-og-mindre-fartoejer.html'},
     'offshore.html':                {'da': 'offshore.html'},
     'wind-and-power.html':          {'da': 'vind-og-energi.html'},
+    'hull-and-machinery-damage.html': {'da': 'kasko-og-maskinskader.html'},
+    'cargo-damage.html':            {'da': 'lastskader.html'},
+    'repair-invoice-review.html':   {'da': 'regningsgennemgang.html'},
     'cases.html':                   {'da': 'sager.html'},
     'about.html':                   {'da': 'om.html'},
     'contact.html':                 {'da': 'kontakt.html'},

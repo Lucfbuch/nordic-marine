@@ -861,3 +861,16 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (max-width:900px){.foot .kol li.nr{padding:10px 0 2px}.foot .kol li.nr a{padding:2px 0 8px}}
 /* Bold address lines keep full-height figures */
 .contact dd,.kontakt dd{font-family:Franklin,"Libre Franklin",Arial,sans-serif}
+
+/* service pages: hull and machinery side by side with the firm's own photos, and one list under the other */
+.skrog .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(40px,5vw,80px);margin-top:clamp(28px,4.5vh,44px)}
+.skrog .par > div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,2.4vw,36px);align-items:start}
+.skrog h3{font:400 clamp(23px,1.9vw,30px)/1.2 Caslon,"Libre Caslon Text",Georgia,serif}
+.skrog .par p{margin-top:12px}
+.to h2.mel{margin:clamp(48px,8vh,76px) 0 24px}
+.ydelse nav.andre{padding-top:0}
+@media (max-width:1100px){.skrog .par{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:679px){.skrog .par > div{grid-template-columns:minmax(0,1fr)}.skrog .par > div > div{order:-1}.skrog img{aspect-ratio:1;object-fit:cover;object-position:50% 100%}}
+/* the last visible row keeps its line when draft rows are hidden below it */
+.rows > div:not([hidden]):not(:has(~ div:not([hidden]))){border-bottom:1px solid var(--rule)}
+.ydelse .rows dd a{display:inline;padding:4px 0;margin:0}

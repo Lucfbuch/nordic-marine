@@ -4,6 +4,7 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 
 - `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
 - `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
+- `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
 - `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
 - Søg efter `UDKAST` for logopladser og cases, der skal udfyldes af firmaet. De vises kun med `?draft` i adressen.
@@ -40,6 +41,6 @@ Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.
 - `index.html` og `insurers.html`: to citatpladser under "What clients say".
 - `about.html`: to linjers baggrund under hver surveyor.
 - `insurers.html`: trinene "Conflict check" og "Preliminary report" i forløbet.
-- `machinery-damage.html`: ny side om maskinskader. Den sender videre til `services.html` uden `?draft`. Når den er udfyldt: fjern linjen med `location.replace` i toppen, sæt den ind i `SIDER` i `sprog/byg.py`, og link til den fra `services.html`.
+- `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: rækker mærket "To be filled in". Skriv svaret ind, fjern `data-draft hidden` og `class="ex"`, og kør `sprog/byg.py`.
 
 Alt er mærket "Example". Fjern `data-draft hidden` på et element, når indholdet er rigtigt og godkendt.

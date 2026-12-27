@@ -4,6 +4,9 @@
 
 # ===== index.html =====
 
+Cargo damage
+Lastskader
+
 Independent marine surveyors in Svendborg, Denmark. Damage, cargo, liability and condition surveys for insurers and shipowners.
 Uafhængige marine surveyors i Svendborg. Besigtigelse af skader, last, ansvarsskader og skibes tilstand for forsikringsselskaber og rederier.
 
@@ -297,6 +300,9 @@ Baggrundsfilm: Adobe Stock
 
 # ===== insurers.html =====
 
+Marine surveys for insurers and claims handlers | Nordic Marine
+Skibsbesigtigelse for forsikringsselskaber | Nordic Marine
+
 Hull and machinery, cargo and liability surveys for insurers
 Besigtigelse af kasko-, maskin-, last- og ansvarsskader for forsikringsselskaber
 
@@ -320,9 +326,6 @@ Lastskader
 
 Liability and property damage
 Ansvars- og tingsskader
-
-Hull and machinery surveys for insurers | Nordic Marine
-Besigtigelse af kasko- og maskinskader | Nordic Marine
 
 Marine surveys for underwriters and claims handlers
 Besigtigelse for underwritere og skadebehandlere
@@ -401,6 +404,9 @@ Direkte numre
 
 # ===== services.html =====
 
+By service
+Efter ydelse
+
 Damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
 Besigtigelse af skader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
 
@@ -430,11 +436,14 @@ Send os oplysninger om skib, last eller anlæg, position, skadens dato og art og
 
 # ===== ships-and-cargo.html =====
 
+Condition surveys, scope of work for dry-docking, newbuilding supervision and purchase inspections for shipowners. Damage and cargo surveys for insurers.
+Tilstandsbesigtigelse, arbejdsbeskrivelse til dokning, tilsyn med nybygning og besigtigelse ved køb og salg for rederier samt skader og last for forsikring.
+
+Ship condition surveys and dry-docking | Nordic Marine
+Tilstandsbesigtigelse af skibe og dokning | Nordic Marine
+
 Ship damage, cargo and condition surveys
 Besigtigelse af skibsskader, last og tilstand
-
-Surveys of hull and machinery damage, cargo and condition, scope of work for dry-docking and repair invoice review, for insurers and shipowners.
-Besigtigelse af kasko- og maskinskader, last og tilstand, arbejdsbeskrivelse til dokning og gennemgang af reparationsregninger for forsikring og rederier.
 
 Damage surveys
 Skadebesigtigelse
@@ -447,9 +456,6 @@ Nybygning, ombygning og reparation
 
 Sale and purchase
 Køb og salg
-
-Ship damage, cargo and condition surveys | Nordic Marine
-Besigtigelse af skibsskader, last og tilstand | Nordic Marine
 
 Ship and cargo surveys
 Besigtigelse af skibe og last
@@ -914,3 +920,192 @@ Døgnvagt
 
 Our office on Jessens Mole in Svendborg.
 Vores kontor på Jessens Mole i Svendborg.
+
+# ===== hull-and-machinery-damage.html =====
+
+Hull and machinery damage survey
+Besigtigelse af kasko- og maskinskade
+
+Independent surveys of hull and machinery damage for insurers and shipowners: nature, cause and extent, scope of work and attendance during the repairs.
+Uafhængig besigtigelse af kasko- og maskinskader for forsikringsselskaber og rederier: skadens art, årsag og omfang, arbejdsbeskrivelse og opfølgning på værftet.
+
+Hull damage surveys
+Besigtigelse af kaskoskader
+
+Machinery damage surveys
+Besigtigelse af maskinskader
+
+Hull and machinery damage surveys | Nordic Marine
+Besigtigelse af kasko- og maskinskader | Nordic Marine
+
+Damage to hull, engines and other machinery, surveyed for hull insurers and owners before the repair starts.
+Skader på skrog, motorer og andet maskineri, besigtiget for kaskoforsikring og ejere, før reparationen begynder.
+
+Survey instruction: hull and machinery damage
+Bestilling af besigtigelse: kasko- eller maskinskade
+
+Engine make and type, if machinery damage
+Motorens fabrikat og type ved maskinskade
+
+Hull
+Skrog
+
+Damage after grounding, collision and fire. We survey on board, in dock or at the yard, before damaged plating is cropped.
+Skader efter grundstødning, kollision og brand. Vi besigtiger om bord, i dok eller på værftet, før de skadede plader bliver skåret ud.
+
+Engines and machinery
+Motorer og maskineri
+
+Call us before the engine is stripped. If it is already open, keep the parts until we have seen them.
+Ring til os, før motoren bliver skilt ad. Er den allerede åbnet, så gem delene, til vi har set dem.
+
+What you can instruct us to do
+Det kan I bestille
+
+The survey comes first. The rest is on your instruction.
+Besigtigelsen kommer først. Resten udfører vi, hvis I beder om det.
+
+Written, with photos, in English or Danish.
+Skriftlig, med fotos, på dansk eller engelsk.
+
+During the repairs
+Under reparationen
+
+Attendance at the yard for the insurer, or supervision for the owner.
+Opfølgning på værftet for forsikringsselskabet eller tilsyn for ejeren.
+
+The vessel caught fire off Langeland in December 2015. We represented the hull insurer until the wreck was lifted in February 2016.
+Skibet brød i brand ud for Langeland i december 2015. Vi repræsenterede kaskoforsikringen, indtil vraget blev løftet i februar 2016.
+
+Other services
+Andre ydelser
+
+# ===== cargo-damage.html =====
+
+Cargo damage and pre-shipment surveys
+Besigtigelse af lastskader og last før afskibning
+
+Cargo survey
+Lastbesigtigelse
+
+Independent surveys of damaged cargo and pre-shipment surveys for cargo insurers and owners. Condition and extent of damage recorded with photos.
+Uafhængig besigtigelse af skadet last og af last før afskibning for lastforsikring og ejere. Lastens tilstand og skadens omfang dokumenteres med fotos.
+
+Cargo damage surveys
+Besigtigelse af lastskader
+
+Pre-shipment surveys
+Besigtigelse før afskibning
+
+Cargo damage and pre-shipment surveys | Nordic Marine
+Lastskader og besigtigelse før afskibning | Nordic Marine
+
+Damaged cargo surveyed for cargo insurers and owners. We also survey cargo before shipment.
+Skadet last, besigtiget for lastforsikring og ejere. Vi besigtiger også last før afskibning.
+
+Survey instruction: cargo damage
+Bestilling af besigtigelse: lastskade
+
+Cargo and quantity
+Last og mængde
+
+Vessel, and where the cargo is now
+Skib, og hvor lasten er nu
+
+Contact at the cargo
+Kontaktperson ved lasten
+
+Before the cargo is sorted or scrapped
+Før lasten bliver sorteret eller kasseret
+
+Instruct us while the cargo is still where the damage was found. Once it has been sorted, sold or scrapped, the extent of the damage is hard to document.
+Kontakt os, mens lasten stadig er dér, hvor skaden blev opdaget. Når den er sorteret, solgt eller kasseret, er skadens omfang svær at dokumentere.
+
+We report in English or Danish.
+Vi rapporterer på dansk eller engelsk.
+
+Damaged cargo
+Skadet last
+
+Condition of the goods and extent of the damage, recorded with photos.
+Varernes tilstand og skadens omfang, dokumenteret med fotos.
+
+The condition of the cargo, recorded before it is shipped.
+Lastens tilstand, registreret før den bliver afskibet.
+
+Heavy components
+Tunge komponenter
+
+<a>Wind turbine components</a>, before shipment or after damage in transit.
+<a>Vindmøllekomponenter</a>, før afskibning eller efter transportskade.
+
+# ===== repair-invoice-review.html =====
+
+Send an invoice for review
+Send en regning til gennemgang
+
+What the invoice is checked against
+Det holder vi regningen op mod
+
+A ship in dock for damage repairs often has the owner’s own work done in the same yard stay. The scope of work states what belongs to the damage.
+Når et skib er i dok for at få repareret en skade, får rederiet ofte lavet sit eget arbejde i samme værftsophold. Arbejdsbeskrivelsen viser, hvad der hører til skaden.
+
+When to instruct us
+Hvornår I skal kontakte os
+
+Insurers
+Forsikringsselskaber
+
+Before the claim is settled.
+Før skadesagen bliver gjort op.
+
+Owners
+Rederier
+
+Before the invoice is paid.
+Før regningen bliver betalt.
+
+Ship not repaired yet
+Skibet er ikke repareret endnu
+
+Start with the <a>hull and machinery damage survey</a>. The scope of work can then be drawn up from it.
+Begynd med <a>besigtigelsen af kasko- eller maskinskaden</a>. Ud fra den kan vi udarbejde arbejdsbeskrivelsen.
+
+Repair invoice review for insurers and shipowners
+Gennemgang af reparationsregninger for forsikring og rederier
+
+Independent review of shipyard repair invoices for insurers and shipowners. The invoice is checked against the scope of work and the work carried out.
+Uafhængig gennemgang af værftets reparationsregning for forsikringsselskaber og rederier. Regningen holdes op mod arbejdsbeskrivelsen og det udførte arbejde.
+
+Repair invoice review for marine claims | Nordic Marine
+Gennemgang af reparationsregninger fra værfter | Nordic Marine
+
+The yard’s invoice checked against the scope of work and the work carried out, for the insurer or the owner.
+Værftets regning holdt op mod arbejdsbeskrivelsen og det udførte arbejde, for forsikringsselskabet eller rederiet.
+
+Yard and dates of the repair
+Værft og datoer for reparationen
+
+The yard’s invoice, with any extras
+Værftets regning med eventuelt ekstraarbejde
+
+Scope of work or survey report, if there is one
+Arbejdsbeskrivelse eller besigtigelsesrapport, hvis der er en
+
+What we check
+Det kontrollerer vi
+
+Invoice review is a separate instruction. It is not part of the damage survey unless you ask for it.
+Regningsgennemgang bestilles særskilt. Den er ikke en del af besigtigelsen, medmindre I beder om det.
+
+The work needed to repair the damage. If we surveyed the damage, we can draw up the scope as well.
+Det arbejde, der skal til for at udbedre skaden. Har vi besigtiget skaden, kan vi også udarbejde arbejdsbeskrivelsen.
+
+Work carried out
+Udført arbejde
+
+What was done at the yard. We can attend during the repairs if you instruct us before they start.
+Det, der er lavet på værftet. Vi kan følge reparationen, hvis I kontakter os, før den begynder.
+
+Condition surveys and docking
+Tilstandsbesigtigelse og dokning
