@@ -178,8 +178,8 @@ Besigtigelse af skader på vindmøller og kraftværker og opfølgning under repa
 Floating crane lifting a burnt wreck out of calm water inside an oil boom
 Flydekran løfter et udbrændt vrag op af stille vand inden for en flydespærring
 
-Umoe Ventus, burnt out off Bagenkop
-Umoe Ventus, udbrændt ved Bagenkop
+Wind farm service vessel, burnt out off Langeland
+Vindmølleserviceskib, udbrændt ud for Langeland
 
 December 2015
 December 2015
@@ -723,8 +723,8 @@ Send os oplysninger om vindmølle eller anlæg, sted, skadens dato og art og jer
 
 # ===== cases.html =====
 
-Cases and photos from marine damage surveys by Nordic Marine, including the fire and wreck removal of the wind farm service vessel Umoe Ventus.
-Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på vindmølleserviceskibet Umoe Ventus og fjernelsen af vraget.
+Cases and photos from marine damage surveys by Nordic Marine, including the fire on a wind farm service vessel and the removal of the wreck.
+Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på et vindmølleserviceskib og fjernelsen af vraget.
 
 Marine damage survey cases | Nordic Marine
 Sager om skader til søs | Nordic Marine
@@ -732,11 +732,11 @@ Sager om skader til søs | Nordic Marine
 One case in detail, and photos from other instructions. Clients are not named.
 Én sag i detaljer og fotos fra andre opgaver. Kunder nævnes ikke.
 
-Umoe Ventus: fire and wreck removal
-Umoe Ventus: brand og vragfjernelse
+Wind farm service vessel: fire and wreck removal
+Vindmølleserviceskib: brand og vragfjernelse
 
-Umoe Ventus was less than a year old and on charter to carry service technicians to the Borkum Riffgrund 1 offshore wind farm when she burnt out off Bagenkop, Langeland. We represented the vessel’s hull insurer. The wreck removal was carried out by J.A. Rederiet on behalf of another insurer.
-Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop på Langeland. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.
+The vessel was less than a year old and on charter to carry service technicians to an offshore wind farm when she burnt out off Langeland. We represented the vessel’s hull insurer. The wreck removal was carried out by a salvage company on behalf of another insurer.
+Skibet var under et år gammelt og chartret til at sejle serviceteknikere til en havvindmøllepark, da det udbrændte ud for Langeland. Vi repræsenterede skibets kaskoforsikring. Et bjærgningsfirma fjernede vraget på vegne af et andet forsikringsselskab.
 
 23 December 2015
 23. december 2015
@@ -750,8 +750,8 @@ Vraget ligger tæt på kysten, mens dårligt vejr forsinker bjærgningen.
 12 February 2016
 12. februar 2016
 
-The wreck is fragile and full of sand, and the slings must be placed exactly to keep the centre of gravity right. The floating crane Sanna A lifts it with her main crane and two parallel cranes of 125 tonnes each.
-Vraget er skrøbeligt og fyldt med sand, og stropperne skal placeres helt præcist, for at tyngdepunktet ligger rigtigt. Flydekranen Sanna A løfter det med sin hovedkran og to parallelle kraner på hver 125 ton.
+The wreck is fragile and full of sand, and the slings must be placed exactly to keep the centre of gravity right. A floating crane lifts it with her main crane and two parallel cranes of 125 tonnes each.
+Vraget er skrøbeligt og fyldt med sand, og stropperne skal placeres helt præcist, for at tyngdepunktet ligger rigtigt. En flydekran løfter det med sin hovedkran og to parallelle kraner på hver 125 ton.
 
 Instructed by
 Opdragsgiver
@@ -764,12 +764,6 @@ Vores opgave
 
 Represented the hull insurer during the wreck removal
 Repræsenterede kaskoforsikringen, mens vraget blev fjernet
-
-Press
-Presse
-
-<a>TV 2 Fyn</a>, <a>Maritime Danmark</a> (in Danish)
-<a>TV 2 Fyn</a>, <a>Maritime Danmark</a>
 
 Large blue engine block standing on steel supports
 Stor blå motorblok på stålbukke
