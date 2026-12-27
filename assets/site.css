@@ -581,3 +581,94 @@ p.wrap.kladde{margin-bottom:40px}
   .faces .bag{grid-column:1/-1}
 }
 .kladde a{display:inline-block;padding:8px 0}
+
+/* review of the subpages, 27 December */
+.hoved .wrap{grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+.hoved p{max-width:36em}
+.hoved .acts{margin-top:10px}
+.bred{height:min(46vh,440px)}
+.op0{padding-top:0}
+.fotos.op{padding-bottom:0}
+.to figure.ved{margin:30px 0 0;max-width:420px}
+.to figure.ved.hoej{max-width:280px}
+.ved figcaption{margin-top:8px;font-size:15px;color:#5B6880}
+.rows dt a{color:inherit}
+.omr{font-size:17px}
+.omr a{display:inline-block;padding:6px 0}
+/* instruct band with the three surveyors */
+.baand{background:var(--mist);padding:clamp(64px,10vh,110px) 0}
+.baand .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:40px clamp(40px,7vw,110px);align-items:start}
+.baand .wrap > :only-child{grid-column:1/-1}
+.baand h2{font:400 clamp(28px,2.5vw,42px)/1.15 CaslonD,"Libre Caslon Display",Georgia,serif}
+.baand .b1 > p{margin-top:14px;max-width:34em}
+.baand .acts{margin-top:24px}
+.baand .felt{margin-top:18px;columns:2;column-gap:40px;color:var(--navy);max-width:38em}
+.baand .felt li{padding:5px 0 5px 18px;position:relative;break-inside:avoid}
+.baand .felt li::before{content:"";position:absolute;left:0;top:.95em;width:8px;height:1px;background:var(--navy)}
+.folk{display:grid;gap:0}
+.folk li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:18px;align-items:center;padding:14px 0;border-top:1px solid #C3CCD9}
+.folk li:last-child{border-bottom:1px solid #C3CCD9}
+.folk img{width:72px;height:72px;object-fit:cover;object-position:50% 18%;border-radius:50%}
+.folk b{display:block;font:400 21px/1.25 Caslon,"Libre Caslon Text",Georgia,serif;color:var(--navy)}
+.folk span{display:block;font-size:15px;line-height:1.4}
+.folk a{display:inline-block;padding:6px 0 2px;font-weight:600}
+/* case teaser */
+.sagkort{padding:0 0 clamp(96px,17vh,190px)}
+.sagkort .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.sagkort figure{margin:0}
+.sagkort img{aspect-ratio:4/5;object-fit:cover}
+.sagkort .over{font-size:15px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--red,#AD121E)}
+.sagkort h2{font:400 clamp(28px,2.5vw,42px)/1.15 CaslonD,"Libre Caslon Display",Georgia,serif;margin-top:8px}
+.sagkort h2 + p{margin-top:16px;max-width:34em}
+.sagkort .go{margin-top:14px}
+/* other areas as a line of links */
+nav.andre{padding:clamp(44px,7vh,72px) 0;border-top:0}
+nav.andre .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 34px}
+nav.andre span{position:static;font:400 16px/1.4 Franklin,"Libre Franklin",Arial,sans-serif;color:#5B6880}
+nav.andre a{position:static;display:inline-block;height:auto;overflow:visible;background:none;color:var(--navy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;font:400 clamp(21px,1.7vw,26px)/1.3 Caslon,"Libre Caslon Text",Georgia,serif;padding:8px 0}
+nav.andre a::after{content:none}
+/* services */
+.kort em{display:inline-block;margin-top:12px;font:600 16px/1.3 Franklin,"Libre Franklin",Arial,sans-serif;font-style:normal;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
+.find{columns:2;column-gap:48px}
+.find li{break-inside:avoid;border-top:1px solid var(--rule)}
+.find a{display:block;padding:14px 0;color:var(--navy);text-decoration:none;font-weight:600}
+.find a:hover{text-decoration:underline;text-underline-offset:.22em}
+/* steps as numbers in a row */
+.trin.tal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:28px clamp(24px,3vw,48px);margin-top:36px;counter-reset:trin}
+.trin.tal li{display:block;padding:20px 0 0;border-top:1px solid var(--navy);border-bottom:0;counter-increment:trin}
+.trin.tal li[hidden]{display:none}
+.trin.tal li::before{content:counter(trin);display:block;font:400 34px/1 CaslonD,"Libre Caslon Display",Georgia,serif;color:var(--navy);margin-bottom:14px}
+.trin.tal strong{display:block;margin-bottom:6px}
+/* cases */
+.cases .first{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
+.cases .first p{margin:18px 0 6px}
+.tid{margin:18px 0 26px}
+.tid li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid #C3CCD9}
+.tid b{font-weight:600;color:var(--navy)}
+.cases .first dl{margin-top:0}
+/* about */
+.crew.side1 .faces{grid-template-columns:repeat(3,minmax(0,300px));gap:32px}
+.kort-l{display:inline-block;padding:8px 0}
+@media (max-width:900px){
+  .baand .wrap,.sagkort .wrap{grid-template-columns:minmax(0,1fr)}
+  .sagkort figure{max-width:300px}
+  .cases .first{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:679px){
+  .top .logo img{width:165px}
+  .bred{height:34vh}
+  .baand .felt,.find{columns:1}
+  .shots li.hoej img,.fotos li.hoej img{aspect-ratio:3/4}
+  .shots{align-items:start}
+  .to figure.ved.hoej{max-width:220px}
+  .crew.side1 .faces{grid-template-columns:1fr;gap:26px}
+  .tid li{grid-template-columns:minmax(0,1fr);gap:2px}
+  .kort a{height:auto;background:var(--navy)}
+  .kort a img{position:relative;inset:auto;height:auto;aspect-ratio:16/9;display:block}
+  .kort a::after{content:none}
+  .kort span{position:static;display:block;padding:16px 18px 20px}
+  .sagkort{padding-bottom:76px}
+}
+#h-t{font-size:clamp(32px,3.1vw,52px);line-height:1.12}
+.rows dt a{display:inline-block;padding:4px 0;margin:-4px 0}
+.cases dd a,.rows dd a{display:inline-block;padding:7px 0;margin:-7px 0}
