@@ -940,7 +940,9 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (min-width:680px){
   .crew .faces,.crew.side1 .faces{grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
   .faces li{display:grid;grid-template-rows:subgrid;grid-row:span 6;row-gap:0;align-content:start;justify-items:start;padding-bottom:48px}
-  .faces img{grid-row:1}.faces h3{grid-row:2}.faces li > p{grid-row:3}.faces li > .nb,.faces .tl{grid-row:4}.faces .ml{grid-row:5}.faces li > .bag{grid-row:6}
+  /* the photo lies over a box of the same shape: Firefox counts a photo's own 800 px when it sets the height of shared rows */
+  .faces li{position:relative}.faces li::before{content:"";grid-row:1;justify-self:stretch;aspect-ratio:3/4}
+  .faces img{position:absolute;top:0;left:0;grid-area:auto}.faces h3{grid-row:2}.faces li > p{grid-row:3}.faces li > .nb,.faces .tl{grid-row:4}.faces .ml{grid-row:5}.faces li > .bag{grid-row:6}
 }
 @media (min-width:1180px){
   .crew .faces,.crew.side1 .faces{grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px}
@@ -963,6 +965,8 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .faces .ml{justify-self:start;padding:8px 0 10px}
 }
 @media (max-width:359px){.faces li{grid-template-columns:104px minmax(0,1fr);column-gap:14px}}
+/* smallest phones: a long button takes two lines instead of running off the screen */
+@media (max-width:359px){.btn{max-width:100%;padding:8px 20px;white-space:normal;line-height:1.3}}
 
 /* Skibet: den del, musen er over, tegnes op i rødt, og resten træder tilbage (site.js sætter data-on) */
 .skib .op path{vector-effect:none;stroke:var(--red);stroke-width:2.4;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;opacity:0;transition:opacity .2s ease,stroke-dashoffset 0s .2s}
@@ -988,6 +992,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
 
 /* Tegningerne på områdesiderne: på telefon kan de skubbes sidelæns, så alle bogstaver kan nås */
 .stryg{display:none}
+.rul:focus-visible{outline-offset:-3px}
 @media (max-width:679px){
   .stryg{display:block;margin-top:8px;font-size:15px;color:#4A5870}
   .rul{overflow-x:auto;overscroll-behavior-x:contain;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 10px}
