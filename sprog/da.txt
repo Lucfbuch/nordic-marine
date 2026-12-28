@@ -106,24 +106,6 @@ Med 25 års erfaring som marine surveyors sørger vi for, at hver kasko-, maskin
 Survey instruction
 Bestilling af besigtigelse
 
-Vessel, cargo or plant
-Skib, last eller anlæg
-
-Position, port or yard
-Position, havn eller værft
-
-Date and nature of the damage
-Skadens dato og art
-
-Contact on board or at the yard
-Kontaktperson om bord eller på værftet
-
-Your claim reference
-Jeres skadenummer
-
-Your name and phone number
-Dit navn og telefonnummer
-
 Send an instruction
 Bestil en besigtigelse
 
@@ -220,11 +202,11 @@ Stævnen af et skib i dok med en dyb, lodret bule i pladerne
 Indented bow, in dock
 Indtrykket stævn, i dok
 
-Independence and confidentiality
-Uafhængighed og fortrolighed
+Confidentiality
+Fortrolighed
 
-We do not sell or repair vessels, and we have no interest in the outcome of the claim.
-Vi hverken sælger eller reparerer skibe, og vi har ingen interesse i skadesagens udfald.
+We do not publish who we work for.
+Vi offentliggør ikke, hvem vi arbejder for.
 
 The team
 Vores folk
@@ -244,12 +226,6 @@ Portræt af Johnny L. Pedersen
 Portrait of Christian S. Meyer
 Portræt af Christian S. Meyer
 
-Portrait of Johannes Odder
-Portræt af Johannes Odder
-
-Nautical surveyor, subcontractor from 4S Maritime
-Nautisk surveyor, underleverandør fra 4S Maritime
-
 The surveyors
 Vores surveyors
 
@@ -268,8 +244,8 @@ Telefonen bliver taget hele døgnet. Kontor: <a>+45 62 21 58 63</a>
 Or write to <a>info@nordic-marine.dk</a>
 Eller skriv til <a>info@nordic-marine.dk</a>
 
-Copy email address and checklist
-Kopiér mailadresse og tjekliste
+Copy email address
+Kopiér mailadressen
 
 Email
 Mail
@@ -431,9 +407,6 @@ Skibe og maskineri, der arbejder offshore.
 Wind turbines and power plants.
 Vindmøller og kraftværker.
 
-Send us the vessel, cargo or plant, the position, the date and nature of the damage, and your claim reference. The rest can follow by phone.
-Send os oplysninger om skib, last eller anlæg, position, skadens dato og art og jeres skadenummer. Resten kan vi tage på telefon.
-
 # ===== ships-and-cargo.html =====
 
 Condition surveys, scope of work for dry-docking, newbuilding supervision and purchase inspections for shipowners. Damage and cargo surveys for insurers.
@@ -466,12 +439,6 @@ Besigtigelse af skader, last og tilstand for kasko- og lastforsikring og for red
 Survey instruction: ship or cargo
 Bestilling af besigtigelse: skib eller last
 
-Vessel name and type
-Skibets navn og type
-
-Cargo and quantity, if a cargo claim
-Last og mængde, hvis det er en lastskade
-
 Docking, conversion or sale
 Dokning, ombygning eller salg
 
@@ -484,8 +451,8 @@ Vi møder op om bord, i dok eller på værftet og registrerer skaden, som den er
 Nature, cause and extent of hull and machinery damage, with photos.
 Kasko- og maskinskadens art, årsag og omfang, med fotos.
 
-Survey of damaged cargo, and pre-shipment surveys.
-Besigtigelse af skadet last og besigtigelse før afskibning.
+Survey of damaged cargo.
+Besigtigelse af skadet last.
 
 The yard’s invoice checked against the scope and the work carried out.
 Værftets regning holdt op mod arbejdsbeskrivelsen og det udførte arbejde.
@@ -505,29 +472,17 @@ Skib i dok
 Before docking, conversion or sale
 Før dokning, ombygning eller salg
 
-Surveys and supervision for owners, lenders, buyers and sellers.
-Besigtigelse og tilsyn for rederier, långivere, købere og sælgere.
+Surveys and supervision for owners, buyers and sellers.
+Besigtigelse og tilsyn for rederier, købere og sælgere.
 
 Docking, condition or purchase survey
 Dokning, tilstandsbesigtigelse eller køb
 
-Docking date or place of inspection
-Dokningsdato eller sted for besigtigelsen
-
-Yard
-Værft
-
-Work wanted
-Ønsket arbejde
-
-Your name and phone
-Dit navn og telefonnummer
-
 Ask about a docking, condition or purchase survey
 Spørg om dokning, tilstand eller køb
 
-For owners, lenders and investors who need an accurate appraisal of a ship. Report with photos.
-For rederier, långivere og investorer, der skal have en præcis vurdering af et skib. Rapport med fotos.
+For owners who need an accurate appraisal of a ship. Report with photos.
+For rederier, der skal have en præcis vurdering af et skib. Rapport med fotos.
 
 A scope of work that all the yards quote for, and attendance in dock.
 En arbejdsbeskrivelse, som alle værfter giver tilbud på, og opfølgning i dokken.
@@ -540,9 +495,6 @@ Besigtigelse og rådgivning til køber eller sælger.
 
 Other areas
 Andre områder
-
-Send us the vessel’s name and position, the date and nature of the damage, and your claim reference. For a cargo claim, add the cargo and quantity. The rest can follow by phone.
-Send os skibets navn og position, skadens dato og art og jeres skadenummer. Ved en lastskade også last og mængde. Resten kan vi tage på telefon.
 
 # ===== fishing-and-small-craft.html =====
 
@@ -576,15 +528,6 @@ Fiskefartøjer, yachter og andre mindre fartøjer, besigtiget for forsikringssel
 Survey instruction: fishing vessel or small craft
 Bestilling af besigtigelse: fiskefartøj eller mindre fartøj
 
-Harbour or yard
-Havn eller værft
-
-Owner or skipper, with phone number
-Ejer eller skipper, med telefonnummer
-
-Insurer and claim reference
-Forsikringsselskab og skadenummer
-
 For insurers, skippers and owners
 For forsikring, skippere og ejere
 
@@ -615,9 +558,6 @@ Reparation og ombygning
 Scope of work, and supervision of repair or conversion.
 Arbejdsbeskrivelse og tilsyn med reparation eller ombygning.
 
-Send us the vessel’s name, the harbour or yard, the date and nature of the damage, the owner or skipper, and your claim reference. The rest can follow by phone.
-Send os fartøjets navn, havn eller værft, skadens dato og art, ejer eller skipper og jeres skadenummer. Resten kan vi tage på telefon.
-
 # ===== offshore.html =====
 
 Offshore vessel damage surveys and repair supervision
@@ -638,15 +578,6 @@ Besigtigelse for forsikringsselskaber og ejere af skibe og maskineri, der arbejd
 Survey instruction: offshore
 Bestilling af besigtigelse: offshore
 
-Vessel or installation
-Skib eller installation
-
-Position or port
-Position eller havn
-
-Contact on board or on site
-Kontaktperson om bord eller på stedet
-
 What we survey offshore
 Det besigtiger vi offshore
 
@@ -664,9 +595,6 @@ Arbejdsbeskrivelse før dokning og opfølgning i dokken.
 
 Damage to installations, quays and other vessels.
 Skader på installationer, kajer og andre skibe.
-
-Send us the name and position of the vessel or installation, the date and nature of the damage, and your claim reference. The rest can follow by phone.
-Send os navn og position på skibet eller installationen, skadens dato og art og jeres skadenummer. Resten kan vi tage på telefon.
 
 # ===== wind-and-power.html =====
 
@@ -700,17 +628,8 @@ Skadebesigtigelse for forsikringsselskaber og ejere af vindmøller og kraftværk
 Survey instruction: wind or power
 Bestilling af besigtigelse: vind eller energi
 
-Turbine, plant or component
-Vindmølle, anlæg eller komponent
-
-Site address or position
-Adresse eller position
-
-Contact on site
-Kontaktperson på stedet
-
-We survey the damage on site and attend during the repairs. Components are surveyed before shipment, or after damage in transit. We report in English or Danish.
-Vi besigtiger skaden på stedet og følger reparationen. Komponenter besigtiges før afsendelse eller efter en transportskade. Vi rapporterer på dansk eller engelsk.
+We survey damage to wind turbines on land and at sea, also after a fire. Components are surveyed once they are ashore at the repair shop, and we attend during the repairs. We report in English or Danish.
+Vi besigtiger skader på vindmøller på land og til havs, også efter brand. Komponenter besigtiges, når de er kommet på land hos reparatøren, og vi følger reparationen. Vi rapporterer på dansk eller engelsk.
 
 Workers in high-visibility jackets beside a large round steel structure on a trailer with many wheels
 Arbejdere i refleksjakker ved en stor, rund stålkonstruktion på en blokvogn med mange hjul
@@ -729,9 +648,6 @@ Komponentens tilstand og skadens omfang.
 
 On your instruction, we check the invoice against the scope and the work carried out.
 Hvis I ønsker det, holder vi regningen op mod arbejdsbeskrivelsen og det udførte arbejde.
-
-Send us the turbine or plant, the site, the date and nature of the damage, and your claim reference. The rest can follow by phone.
-Send os oplysninger om vindmølle eller anlæg, sted, skadens dato og art og jeres skadenummer. Resten kan vi tage på telefon.
 
 # ===== hull-and-machinery-damage.html =====
 
@@ -755,9 +671,6 @@ Skader på skrog, motorer og andet maskineri, besigtiget for kaskoforsikring og 
 
 Survey instruction: hull and machinery damage
 Bestilling af besigtigelse: kasko- eller maskinskade
-
-Engine make and type, if machinery damage
-Motorens fabrikat og type ved maskinskade
 
 Hull
 Skrog
@@ -797,44 +710,29 @@ Andre ydelser
 
 # ===== cargo-damage.html =====
 
-Cargo damage and pre-shipment surveys
-Besigtigelse af lastskader og last før afskibning
-
 Cargo survey
 Lastbesigtigelse
 
-Independent surveys of damaged cargo and pre-shipment surveys for cargo insurers and owners. Condition and extent of damage recorded with photos.
-Uafhængig besigtigelse af skadet last og af last før afskibning for lastforsikring og ejere. Lastens tilstand og skadens omfang dokumenteres med fotos.
+Independent surveys of damaged cargo for cargo insurers and owners. Condition and extent of damage recorded with photos.
+Uafhængig besigtigelse af skadet last for lastforsikring og ejere. Lastens tilstand og skadens omfang dokumenteres med fotos.
 
 Cargo damage surveys
 Besigtigelse af lastskader
 
-Pre-shipment surveys
-Besigtigelse før afskibning
+Cargo damage surveys | Nordic Marine
+Besigtigelse af lastskader | Nordic Marine
 
-Cargo damage and pre-shipment surveys | Nordic Marine
-Lastskader og besigtigelse før afskibning | Nordic Marine
-
-Damaged cargo surveyed for cargo insurers and owners. We also survey cargo before shipment.
-Skadet last, besigtiget for lastforsikring og ejere. Vi besigtiger også last før afskibning.
+Damaged cargo surveyed for cargo insurers and owners.
+Skadet last, besigtiget for lastforsikring og ejere.
 
 Survey instruction: cargo damage
 Bestilling af besigtigelse: lastskade
 
-Cargo and quantity
-Last og mængde
+Before the cargo is moved
+Før lasten bliver flyttet
 
-Vessel, and where the cargo is now
-Skib, og hvor lasten er nu
-
-Contact at the cargo
-Kontaktperson ved lasten
-
-Before the cargo is sorted or scrapped
-Før lasten bliver sorteret eller kasseret
-
-Instruct us while the cargo is still where the damage was found. Once it has been sorted, sold or scrapped, the extent of the damage is hard to document.
-Kontakt os, mens lasten stadig er dér, hvor skaden blev opdaget. Når den er sorteret, solgt eller kasseret, er skadens omfang svær at dokumentere.
+Instruct us while the cargo is still where the damage was found. Once it has been moved or repaired, the extent of the damage is hard to document.
+Kontakt os, mens lasten stadig er dér, hvor skaden blev opdaget. Når den er flyttet eller repareret, er skadens omfang svær at dokumentere.
 
 We report in English or Danish.
 Vi rapporterer på dansk eller engelsk.
@@ -845,14 +743,11 @@ Skadet last
 Condition of the goods and extent of the damage, recorded with photos.
 Varernes tilstand og skadens omfang, dokumenteret med fotos.
 
-The condition of the cargo, recorded before it is shipped.
-Lastens tilstand, registreret før den bliver afskibet.
-
 Heavy components
 Tunge komponenter
 
-<a>Wind turbine components</a>, before shipment or after damage in transit.
-<a>Vindmøllekomponenter</a>, før afskibning eller efter transportskade.
+<a>Wind turbine components</a>, after damage in transit.
+<a>Vindmøllekomponenter</a>, efter transportskade.
 
 # ===== repair-invoice-review.html =====
 
@@ -897,15 +792,6 @@ Gennemgang af reparationsregninger fra værfter | Nordic Marine
 
 The yard’s invoice checked against the scope of work and the work carried out, for the insurer or the owner.
 Værftets regning holdt op mod arbejdsbeskrivelsen og det udførte arbejde, for forsikringsselskabet eller rederiet.
-
-Yard and dates of the repair
-Værft og datoer for reparationen
-
-The yard’s invoice, with any extras
-Værftets regning med eventuelt ekstraarbejde
-
-Scope of work or survey report, if there is one
-Arbejdsbeskrivelse eller besigtigelsesrapport, hvis der er en
 
 What we check
 Det kontrollerer vi
@@ -992,8 +878,8 @@ Marine surveyors i Svendborg siden 2001 | Nordic Marine
 Marine surveyors in Svendborg, working worldwide
 Marine surveyors fra Svendborg med opgaver i hele verden
 
-Nordic Marine Consult is an independent firm with three surveyors of its own and a nautical surveyor who works with us as a subcontractor from 4S Maritime. We travel to where the vessel is, in Denmark and abroad. Our office is on Jessens Mole in Svendborg, Denmark.
-Nordic Marine Consult er et uafhængigt firma med tre egne surveyors og en nautisk surveyor, der arbejder for os som underleverandør fra 4S Maritime. Vi rejser derhen, hvor skibet er, i Danmark og udlandet. Kontoret ligger på Jessens Mole i Svendborg.
+Nordic Marine Consult is an independent firm with three surveyors. We travel to where the vessel is, in Denmark and abroad. Our office is on Jessens Mole in Svendborg, Denmark.
+Nordic Marine Consult er et uafhængigt firma med tre surveyors. Vi rejser derhen, hvor skibet er, i Danmark og udlandet. Kontoret ligger på Jessens Mole i Svendborg.
 
 The office on Jessens Mole
 Kontoret på Jessens Mole
@@ -1004,8 +890,8 @@ Hvem ringer til os
 We are instructed by hull, cargo and liability insurers, and by owners who need a condition survey, a scope of work or supervision at the yard. We also survey damage to wind turbines and power plants.
 Vi arbejder for kasko-, last- og ansvarsforsikringsselskaber og for rederier og ejere, der har brug for en tilstandsbesigtigelse, en arbejdsbeskrivelse eller tilsyn på værftet. Vi besigtiger også skader på vindmøller og kraftværker.
 
-We do not sell or repair vessels ourselves.
-Vi hverken sælger eller reparerer selv skibe.
+You will find no client list and no client logos on this website, and cases are described without naming the client.
+Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.
 
 # ===== contact.html =====
 
@@ -1018,11 +904,8 @@ Kontakt en marine surveyor, døgnvagt | Nordic Marine
 Jessens Mole 1<br>5700 Svendborg, Denmark<br><a>Show on map</a>
 Jessens Mole 1<br>5700 Svendborg<br><a>Vis på kort</a>
 
-What to send
-Det skal vi bruge
-
-The button opens an email with these lines ready to fill in.
-Knappen åbner en mail, hvor linjerne er klar til at blive udfyldt.
+Direct contact
+Direkte kontakt
 
 # ===== privacy.html =====
 
@@ -1123,12 +1006,6 @@ Vi offentliggør ikke, hvem vi arbejder for. Du finder hverken kundeliste eller 
 
 Case: Wind farm service vessel, burnt out off Langeland
 Sag: Vindmølleserviceskib, udbrændt ud for Langeland
-
-To
-Til
-
-Subject
-Emne
 
 Machinery
 Maskineri
@@ -1245,14 +1122,14 @@ Vinger og nav
 Main shaft and bearing
 Hovedaksel og hovedleje
 
-Condition of the component before shipment or after damage in transit.
-Komponentens tilstand før afskibning eller efter en transportskade.
+Surveyed once the component is ashore at the repair shop.
+Besigtiges, når komponenten er kommet på land hos reparatøren.
 
 Gearbox
 Gearkasse
 
-Surveyed on site, with attendance during the repairs.
-Besigtiget på stedet, med tilsyn under reparationen.
+Surveyed at the repair shop, with attendance during the repairs.
+Besigtiges hos reparatøren, med tilsyn under reparationen.
 
 Generator
 Generator
@@ -1308,20 +1185,14 @@ Stykgods
 Condition of the goods. Call us before they are moved.
 Varernes tilstand. Ring til os, før de bliver flyttet.
 
-Cargo in bulk
-Bulklast
-
-Extent of the damage, surveyed before the cargo is sorted.
-Skadens omfang, før lasten bliver sorteret.
-
 Tank top and bilges
 Tanktop og rendestene
 
 Damage to the bottom of the hold, recorded with photos.
 Skader på bunden af lastrummet, dokumenteret med fotos.
 
-Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. General cargo is drawn as steel coils, bulk cargo as a trimmed stow.
-Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Stykgods er tegnet som stålruller, bulklast som trimmet last.
+Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. General cargo is drawn as steel coils.
+Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Stykgods er tegnet som stålruller.
 
 <b>Damage to something else?</b> The drawing shows examples. Call or write, and we will tell you whether we can survey it.
 <b>Er skaden en anden?</b> Tegningen viser eksempler. Ring eller skriv, så siger vi, om vi kan besigtige den.
