@@ -130,21 +130,14 @@
      With a mouse the film follows the row that is pointed at. Without one the films follow each other, and a line runs under the row. */
   function rows(scene){
     var list=document.getElementById('p-'+scene.dataset.side), lis=$$('li[data-k]',list), layers={}, mouse=matchMedia('(hover: hover)').matches,
-        wide=matchMedia('(min-width: 1024px)').matches, main=films.filter(function(f){return f.side===scene})[0],
+        main=films.filter(function(f){return f.side===scene})[0],
         base=main&&main.v.dataset.film, order=[], now=base, held=false, timer, seen=true;
     if(!base||!lis.length)return;
     $$('.lag[data-k]',scene).forEach(function(el){
       var k=el.dataset.k, l=layers[k]={k:k,el:el,img:el.querySelector('img'),v:el.querySelector('video')};
-      /* The yacht is seen from above where the picture is wide and bow on where it is tall */
-      l.film=k==='yacht'&&!wide?'yachtb':k;
+      l.film=k;
       l.v.muted=true;
       l.v.addEventListener('playing',function(){l.v.classList.add('on')});
-      /* This one does not loop by itself: the end fades to the first picture */
-      if(k==='yacht')l.v.addEventListener('timeupdate',function(){
-        var t=l.v.currentTime, d=l.v.duration;
-        if(d&&isFinite(d)&&d-t<.9)l.v.classList.remove('on');
-        else if(t>.05&&t<1&&!l.v.paused)l.v.classList.add('on');
-      });
     });
     lis.forEach(function(li){order=order.concat(li.dataset.k.split(' '))});
     function shown(){return scene.classList.contains('paa')&&seen&&!document.hidden}
@@ -164,11 +157,10 @@
     }
     function show(k){
       if(k!==base&&!layers[k])return;
-      var change=k!==now, l=layers[k];
+      var l=layers[k];
       now=k;
       Object.keys(layers).forEach(function(n){layers[n].el.classList.toggle('vis',n===k)});
       if(l){
-        if(change&&(k==='yacht')&&l.v.currentTime>0){l.v.classList.remove('on');l.v.currentTime=0}
         start(l);
       }else if(main.covered){main.covered=false;sync()}
       /* The film that is covered runs on until the fade is over */
@@ -178,7 +170,7 @@
         if(li.dataset.k.split(' ').indexOf(k)>-1){li.style.setProperty('--tid',time(k)+'ms');void li.offsetWidth;li.classList.add('nu')}
       });
     }
-    function time(k){return k==='yacht'?7000:8000}
+    function time(){return 8000}
     /* On a pointed row with two films they take turns. Without a mouse all films of the side do. */
     function next(){
       var li=held&&lis.filter(function(x){return x.dataset.k.split(' ').indexOf(now)>-1})[0], r=held?(li?li.dataset.k.split(' '):[]):mouse?[]:order;

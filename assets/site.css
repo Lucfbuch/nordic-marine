@@ -1480,9 +1480,11 @@ main p,main dd,main figcaption{text-wrap:pretty}
   /* A motif in the middle of the picture is moved up, clear of the text, and the picture below it fades into the navy */
   .scene .lag{background:var(--navy)}
   .scene[data-side="sea"]{--op:8%}
-  .scene .lag{--op:0%}.scene .lag[data-k="yacht"]{--op:21%}.scene .lag[data-k="cargo"]{--op:20%}.scene .lag[data-k="farm"]{--op:15%}
-  .scene[data-side="sea"]>:is(img,video),.scene .lag:is([data-k="yacht"],[data-k="cargo"],[data-k="farm"])>:is(img,video){inset:calc(var(--op) * -1) 0 var(--op);-webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 98%);mask-image:linear-gradient(to bottom,#000 58%,transparent 98%)}
+  .scene .lag{--op:0%}.scene .lag[data-k="cargo"]{--op:20%}.scene .lag[data-k="farm"]{--op:15%}
+  .scene[data-side="sea"]>:is(img,video),.scene .lag:is([data-k="cargo"],[data-k="farm"])>:is(img,video){inset:calc(var(--op) * -1) 0 var(--op);-webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 98%);mask-image:linear-gradient(to bottom,#000 58%,transparent 98%)}
 }
+/* The large yacht lies to the right in the picture */
+.scene .lag[data-k="yacht-havn"]>:is(img,video){object-position:78% 40%}
 @media (max-width:1023px){.scene .lag::after{content:"";position:absolute;inset:0;background:rgba(7,20,43,.22)}}
 .hvor li{position:relative}
 .hvor li.nu::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:-1px;height:2px;background:#fff;transform-origin:0 50%;animation:raekke var(--tid,8s) linear both}
