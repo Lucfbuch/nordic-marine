@@ -267,9 +267,6 @@ Rapport
 A written report with photos on the nature, cause and extent of the damage.
 En skriftlig rapport med fotos om skadens art, årsag og omfang.
 
-Send what you have. The rest can follow by phone.
-Send det, I har. Resten kan vi tage på telefon.
-
 Direct numbers
 Direkte numre
 
@@ -321,9 +318,6 @@ Vi møder op om bord, i dok eller på værftet og registrerer skaden, som den er
 
 Nature, cause and extent of hull and machinery damage, with photos.
 Kasko- og maskinskadens art, årsag og omfang, med fotos.
-
-Survey of damaged cargo.
-Besigtigelse af skadet last.
 
 The yard’s invoice checked against the scope and the work carried out.
 Værftets regning holdt op mod arbejdsbeskrivelsen og det udførte arbejde.
@@ -518,9 +512,6 @@ Under reparationen
 
 Attendance at the yard for the insurer, or supervision for the owner.
 Opfølgning på værftet for forsikringsselskabet eller tilsyn for ejeren.
-
-The fire was in December 2015. We represented the hull insurer until the wreck was lifted in February 2016.
-Branden var i december 2015. Vi repræsenterede kaskoforsikringen, indtil vraget blev løftet i februar 2016.
 
 # ===== cargo-damage.html =====
 
@@ -752,9 +743,6 @@ Sag: Umoe Ventus, udbrændt ved Bagenkop
 Machinery
 Maskineri
 
-Engine damage, surveyed before the repair starts.
-Motorskader, besigtiget før reparationen går i gang.
-
 Cargo
 Last
 
@@ -786,14 +774,8 @@ Tilstanden af rorblad, rorhorn, rorstamme og styremaskine.
 Propeller
 Skrue
 
-Damage to blades, hub or cap, recorded with photos.
-Skader på blade, nav eller kappe, dokumenteret med fotos.
-
 Shaft line
 Akselledning
-
-Stern tube, bearings and seals, in the scope of work.
-Stævnrør, lejer og tætninger i arbejdsbeskrivelsen.
 
 Hull plating
 Skrogplader
@@ -807,17 +789,8 @@ Skematisk tegning, ikke i skala. Vist med halvbalanceret ror på rorhorn og olie
 Rudder and propeller
 Ror og skrue
 
-Damage survey after grounding or collision.
-Skadebesigtigelse efter grundstødning eller kollision.
-
 Engine and shaft
 Motor og aksel
-
-Cause and extent of the damage, and attendance during repairs.
-Skadens årsag og omfang, og tilsyn under reparationen.
-
-Grounding and collision damage, surveyed before repairs start.
-Skader efter grundstødning og kollision, besigtiget før reparationen går i gang.
 
 Whole vessel
 Hele fartøjet
@@ -830,9 +803,6 @@ Skematisk tegning, ikke i skala. En hæktrawler til Nordsøen, set fra siden og 
 
 Vessel and installation
 Fartøj og anlæg
-
-Damage to engines and propulsion, with a written report.
-Skader på motorer og fremdrivning, med skriftlig rapport.
 
 Damage survey, and the scope of work before docking.
 Skadebesigtigelse, og arbejdsbeskrivelse før dokning.
@@ -864,17 +834,11 @@ Gearkasse
 Generator
 Generator
 
-Damage recorded in a written report.
-Skaden dokumenteret i en skriftlig rapport.
-
 Schematic drawing, not to scale. After the repair: <a>Repair invoice review</a>.
 Skematisk tegning, ikke i skala. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
 
 Connecting rod
 Plejlstang
-
-Broken or bent rods and bolts, recorded with photos.
-Knækkede eller bøjede plejlstænger og bolte, dokumenteret med fotos.
 
 Crankshaft
 Krumtapaksel
@@ -885,14 +849,8 @@ Skader på tappe, søler og lejer. Ring til os, før akslen bliver slebet.
 Piston and liner
 Stempel og foring
 
-Damage to crowns, rings and liners, surveyed as found.
-Skader på stempelkroner, ringe og foringer, besigtiget, som de er fundet.
-
 Turbocharger
 Turbolader
-
-Damage to the turbine and compressor wheels, with a written report.
-Skader på turbinehjul og kompressorhjul, med skriftlig rapport.
 
 Schematic drawing, not to scale. Section through cylinder 1 and side view, cut open over four of six cylinders.
 Skematisk tegning, ikke i skala. Snit gennem cylinder 1 og set fra siden, åbnet over fire af seks cylindre.
@@ -903,9 +861,6 @@ Alt tungt gods, her vist i et lastrum
 Hatch covers
 Lugedæksler
 
-Damage to covers and coamings, recorded with photos.
-Skader på dæksler og lugekarme, dokumenteret med fotos.
-
 Item and lashings
 Emne og surringer
 
@@ -914,12 +869,6 @@ Tilstanden af emne, surringer og understøtning. Ring til os, før det bliver fl
 
 Tank top and bilges
 Tanktop og rendestene
-
-Damage to the bottom of the hold, recorded with photos.
-Skader på bunden af lastrummet, dokumenteret med fotos.
-
-Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. The cargo is drawn as a transformer on the left and in the middle, and a tower section on the far right.
-Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Godset er tegnet som en transformer til venstre og i midten og en tårnsektion yderst til højre.
 
 # Side til ejere (owners.html)
 
@@ -1098,23 +1047,11 @@ Tryk på en tekst for at se delen. Ved A og D er der også et foto.
 Fuel feed
 Brændselsindfødning
 
-Silo, screws and feed hopper, surveyed after fire or breakdown.
-Silo, snegle og fødetragt, besigtiget efter brand eller havari.
-
 Boiler
 Kedel
 
-Cause of damage to grate, furnace walls and tubes.
-Årsagen til skader på rist, fyrboks og rør.
-
 Turbine and gear
 Turbine og gear
-
-Rotor, blades, bearings and gear teeth, recorded with photos.
-Rotor, skovle, lejer og tænder, dokumenteret med fotos.
-
-Extent of damage to windings, cables and panels.
-Omfanget af skader på viklinger, kabler og tavler.
 
 Schematic drawing, not to scale. A small wood chip fired plant supplying electricity and district heating.
 Skematisk tegning, ikke i skala. Et mindre flisfyret værk, der leverer strøm og fjernvarme.
@@ -1137,20 +1074,11 @@ Revnede eller bøjede plader og skadede bolte, fra skovl til ramme.
 Hydraulics
 Hydraulik
 
-Damage to cylinders, pump, valve and hoses, recorded with photos.
-Skader på cylindre, pumpe, ventil og slanger, dokumenteret med fotos.
-
 Transmission and axles
 Transmission og aksler
 
-Gear teeth, shafts and bearings, with attendance during the repair.
-Tænder, aksler og lejer, med tilsyn under reparationen.
-
 Engine
 Motor
-
-Cause and extent of the breakdown, set out in a written report.
-Havariets årsag og omfang, beskrevet i en skriftlig rapport.
 
 Schematic drawing, not to scale. Side view with the near rear wheel removed, and plan view in a turn. After the repair: <a>Repair invoice review</a>.
 Skematisk tegning, ikke i skala. Set fra siden uden det nærmeste baghjul, og ovenfra i et sving. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
@@ -1179,9 +1107,6 @@ Efter et havari: hvilke hovedrør og diagonaler der svigtede, og hvorfor.
 Winch and ropes
 Spil og wirer
 
-Damage to drum, rope and sheaves, followed to the hook block.
-Skader på tromle, wire og skiver, fulgt helt ud til krogblokken.
-
 Crane base
 Kranfod
 
@@ -1190,9 +1115,6 @@ Revner i svejsninger omkring drejekransen: placering, omfang og årsag.
 
 Tracks
 Bælter
-
-The repair scope for chain, rollers and drive, set out in writing.
-Arbejdsbeskrivelse for kæde, ruller og træk, på skrift.
 
 Schematic drawing, not to scale. The boom is lowered and shown shortened.
 Skematisk tegning, ikke i skala. Udliggeren er sænket og vist forkortet.
@@ -1221,14 +1143,8 @@ Rør og beslag, der er knækket eller revet løs i hård sø.
 Net pen
 Netpose
 
-Extent of the damage to netting, ropes and the sinker tube.
-Omfanget af skaden på net, tove og bundring.
-
 Barge machinery
 Maskineri på foderflåden
-
-Breakdown of blowers, generator sets or feed pipes, and its cause.
-Havari på blæsere, generatorsæt eller foderrør, og årsagen til det.
 
 Schematic drawing, not to scale. Water depth and mooring lines are shortened. The circle shows the collar enlarged.
 Skematisk tegning, ikke i skala. Vanddybde og fortøjninger er forkortet. Cirklen viser flyderingen forstørret.
@@ -1244,9 +1160,6 @@ Bottom plating cut open in dock
 
 Fishing vessel with a wrecked wheelhouse
 Fiskefartøj med knust styrehus
-
-Damage and condition surveys, from wheelhouse to keel.
-Besigtigelse af skader og tilstand, fra styrehus til køl.
 
 Main engine with the crankcase torn open
 Hovedmotor, hvor krumtaphuset er revet op
@@ -1275,9 +1188,6 @@ Ror og dyse i dok
 Mast and rigging
 Mast og rig
 
-Spars, shrouds and chainplates recorded with photos after a rig failure.
-Mast, bom, vanter og røstjern, dokumenteret med fotos efter et righavari.
-
 Keel and grounding
 Køl og grundstødning
 
@@ -1286,12 +1196,6 @@ Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.
 
 Engine and saildrive
 Motor og sejldrev
-
-Cause and extent of damage to engine, gearbox or drive leg.
-Årsag til og omfang af skader på motor, gear eller drevben.
-
-Stock, bearings and blades, with attendance while repairs are made.
-Rorstamme, lejer og blade, med tilsyn under reparationen.
 
 Schematic drawing, not to scale. A sailing yacht of about 12 m: sail plan, and side view with the hull partly cut away.
 Skematisk tegning, ikke i skala. En sejlbåd på cirka 12 m: sejlplan og set fra siden med skroget delvist åbnet.
@@ -1357,9 +1261,6 @@ Skadebesigtigelse for underwritere og skadebehandlere
 
 Most of our instructions come from insurers. Since 2001 we have carried out more than 2,800 surveys of ships and of machinery on land.
 De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi lavet over 2.800 besigtigelser af skibe og af maskiner på land.
-
-All three surveyors are marine engineers with seagoing experience. We describe the technical and the factual. Cover and liability are yours to decide.
-Alle tre surveyors er maskinmestre med søerfaring. Vi beskriver det tekniske og det faktuelle. Dækning og ansvar afgør I.
 
 All instructions are handled in confidence, and we do not publish who we work for.
 Alle opgaver behandles fortroligt, og vi offentliggør ikke, hvem vi arbejder for.
@@ -1487,9 +1388,6 @@ Risikovurdering af værfter
 Assessment of a yard under JH 143 for the builders’ risk insurer.
 Vurdering af et værft efter JH 143 for byggerisikoforsikringen.
 
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine on board, from a dent to a total loss.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner om bord, fra en bule til en totalskade.
-
 Surveys of fishing vessels
 Besigtigelse af fiskefartøjer
 
@@ -1502,17 +1400,8 @@ Besigtigelse af fiskefartøjer | Nordic Marine
 Fishing vessel surveys
 Besigtigelse af fiskefartøjer
 
-Trawlers, cutters and other fishing vessels, surveyed for insurers and for the owners themselves.
-Trawlere, kuttere og andre fiskefartøjer, besigtiget for forsikringsselskaber og for ejerne selv.
-
 Survey instruction: fishing vessel
 Bestilling af besigtigelse: fiskefartøj
-
-<b>Damage to something else?</b> The drawing shows examples. Winch, gear, engine or hull: we survey almost anything on board. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Spil, gear, motor eller skrog: vi besigtiger næsten alt om bord. Ring eller skriv.
-
-A fishing vessel laid up for repair is not earning. We survey the damage before repairs start and attend at the yard while they are carried out. Owners also use us before a purchase, a sale or a conversion.
-Et fiskefartøj, der ligger til reparation, tjener ingen penge. Vi besigtiger skaden, før reparationen begynder, og følger arbejdet på værftet. Ejere bruger os også før køb, salg eller ombygning.
 
 How a survey runs, from instruction to report
 Sådan forløber en besigtigelse, fra bestilling til rapport
@@ -1547,9 +1436,6 @@ Sejlbåde, motorbåde og mindre erhvervsfartøjer, besigtiget for forsikringssel
 Survey instruction: yacht or small craft
 Bestilling af besigtigelse: lystbåd eller mindre fartøj
 
-<b>Damage to something else?</b> The drawing shows examples. From a dent in the hull to a boat that has sunk, we survey almost any damage. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Fra en bule i skroget til en båd, der er sunket: vi besigtiger næsten alle skader. Ring eller skriv.
-
 For insurers and owners
 For forsikring og ejere
 
@@ -1567,9 +1453,6 @@ Skadens årsag og omfang.
 
 Extent of the damage, and whether the boat can be repaired.
 Skadens omfang, og om båden kan repareres.
-
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any machine on board or on deck. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle maskiner om bord eller på dækket. Ring eller skriv.
 
 Damage surveys of cranes
 Besigtigelse af skader på kraner
@@ -1603,15 +1486,6 @@ Bestilling af besigtigelse: kran
 
 Green lattice boom of a crawler crane lying on the ground at a wind turbine site
 Grøn gitterbom fra en bæltekran ligger på jorden på en vindmølleplads
-
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any crane or lifting machine, whatever the make. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle kraner og løftemaskiner, uanset fabrikat. Ring eller skriv.
-
-What carries the load
-Det, der bærer lasten
-
-On a crane it is the load-bearing parts that matter: boom, wire ropes, slewing ring and foundation. We record the damage where the crane lies, before it is cut up or moved, and report in English or Danish.
-På en kran er det de bærende dele, der tæller: bom, wirer, krøjekrans og fundament. Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyttet, og rapporterer på dansk eller engelsk.
 
 Damage to boom, superstructure and undercarriage, recorded on site.
 Skader på bom, overvogn og undervogn, registreret på stedet.
@@ -1655,17 +1529,11 @@ Motorer, kedler, generatorer og eltavler, besigtiget efter brand eller havari.
 Survey instruction: combined heat and power plant
 Bestilling af besigtigelse: kraftvarmeværk
 
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine at the plant. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner på værket. Ring eller skriv.
-
 The same machinery as in an engine room
 Det samme maskineri som i et maskinrum
 
 The engines, boilers and generators at a plant are the kind of machinery a ship carries in its engine room, and all three of us are marine engineers with seagoing experience.
 Motorer, kedler og generatorer på et værk er den slags maskineri, et skib har i maskinrummet, og vi er alle tre maskinmestre med søerfaring.
-
-When the plant is down, we survey the damage, find the cause and follow the repair.
-Når værket står stille, besigtiger vi skaden, finder årsagen og følger reparationen.
 
 Cause and extent of the damage, and attendance during the repairs.
 Skadens årsag og omfang og opfølgning under reparationen.
@@ -1693,9 +1561,6 @@ Vinger, hovedaksel, gear og generator, besigtiget for forsikringsselskaber, ejer
 
 Survey instruction: wind turbine
 Bestilling af besigtigelse: vindmølle
-
-Damage to shaft and bearing, with cause and extent.
-Skader på aksel og leje, med årsag og omfang.
 
 Damage survey, and attendance during the repairs.
 Skadebesigtigelse og opfølgning under reparationen.
@@ -1733,23 +1598,14 @@ Bestilling af besigtigelse: havbrug eller dambrug
 Long outdoor fish pond covered with netting, beside a gravel track
 Lang udendørs fiskedam dækket af net, ved siden af en grusvej
 
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any machine or structure at a farm, at sea or on land. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle maskiner og konstruktioner på et anlæg, til søs og på land. Ring eller skriv.
-
 The installation, at sea and on land
 Anlægget, til søs og på land
 
 At a sea farm we survey cages, rings, moorings and feeding equipment. At a land-based farm it is pumps, aeration and the rest of the machinery.
 På et havbrug besigtiger vi bure, ringe, fortøjninger og foderudstyr. På et landbaseret anlæg er det pumper, beluftning og resten af maskineriet.
 
-We record the damage, find the cause and follow the repair.
-Vi registrerer skaden, finder årsagen og følger reparationen.
-
 Cages, rings and moorings torn loose or broken.
 Bure, ringe og fortøjninger, der er revet løs eller brækket.
-
-Damage survey and repair follow-up.
-Skadebesigtigelse og opfølgning på reparationen.
 
 Damage surveys of construction and industrial machinery
 Besigtigelse af skader på entreprenør- og industrimaskiner
@@ -1784,18 +1640,6 @@ Bestilling af besigtigelse: entreprenør- eller industrimaskine
 Burnt-out forestry machine standing in a beech forest
 Udbrændt skovmaskine i en bøgeskov
 
-<b>Damage to something else?</b> The drawing shows examples. If it has an engine or moving parts, we can almost always survey it. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Har den en motor eller bevægelige dele, kan vi næsten altid besigtige den. Ring eller skriv.
-
-From a dent to a total loss
-Fra en bule til en totalskade
-
-A machine on land is built from the same parts as a ship’s engine room: engine, gear, shafts and hydraulics.
-En maskine på land er bygget af de samme dele som et skibs maskinrum: motor, gear, aksler og hydraulik.
-
-We survey the damage, find the cause and say what the repair involves. If the machine cannot be repaired, we say that too.
-Vi besigtiger skaden, finder årsagen og siger, hvad reparationen indebærer. Kan maskinen ikke repareres, siger vi også det.
-
 Damaged worm shaft lying on cardboard beside a folding rule
 Skadet snekkeaksel på et stykke pap ved siden af en tommestok
 
@@ -1807,15 +1651,6 @@ Skadens omfang, og om maskinen kan repareres.
 
 Broken teeth, worn shafts and damaged bearings.
 Knækkede tænder, slidte aksler og skadede lejer.
-
-From a dent in the cab to a machine that is written off.
-Fra en bule i førerhuset til en maskine, der er totalskadet.
-
-Breakdown at the factory, and follow-up of the repair.
-Havari på fabrikken og opfølgning på reparationen.
-
-<b>Damage to something else?</b> The drawing shows examples. Almost any engine can be surveyed, on a ship or on land. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Næsten alle motorer kan besigtiges, på et skib eller på land. Ring eller skriv.
 
 Independent surveys of project cargo and other heavy items damaged in transport, for cargo insurers and owners. Condition and extent recorded with photos.
 Uafhængig besigtigelse af projektlast og andre tunge emner, der er skadet under transport, for lastforsikring og ejere. Tilstand og omfang dokumenteret med fotos.
@@ -1829,9 +1664,6 @@ Besigtigelse af projektlast
 Machines, components and other heavy items damaged in transport, surveyed for cargo insurers and owners.
 Maskiner, komponenter og andre tunge emner, der er skadet under transport, besigtiget for lastforsikring og ejere.
 
-<b>Damage to something else?</b> The drawing shows examples. Almost any machine or heavy component can be surveyed, on the quay, on the road or on site.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Næsten alle maskiner og tunge komponenter kan besigtiges, på kajen, på vejen eller på pladsen.
-
 Before the item is moved
 Før emnet bliver flyttet
 
@@ -1840,9 +1672,6 @@ Kontakt os, mens emnet stadig står der, hvor skaden blev opdaget. Når det er f
 
 Damaged in transport
 Skadet under transport
-
-Condition of the item and extent of the damage, recorded with photos.
-Emnets tilstand og skadens omfang, dokumenteret med fotos.
 
 Fire in the hold
 Brand i lastrummet
@@ -2037,9 +1866,6 @@ Uafhængig teknisk besigtigelse for advokater: art, årsag og omfang af skader p
 Technical surveys for lawyers | Nordic Marine
 Teknisk besigtigelse for advokater | Nordic Marine
 
-When a case turns on what happened to a ship, an engine or a machine, we describe the technical and the factual.
-Når en sag afhænger af, hvad der er sket med et skib, en motor eller en maskine, beskriver vi det tekniske og det faktuelle.
-
 Survey instruction: lawyer
 Bestilling af besigtigelse: advokat
 
@@ -2048,9 +1874,6 @@ Det får I fra os
 
 Lawyers instruct us when a case needs a technical description of a damage: what is damaged, how it happened and how far it goes.
 Advokater bestiller os, når en sag har brug for en teknisk beskrivelse af en skade: hvad der er skadet, hvordan det skete, og hvor langt skaden går.
-
-The technical and the factual
-Det tekniske og det faktuelle
 
 Nature, cause and extent of the damage, described from what we find at the survey.
 Skadens art, årsag og omfang, beskrevet ud fra det, vi finder ved besigtigelsen.
@@ -2236,9 +2059,6 @@ Brand i et lastrum med skrot
 Turbine parts we survey
 Mølledele, vi besigtiger
 
-<b>Damage to something else?</b> The drawing shows examples. We survey other turbine parts too, and the crane beside it. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger også andre dele af en mølle, og kranen ved siden af. Ring eller skriv.
-
 We survey damage to wind turbines, including fire damage, and report in English or Danish.
 Vi besigtiger skader på vindmøller, også brandskader, og rapporterer på dansk eller engelsk.
 
@@ -2265,3 +2085,152 @@ Stort tandhjul med beskadigede tænder
 
 Gear wheel with damaged teeth
 Tandhjul med beskadigede tænder
+
+# Udgave to efter gennemgangen: færre gentagelser, fakta
+
+Write what is damaged, where it is and your claim number. The rest can follow by phone.
+Skriv, hvad der er skadet, hvor det står, og jeres sagsnummer. Resten kan vi tage på telefon.
+
+All three surveyors are marine engineers with seagoing experience. We report the technical facts. Cover and liability are for you to decide.
+Alle tre surveyors er maskinmestre med søerfaring. Vi beskriver det tekniske og det faktuelle. Dækning og ansvar afgør I.
+
+When a case turns on what happened to a ship, an engine or a machine, we report the technical facts.
+Når en sag afhænger af, hvad der er sket med et skib, en motor eller en maskine, beskriver vi det tekniske og det faktuelle.
+
+Technical facts
+Det tekniske og det faktuelle
+
+Engine damage. Call us before the repair starts.
+Motorskader. Ring, før reparationen går i gang.
+
+Grounding and collision damage.
+Skader efter grundstødning og kollision.
+
+<b>Damage to something else?</b> The drawing shows examples. Call or write, whatever is damaged.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Ring eller skriv, uanset hvad der er skadet.
+
+Machines and heavy items damaged in transport.
+Maskiner og tunge emner, der er skadet under transport.
+
+Blades, hub and cap.
+Blade, nav og navhætte.
+
+Stern tube, bearings and seals.
+Stævnrør, lejer og tætninger.
+
+In brief
+Kort fortalt
+
+Since 2001
+Siden 2001
+
+More than 2,800 surveys.
+Over 2.800 besigtigelser.
+
+Trawlers and other fishing vessels, surveyed for insurers and owners.
+Trawlere og andre fiskefartøjer, besigtiget for forsikringsselskaber og ejere.
+
+Damage after grounding or collision.
+Skader efter grundstødning eller kollision.
+
+Grounding and collision damage. Call us before repairs start.
+Skader efter grundstødning og kollision. Ring, før reparationen går i gang.
+
+From wheelhouse to keel.
+Fra styrehus til køl.
+
+We survey the damage before repairs start and, on your instruction, attend at the yard during the repairs. Owners also use us before a purchase, a sale or a conversion.
+Vi besigtiger skaden, før reparationen begynder, og fører tilsyn på værftet under reparationen, når I beder om det. Ejere bruger os også før køb, salg eller ombygning.
+
+Spars, shrouds and chainplates after a rig failure.
+Mast, bom, vanter og røstjern efter et righavari.
+
+Engine, gearbox or drive leg.
+Motor, gear eller drevben.
+
+Stock, bearings and blades.
+Rorstamme, lejer og blade.
+
+Engines and propulsion.
+Motorer og fremdrivning.
+
+Drum, rope and sheaves, down to the hook block.
+Tromle, wire og skiver, helt ud til krogblokken.
+
+Chain, rollers and drive.
+Bæltekæde, ruller og drev.
+
+Before the crane is moved
+Før kranen bliver flyttet
+
+We record the damage where the crane lies, before it is cut up or moved.
+Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyttet.
+
+Three marine engineers with seagoing experience. Machines on land have the same engines, gears and hydraulics as a ship.
+Tre maskinmestre med søerfaring. Maskiner på land har de samme motorer, gear og hydraulik som et skib.
+
+Silo, screws and feed hopper.
+Silo, snegle og fødetragt.
+
+Grate, furnace walls and tubes.
+Rist, fyrboks og rør.
+
+Rotor, blades, bearings and gear teeth.
+Rotor, skovle, lejer og tænder.
+
+Windings, cables and panels.
+Viklinger, kabler og tavler.
+
+We survey the damage and report on its cause and extent. On your instruction, we attend during the repairs.
+Vi besigtiger skaden og rapporterer om årsag og omfang. Vi fører tilsyn under reparationen, når I beder om det.
+
+Shaft, bearing and bearing housing.
+Aksel, leje og lejehus.
+
+Damage to the windings.
+Skader på viklingerne.
+
+Netting, ropes and the sinker tube.
+Net, tove og bundring.
+
+Blowers, generator sets and feed pipes.
+Blæsere, generatorsæt og foderrør.
+
+Cylinders, pump, valve and hoses.
+Cylindre, pumpe, ventil og slanger.
+
+Gear teeth, shafts and bearings.
+Tænder, aksler og lejer.
+
+Cause and extent of the breakdown.
+Havariets årsag og omfang.
+
+The same parts as in an engine room
+De samme dele som i et maskinrum
+
+A machine on land is built from the same parts as a ship’s engine room: engine, gear, shafts and hydraulics. All three of us are marine engineers with seagoing experience.
+En maskine på land er bygget af de samme dele som et skibs maskinrum: motor, gear, aksler og hydraulik. Vi er alle tre maskinmestre med søerfaring.
+
+From a dent in the cab to a machine that is beyond repair.
+Fra en bule i førerhuset til en maskine, der ikke kan repareres.
+
+Breakdown at the factory, and attendance during the repairs.
+Havari på fabrikken og tilsyn under reparationen.
+
+Broken or bent rods and bolts.
+Knækkede eller bøjede plejlstænger og bolte.
+
+Crowns, rings and liners.
+Stempelkroner, ringe og foringer.
+
+Turbine and compressor wheels.
+Turbinehjul og kompressorhjul.
+
+Covers and coamings.
+Dæksler og lugekarme.
+
+Damage to the bottom of the hold.
+Skader på bunden af lastrummet.
+
+Condition of the item and extent of the damage.
+Emnets tilstand og skadens omfang.

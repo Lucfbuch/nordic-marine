@@ -49,7 +49,13 @@
   var near='IntersectionObserver' in window&&new IntersectionObserver(function(es){
     es.forEach(function(e){if(e.isIntersecting){near.unobserve(e.target);picture(e.target)}});
   },{rootMargin:'900px 0px'});
-  $$('img[data-still]').forEach(function(i){if(!near||i.closest('.scene'))picture(i);else near.observe(i)});
+  /* The still behind a tab that is not shown is fetched when the tab is chosen */
+  $$('img[data-still]').forEach(function(i){
+    var s=i.closest('.scene');
+    if(s){if(s.classList.contains('paa')||!s.dataset.side)picture(i)}
+    else if(near)near.observe(i);
+    else picture(i);
+  });
   function setPaused(p){
     paused=p;
     root.classList.toggle('paused',p);
@@ -93,11 +99,17 @@
     var side=function(s,focus){
       tabs.forEach(function(t){var on=t.dataset.side===s;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
       $$('[role=tabpanel]',two).forEach(function(x){x.hidden=x.dataset.side!==s});
-      $$('.scene',two).forEach(function(x){x.classList.toggle('paa',x.dataset.side===s)});
+      $$('.scene',two).forEach(function(x){
+        var on=x.dataset.side===s, i=x.querySelector('img[data-still]');
+        x.classList.toggle('paa',on);
+        if(on&&i&&!i.getAttribute('src'))picture(i);
+      });
       sync();
     };
     tabs.forEach(function(t,i){
       t.addEventListener('click',function(){side(t.dataset.side)});
+      var klar=function(){var i=two.querySelector('.scene[data-side="'+t.dataset.side+'"] img[data-still]');if(i&&!i.getAttribute('src'))picture(i)};
+      t.addEventListener('pointerenter',klar);t.addEventListener('focus',klar);
       t.addEventListener('keydown',function(e){
         if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();side(tabs[(i+1)%tabs.length].dataset.side,true)}
       });

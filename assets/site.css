@@ -1336,3 +1336,28 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .sagl span{font-size:17px;line-height:1.35;text-decoration:underline;text-decoration-color:rgba(11,27,58,.35);text-underline-offset:.22em;text-decoration-thickness:1px}
 .sagl a:hover span{text-decoration-color:currentColor}
 @media (max-width:1000px){.sagl ul{grid-template-columns:minmax(0,1fr)}.sagl a{grid-template-columns:120px minmax(0,1fr)}}
+
+/* Area pages: four confirmed facts in one calm row, in place of repeated wording */
+.kortfakta{padding:0 0 clamp(64px,10vh,104px)}
+.kortfakta dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px);margin:0}
+.kortfakta dl div{padding-top:16px;border-top:1px solid var(--rule)}
+.kortfakta dt{font-size:14px;line-height:1.4;color:#5B6880}
+.kortfakta dd{margin:4px 0 0;font-size:17px;line-height:1.45;color:var(--navy)}
+@media (max-width:1000px){.kortfakta dl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
+@media (max-width:679px){.kortfakta{padding-bottom:52px}.kortfakta dl{grid-template-columns:minmax(0,1fr);row-gap:0}.kortfakta dl div{padding:12px 0 14px}.kortfakta dl div:last-child{border-bottom:1px solid var(--rule)}}
+
+/* Touch widths: every link and button that stands alone is at least 44 px high */
+@media (max-width:1000px){
+  .hj .ring{height:44px}
+  nav.andre a{display:flex;align-items:center;min-height:44px}
+  .rows dt a{padding:10px 0;margin:-10px 0}
+  .hele .alt a{padding:10px 0}
+  .contact .big.mail{display:inline-block;padding:7px 0;margin:-3px 0}
+  .f-kon .f-mail a{padding:8px 0}
+  .foot .f-bund a{padding:11px 0}
+}
+/* Short phone screens: a lower opening photo, so the button is on the first screen */
+@media (max-width:679px) and (max-height:620px){
+  .top-film .hoved{padding-top:176px;background:linear-gradient(to bottom,rgba(10,28,58,0) 0,rgba(10,28,58,.12) 80px,#0a1c3a 196px)}
+  .top-film .bred{height:204px}
+}

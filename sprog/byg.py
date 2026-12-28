@@ -297,7 +297,8 @@ def byg(side, kode, t):
         tag = ATTR.sub(lambda a: a.group(1) + html.escape(t(a.group(2), side)) + a.group(3) if a.group(2) else a.group(0), tag)
         tag = re.sub(r'(href=")(mailto:[^"]*)', lambda a: a.group(1) + oversaet_mail(a.group(2), t, side), tag)
         tag = re.sub(r'(href=")([\w-]+\.html)', lambda a: a.group(1) + (SIDER[a.group(2)][kode] if a.group(2) in SIDER else '../' + a.group(2)), tag)
-        tag = re.sub(r'((?:href|src|srcset)=")(assets/)', r'\1../\2', tag)
+        tag = re.sub(r'((?:href|src)=")(assets/)', r'\1../\2', tag)
+        tag = re.sub(r'(srcset=")([^"]*)', lambda a: a.group(1) + re.sub(r'(^|,\s*)(assets/)', r'\1../\2', a.group(2)), tag)
         for fra, til in LINKS.get(kode, {}).items():
             tag = tag.replace(f'"{fra}"', f'"{til}"')
         if navn(tag) in INLINE:
