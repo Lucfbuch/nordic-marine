@@ -192,31 +192,29 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 /* Area pages: the name of the page beside the bow of the logo, once the headline has scrolled away */
 .top .logo:has(.sidenavn){position:relative}
 .top .logo:has(.sidenavn) img{clip-path:inset(0);transition:clip-path .2s var(--ud)}
-.sidenavn{position:absolute;left:67px;top:50%;width:calc(100vw - 252px);transform:translateY(-50%);color:#fff;text-wrap:balance;hyphens:manual;font:600 clamp(14px,4.1vw,17px)/1.15 Franklin,"Libre Franklin",Arial,sans-serif;opacity:0;transition:opacity .16s var(--ud)}
+.sidenavn{position:absolute;left:67px;top:50%;width:calc(100vw - 252px);transform:translateY(-50%);color:#fff;font:600 17px/1.15 Franklin,"Libre Franklin",Arial,sans-serif;opacity:0;transition:opacity .16s var(--ud)}
 .forbi .top:not(.show) .logo:has(.sidenavn) img{clip-path:inset(0 57% 0 0)}
 .forbi .top:not(.show) .sidenavn{opacity:1;transition-delay:.06s}
 
 /* Area pages: one large photo of a damage, and the rows under it stand open */
 .kun-pc{display:none!important}
-.stort.hoejt img{aspect-ratio:1/1.1;object-position:50% 100%}
 #main>section.luft.medstort{padding:0 0 30px}
 .luft .stort{margin:0!important}
 .stort img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .stort figcaption{margin:0;padding:10px var(--p) 0;font-size:16px;line-height:1.35;color:var(--ink)}
 .stort+.wrap{padding-top:30px}
 .delfelt .kun-tlf{margin-top:4px}
-#main>section.luft.medstort:not(:has(.stort)){padding-top:40px}
-.medstort .forl,.medstort .rows:last-child>div:last-child{border-bottom:0}
+.medstort .forl{border-bottom:0}
 
 /* Area pages: the three surveyors side by side, with their numbers in view */
 @media (min-width:350px){
-.baand .folk.sammen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;margin-top:44px}
-.baand .folk.sammen li{display:flex;flex-direction:column;gap:0;align-items:stretch;padding:0;border:0}
-.baand .folk.sammen div{display:flex;flex-direction:column;flex:1}
-.baand .folk.sammen img{width:100%;height:auto;aspect-ratio:1/1.08;object-position:50% 12%}
-.baand .folk.sammen b{margin-top:10px;font-size:16px}
-.baand .folk.sammen span{margin:2px 0 4px;font-size:14px;line-height:1.35;text-wrap:balance}
-.baand .folk.sammen a{font-size:clamp(12.7px,3.55vw,17px);letter-spacing:-.01em;white-space:nowrap;align-self:flex-start;margin-top:auto}
+.baand .folk.tre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;margin-top:44px}
+.baand .folk.tre li{display:flex;flex-direction:column;gap:0;align-items:stretch;padding:0;border:0}
+.baand .folk.tre div{display:flex;flex-direction:column;flex:1}
+.baand .folk.tre img{width:100%;height:auto;aspect-ratio:1/1.08;object-position:50% 12%}
+.baand .folk.tre b{margin-top:10px;font-size:16px}
+.baand .folk.tre span{margin:2px 0 4px;font-size:14px;line-height:1.35;text-wrap:balance}
+.baand .folk.tre a{font-size:clamp(12.7px,3.55vw,17px);letter-spacing:-.01em;white-space:nowrap;align-self:flex-start;margin-top:auto}
 }
 
 /* Sections: white and a light blue grey by turns, so the eye is told once that something new begins. Chosen by Lucas 29 December.
@@ -228,7 +226,6 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 #main>.bred+.tegn.deles,#main>.bred+section.luft{margin-top:36px}
 #main>section.luft:not(.medstort){padding:44px 0 48px}
 #main>section.luft:has(+.fotos){padding-bottom:0}#main>.fotos{padding-bottom:48px}
-#main>section.luft.medstort:has(+.fotos.kun-pc){padding-bottom:30px}
 #main>:is(.op0,#owners)+.tegn.deles,.op0+.baand,.bred+.luft+.baand{background:#fff}
 #main>section.luft.medstort{margin-top:0;background:#fff}#main>section#owners{background:var(--tone)}
 .baand .wrap{gap:40px}.baand .b1{align-self:stretch}.baand .folk[class]{margin-top:40px}
@@ -240,6 +237,3 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 #main>section.ydl{padding-bottom:0}#main .raad{margin-top:48px;padding-block:44px 48px}
 .tegn.hele{padding-bottom:44px!important}
 .skader>article,.skader>article+article{margin:0 calc(-1*var(--p));padding:36px var(--p) 32px}.skader>article:first-child{padding-top:0}
-
-@media (max-width:349px){.top .logo .sidenavn{font-size:12px;letter-spacing:-.01em}}
-@media (max-width:679px){.luft .stort.venstre img{object-position:0 50%}}
