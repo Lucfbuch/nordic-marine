@@ -346,7 +346,7 @@
   });
 
   /* Phone: long rows show their heading, and a tap opens the text. On a computer the rows are plain text again */
-  var foldes=$$('.tegn~.luft .rows>div,.svar>div:nth-child(odd)').filter(function(d){return !d.querySelector('dt a, details')});
+  var foldes=$$('.tegn~.luft .rows:not(.aaben)>div,.svar>div:nth-child(odd)').filter(function(d){return !d.querySelector('dt a, details')});
   function folder(){
     foldes.forEach(function(d,i){
       var dt=d.querySelector('dt'), dd=d.querySelector('dd'), k=dt.querySelector('.fold');
@@ -362,6 +362,15 @@
     });
   }
   if(foldes.length){folder();if(tlf.addEventListener)tlf.addEventListener('change',folder)}
+
+  /* Phone: when the headline has scrolled away, the name of the page stands beside the bow of the logo */
+  (function(){
+    var h=document.querySelector('main h1'), n=document.querySelector('.sidenavn');
+    if(!h||!n||!('IntersectionObserver' in window))return;
+    new IntersectionObserver(function(e){
+      document.documentElement.classList.toggle('forbi',!e[0].isIntersecting&&e[0].boundingClientRect.top<60);
+    },{rootMargin:'-56px 0px 0px'}).observe(h);
+  })();
 
   /* Phone: arrows beside the heading for the row of photos that is swiped */
   $$('.sagr').forEach(function(ul){
