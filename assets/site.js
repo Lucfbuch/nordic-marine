@@ -331,6 +331,16 @@
       if(!n||i<0)return;
       e.preventDefault();var x=knapper[(i+n+knapper.length)%knapper.length];x.focus();x.click();
     });
+    /* Phone: a tap on a red letter under the drawing does the same as a tap on its row. The rest of the drawing does not react, and it stays where it is */
+    t.querySelector('.rul').addEventListener('click',function(e){
+      if(!tlf.matches)return;
+      var best=null, afst=26;
+      $$('.mark[data-d]',t).forEach(function(m){
+        var r=m.querySelector('rect').getBoundingClientRect(), x=Math.abs(e.clientX-r.left-r.width/2), y=Math.abs(e.clientY-r.top-r.height/2);
+        if(x<afst&&y<26){afst=x;best=m.getAttribute('data-d')}
+      });
+      if(best)vis(t.getAttribute('data-on')===best?'':best);
+    });
     ul.parentNode.insertBefore(kn,ul);ul.parentNode.insertBefore(fe,ul);ul.remove();
     t.classList.add('deles');form();if(tlf.addEventListener)tlf.addEventListener('change',form);
   });
