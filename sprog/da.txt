@@ -814,7 +814,7 @@ Connecting rod
 Plejlstang
 
 Crankshaft
-Krumtapaksel
+Krumtap&shy;aksel
 
 Damage to pins, journals and bearings. Call us before they are ground.
 Skader på tappe, søler og lejer. Ring til os, før akslen bliver slebet.
@@ -1000,7 +1000,7 @@ Burnt electrical panel
 Udbrændt eltavle
 
 Fuel feed
-Brændselsindfødning
+Brændsels&shy;indfødning
 
 Boiler
 Kedel
@@ -1120,7 +1120,7 @@ Mast and rigging
 Mast og rig
 
 Keel and grounding
-Køl og grundstødning
+Køl og grund&shy;stødning
 
 Grounding damage from the bulb up to keel bolts and grid.
 Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.

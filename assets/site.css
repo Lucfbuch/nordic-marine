@@ -1330,7 +1330,7 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .knapper button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0;background:none;border:0;color:var(--navy);font:400 23px/1.2 Caslon,"Libre Caslon Text",Georgia,serif;text-align:left;cursor:pointer}
 .knapper i{flex:none;display:grid;place-items:center;width:28px;height:28px;background:var(--red);color:#fff;font:600 15px/1 Franklin,Arial,sans-serif}
 @media (hover:hover){.knapper button:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}}
-.knapper b{font-weight:400}.knapper .on{color:var(--red)}
+.knapper b{min-width:0;font-weight:400;overflow-wrap:break-word;-webkit-hyphens:auto;hyphens:auto}.knapper .on{color:var(--red)}
 .delfelt>div:not(.on){display:none}
 .delfelt span{display:block;font-size:19px;line-height:1.45;color:var(--ink,#2C3950);text-wrap:pretty}
 .delfelt a{display:inline-block;margin-top:6px;padding:10px 0;font-weight:600;font-size:17px}
@@ -1407,3 +1407,6 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 }
 @media (min-width:680px) and (max-width:900px){.umoe img{aspect-ratio:16/10}}
 @media (max-width:679px){.sagr b{font-size:18px;text-wrap:pretty}.svar div,.umoe .tid li{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:479px){.knapper{column-gap:12px}.knapper button{gap:9px;font-size:18px}.knapper i{width:26px;height:26px}}
+.mennesker img{max-width:100%}
+@media (max-width:900px){.kon .k2 a{display:inline-flex;align-items:center;min-height:44px}.kon .k2{gap:10px}}
