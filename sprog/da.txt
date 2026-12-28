@@ -475,8 +475,8 @@ Skader på vindmøller
 Transport damage
 Transportskader
 
-Workers in high-visibility jackets beside a large round steel structure on a trailer with many wheels
-Arbejdere i refleksjakker ved en stor, rund stålkonstruktion på en blokvogn med mange hjul
+A large round steel structure on a trailer with many wheels
+En stor, rund stålkonstruktion på en blokvogn med mange hjul
 
 Heavy component in transit
 Tung komponent under transport
@@ -1364,11 +1364,11 @@ Siden 2001 har Nordic Marine Consult lavet over 2.800 besigtigelser for forsikri
 Based in Svendborg, working where the damage is
 Kontor i Svendborg, ude hvor skaden er
 
-Nordic Marine Consult is a firm of independent surveyors. All three of us are marine engineers with seagoing experience.
-Nordic Marine Consult er et firma med uafhængige surveyors. Vi er alle tre maskinmestre med søerfaring.
+Nordic Marine Consult is a firm of independent surveyors. We survey almost any engine or machine, at sea and on land, from a dent to a total loss.
+Nordic Marine Consult er et firma med uafhængige surveyors. Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade.
 
-We survey almost any engine or machine, at sea and on land, from a dent to a total loss. The work has taken us to Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany. Insurers, <a>owners</a> and lawyers instruct us, and we report in English or Danish.
-Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade. Arbejdet har ført os til Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland. Forsikringsselskaber, <a>ejere</a> og advokater bestiller os, og vi rapporterer på dansk eller engelsk.
+Insurers, <a>owners</a> and lawyers instruct us, and we report in English or Danish.
+Forsikringsselskaber, <a>ejere</a> og advokater bestiller os, og vi rapporterer på dansk eller engelsk.
 
 Fire on board the wind farm service vessel.
 Brand om bord på vindmølleserviceskibet.

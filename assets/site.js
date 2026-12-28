@@ -250,4 +250,23 @@
     u.addEventListener('keydown',function(e){if(e.key==='Escape'&&u.classList.contains('aaben')){e.stopPropagation();set(false);k.focus()}});
     document.addEventListener('click',function(e){if(!u.contains(e.target))set(false)});
   });
+
+  /* Low pc screens: the drawing gives way so the heading, the drawing and its texts are seen together */
+  function tegnPlads(){
+    var hd=document.querySelector('.top');
+    $$('.tegn').forEach(function(t){
+      var s=t.querySelector('.rul .skib'),h=t.querySelector('h2'),f=t.querySelector('.tegnf');
+      if(!s||!h||!f)return;
+      s.style.maxHeight='';
+      if(innerWidth<1001)return;
+      var nu=s.getBoundingClientRect().height,
+          rest=f.getBoundingClientRect().bottom-h.getBoundingClientRect().top-nu,
+          plads=innerHeight-(hd?hd.offsetHeight:0)-rest-10;
+      if(plads<nu)s.style.maxHeight=Math.max(236,Math.floor(plads))+'px';
+    });
+  }
+  if(document.querySelector('.tegn')){
+    tegnPlads();addEventListener('resize',tegnPlads);addEventListener('load',tegnPlads);
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(tegnPlads);
+  }
 })();
