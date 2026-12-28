@@ -91,9 +91,6 @@ Bestil en besigtigelse
 24-hour line: +45 20 27 70 63
 Døgntelefon: +45 20 27 70 63
 
-For underwriters and claims handlers
-Til underwritere og skadebehandlere
-
 The office on Jessens Mole, a brick building with a red tiled roof
 Kontoret på Jessens Mole, en rød murstensbygning med rødt tegltag
 
@@ -141,9 +138,6 @@ Indtrykket stævn, i dok
 
 The team
 Vores folk
-
-About the firm
-Om firmaet
 
 Portrait of Søren Meyer
 Portræt af Søren Meyer
@@ -611,9 +605,6 @@ Presse
 
 <a>TV 2 Fyn</a>, <a>Maritime Danmark</a> (in Danish)
 <a>TV 2 Fyn</a>, <a>Maritime Danmark</a>
-
-Large blue engine block standing on steel supports
-Stor blå motorblok på stålbukke
 
 Large sailing yacht with a dark red hull at a quay
 Stor sejlyacht med mørkerødt skrog ved en kaj
@@ -1172,20 +1163,8 @@ Alle ydelser
 Something else? We survey almost any engine or machine. <a>Call or write</a>
 Noget andet? Vi besigtiger næsten alle motorer og maskiner. <a>Ring eller skriv</a>
 
-Based in Svendborg, working where the damage is
-Kontor i Svendborg, ude hvor skaden er
-
-Nordic Marine Consult is a firm of independent surveyors. We survey almost any engine or machine, at sea and on land, from a dent to a total loss.
-Nordic Marine Consult er et firma med uafhængige surveyors. Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade.
-
-Insurers, <a>owners</a> and lawyers instruct us, and we report in English or Danish.
-Forsikringsselskaber, <a>ejere</a> og advokater bestiller os, og vi rapporterer på dansk eller engelsk.
-
 Fire on board the wind farm service vessel.
 Brand om bord på vindmølleserviceskibet.
-
-We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
-Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgntelefonen</span>.
 
 Damage surveys for insurers and claims handlers | Nordic Marine
 Skadebesigtigelse for forsikringsselskaber | Nordic Marine
@@ -1733,13 +1712,7 @@ Kraftvarmeværker
 Damage we have surveyed
 Skader, vi har besigtiget
 
-More photos from our work
-Flere fotos fra vores arbejde
-
 # Forsiden: det mørke felt med fakta
-
-The firm in short
-Firmaet kort
 
 Surveyors
 Surveyors
@@ -2135,18 +2108,6 @@ Hurtig og effektiv sagsgennemgang
 We aim to handle every case quickly and efficiently, with good dialogue between all parties.
 Vi bestræber os på en hurtig og effektiv sagsgennemgang med god dialog mellem alle parter.
 
-We record the nature, cause and extent of the damage with photos. On your instruction, we then draw up the scope of work, attend during the repairs and check the yard’s invoice against the scope and the work carried out.
-Vi registrerer skadens art, årsag og omfang med fotos. Hvis I ønsker det, udarbejder vi derefter arbejdsbeskrivelsen, følger reparationen og holder værftets regning op mod arbejdsbeskrivelsen og det udførte arbejde.
-
-More than 3,000 cases since 2001.
-Over 3.000 sager siden 2001.
-
-Experience from
-Kendskab til
-
-Large parts of Europe, Greenland and the USA.
-Store dele af Europa, Grønland og USA.
-
 Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 3,000 cases since 2001. Preliminary report within 48 hours.
 Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 3.000 sager siden 2001. Foreløbig melding inden for 48 timer.
 
@@ -2217,3 +2178,27 @@ Surveyor ved bjærgningen
 
 <a>DR</a>, <a>Maritime Danmark</a> (in Danish)
 <a>DR</a>, <a>Maritime Danmark</a>
+
+Three marine engineers with seagoing experience
+Tre maskinmestre med søerfaring
+
+English or Danish.
+Dansk eller engelsk.
+
+Language
+Sprog
+
+Where
+Hvor
+
+We travel to where the damage is. We have experience from large parts of Europe, Greenland and the USA.
+Vi rejser derhen, hvor skaden er. Vi har kendskab til store dele af Europa, Grønland og USA.
+
+We charge by the hour. The first conversation costs nothing.
+Vi arbejder på timepris. Den første samtale koster ikke noget.
+
+We record the nature, cause and extent of the damage with photos. On your instruction we draw up the scope of work, attend during the repairs and check the yard’s invoice.
+Vi registrerer skadens art, årsag og omfang med fotos. Hvis I ønsker det, udarbejder vi arbejdsbeskrivelsen, følger reparationen og gennemgår værftets regning.
+
+See all cases
+Se alle sager
