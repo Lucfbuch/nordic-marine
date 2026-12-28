@@ -1998,3 +1998,18 @@ Der ligger sod på kedel, silo og fødesnegle og hen over gulvet.
 
 Only the frame of the cab is left, and the rest of the machine is blackened by the fire.
 Kun rammen af førerhuset er tilbage, og resten af maskinen er sort efter branden.
+
+Go to step 1, Enquiry
+Gå til trin 1, Henvendelse
+
+Go to step 2, Survey
+Gå til trin 2, Besigtigelse
+
+Go to step 3, Preliminary report
+Gå til trin 3, Foreløbig melding
+
+Go to step 4, Follow-up
+Gå til trin 4, Opfølgning
+
+Go to step 5, Report
+Gå til trin 5, Rapport
