@@ -141,12 +141,10 @@
     $$('a[href]').forEach(function(l){var h=l.getAttribute('href');if(/^(\.\.\/)?([a-z]{2}\/)?[\w-]+\.html/.test(h))l.setAttribute('href',h.replace('.html','.html?draft'))});
   }
 
-  /* A way round the mail program: copy the address and the checklist */
+  /* A way round the mail program: copy the address */
   $$('.kopi').forEach(function(b){
     b.addEventListener('click',function(){
-      var l=b.closest('section').querySelector('a[href^="mailto:"][href*="body="]'), t={}, ok=b.parentNode.querySelector('.kopi-ok');
-      l.getAttribute('href').split('?')[1].split('&').forEach(function(p){var i=p.indexOf('=');t[p.slice(0,i)]=decodeURIComponent(p.slice(i+1))});
-      var text='info@nordic-marine.dk\n\n'+t.subject+'\n\n'+t.body.replace(/\r\n/g,'\n')+'\n';
+      var text='info@nordic-marine.dk', ok=b.parentNode.querySelector('.kopi-ok');
       function done(){ok.textContent=ord.copied;setTimeout(function(){ok.textContent=''},4000)}
       function old(){
         var a=document.createElement('textarea');a.value=text;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();

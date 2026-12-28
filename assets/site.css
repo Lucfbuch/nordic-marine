@@ -944,20 +944,25 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .faces li{position:relative}.faces li::before{content:"";grid-row:1;justify-self:stretch;aspect-ratio:3/4}
   .faces img{position:absolute;top:0;left:0;grid-area:auto}.faces h3{grid-row:2}.faces li > p{grid-row:3}.faces li > .nb,.faces .tl{grid-row:4}.faces .ml{grid-row:5}.faces li > .bag{grid-row:6}
 }
-@media (min-width:1180px){
-  .crew .faces,.crew.side1 .faces{grid-template-columns:repeat(5,minmax(0,1fr));gap:0 24px}
-  .faces li{padding-bottom:0}
-  .faces h3{font-size:20px}
-  .faces p{font-size:16px}
+/* heading on the left, small portraits on the right: three on the front page, four on About and Contact */
+@media (min-width:680px){
+  .crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px}
+  .crew .faces.tre{max-width:760px}
+  .faces.tre li{padding-bottom:0}.faces.tre h3{font-size:20px}.faces.tre p{font-size:16px}
 }
-@media (min-width:1288px){.faces h3{font-size:22px}}
-@media (min-width:680px){.crew .faces.fire{grid-template-columns:repeat(2,minmax(0,1fr));max-width:480px}}
-@media (min-width:900px){.crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px;gap:0 22px}.faces.fire li{padding-bottom:0}.faces.fire h3{font-size:20px}.faces.fire p{font-size:16px}}
-/* front page: heading on the left, four small portraits on the right, as it was with three */
+@media (min-width:900px){
+  .crew .faces.fire{grid-template-columns:repeat(4,minmax(0,1fr));max-width:920px;gap:0 22px}
+  .faces.fire li{padding-bottom:0}.faces.fire h3{font-size:20px}.faces.fire p{font-size:16px}
+}
+@media (min-width:1100px){
+  .crew.to-sp:has(.tre) .wrap{grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,7vw,110px)}
+  .crew.to-sp .faces.tre{max-width:none;gap:0 24px}
+}
 @media (min-width:1260px){
-  .crew.to-sp .wrap{grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(40px,4.4vw,72px)}
+  .crew.to-sp:has(.fire) .wrap{grid-template-columns:minmax(0,3fr) minmax(0,9fr);column-gap:clamp(40px,4.4vw,72px)}
   .crew.to-sp .faces.fire{max-width:none;gap:0 20px}
 }
+@media (min-width:1288px){.faces.tre h3{font-size:23px}.faces.tre p{font-size:17px}}
 @media (min-width:1400px){.faces.fire h3{font-size:22px}}
 @media (max-width:679px){
   .faces img{grid-row:1/span 6}
