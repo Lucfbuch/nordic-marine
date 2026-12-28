@@ -1600,9 +1600,6 @@ Skovmaskine, udbrændt i skoven
 More damage we have surveyed
 Flere skader, vi har besigtiget
 
-The ship that was docked in it lies on its side inside the hall.
-Skibet, der stod i dokken, ligger på siden inde i hallen.
-
 Mobile crane holding a three-bladed rotor with one blade broken off, beside a turbine tower
 Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved siden af et mølletårn
 
@@ -1976,3 +1973,28 @@ Vi rådgiver ikke om dækning og jura.
 
 Motor yachts on supports ashore in front of a boatyard hall
 Motoryachter på land på støtter foran en værftshal
+
+# Cases: otte skader med to sætninger
+The covered dock has rolled over at the quay. The ship that was docked in it lies on its side in the water inside the hall.
+Den overdækkede dok er væltet om på siden ved kajen. Skibet, der stod i den, ligger på siden i vandet inde i hallen.
+
+The side of the engine is torn open at cylinder 6, and the inspection door is gone. The doors at cylinders 5 and 7 are still in place.
+Siden af motoren er revet op ved cylinder 6, og inspektionslemmen er væk. Lemmene ved cylinder 5 og 7 sidder der stadig.
+
+The bulkheads are scorched and blackened. The scrap lies in water at the bottom of the hold.
+Skotterne er afsvedne og sodede. Skrottet ligger i vand i bunden af lastrummet.
+
+The wheelhouse is torn open and full of debris. The vessel lies at the quay with crane chains around the hull.
+Styrehuset er flænset op og fuldt af vragrester. Skibet ligger ved kaj med krankæder om skroget.
+
+The boom lies along the ground, and the crawler tracks stand on end.
+Udliggeren ligger hen ad jorden, og larvebåndene står lodret i vejret.
+
+One of the three blades has snapped, and the outer part is missing. The rotor hangs in a mobile crane beside the turbine tower.
+Den ene af de tre vinger er knækket, og den yderste del mangler. Rotoren hænger i en mobilkran ved siden af mølletårnet.
+
+Soot lies on the boiler, the silo and the feed screws, and covers the floor.
+Der ligger sod på kedel, silo og fødesnegle og hen over gulvet.
+
+Only the frame of the cab is left, and the rest of the machine is blackened by the fire.
+Kun rammen af førerhuset er tilbage, og resten af maskinen er sort efter branden.
