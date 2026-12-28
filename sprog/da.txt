@@ -918,8 +918,8 @@ Skader på turbinehjul og kompressorhjul, med skriftlig rapport.
 Schematic drawing, not to scale. Section through cylinder 1 and side view, cut open over four of six cylinders.
 Skematisk tegning, ikke i skala. Snit gennem cylinder 1 og set fra siden, åbnet over fire af seks cylindre.
 
-The hold in section
-Lastrummet i snit
+Any heavy item, shown here in a ship’s hold
+Alt tungt gods, her vist i et lastrum
 
 Hatch covers
 Lugedæksler
@@ -927,11 +927,11 @@ Lugedæksler
 Damage to covers and coamings, recorded with photos.
 Skader på dæksler og lugekarme, dokumenteret med fotos.
 
-General cargo
-Stykgods
+Item and lashings
+Emne og surringer
 
-Condition of the goods. Call us before they are moved.
-Varernes tilstand. Ring til os, før de bliver flyttet.
+Condition of the item, lashings and supports. Call us before it is moved.
+Tilstanden af emne, surringer og understøtning. Ring til os, før det bliver flyttet.
 
 Tank top and bilges
 Tanktop og rendestene
@@ -939,8 +939,8 @@ Tanktop og rendestene
 Damage to the bottom of the hold, recorded with photos.
 Skader på bunden af lastrummet, dokumenteret med fotos.
 
-Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. General cargo is drawn as steel coils.
-Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Stykgods er tegnet som stålruller.
+Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. The cargo is drawn as a transformer on the left and in the middle, and a tower section on the far right.
+Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Godset er tegnet som en transformer til venstre og i midten og en tårnsektion yderst til højre.
 
 # Side til ejere (owners.html)
 
