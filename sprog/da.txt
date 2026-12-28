@@ -1745,8 +1745,8 @@ De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi ha
 All instructions are handled in confidence.
 Alle opgaver behandles fortroligt.
 
-On board, at the yard, at the plant or on site. We know large parts of Europe, Greenland and the USA.
-Om bord, på værftet, på værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
+We travel to where the damage is, including Greenland and the USA. Depending on its extent, we set out as soon as we can.
+Vi tager derhen, hvor skaden er, også til Grønland og USA. Afhængigt af skadens omfang rykker vi ud, så hurtigt vi kan.
 
 Three qualified marine engineers with seagoing experience. More than 3,000 cases since 2001.
 Tre maskinmestre med søerfaring. Over 3.000 sager siden 2001.
@@ -1922,12 +1922,6 @@ Det, der hører til skaden
 
 If the ship has not been repaired yet, start with the <a>hull and machinery damage survey</a>.
 Er skibet ikke repareret endnu, så start med en <a>besigtigelse af kasko- og maskinskaden</a>.
-
-On board, at the yard or on site. We know large parts of Europe, Greenland and the USA.
-Om bord, på værftet eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
-
-At the plant or on site. We know large parts of Europe, Greenland and the USA.
-På værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
 
 After the repair: invoice review
 Efter reparationen: gennemgang af regningen
