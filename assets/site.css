@@ -1,5 +1,5 @@
 @font-face{font-family:Caslon;src:url(fonts/caslon-400.woff2) format("woff2");font-weight:400;font-display:swap}
-@font-face{font-family:CaslonD;src:url(fonts/caslon-display.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:CaslonD;src:url(fonts/overskrift.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Caslon;src:url(fonts/caslon-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:Franklin;src:url(fonts/franklin-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:Franklin;src:url(fonts/franklin-600.woff2) format("woff2");font-weight:600;font-display:swap}
@@ -1582,3 +1582,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .js .hele .fast{display:contents}
   .js .hele .valgt-del{position:sticky;top:var(--head);z-index:3;padding-top:12px;height:116px;background:#fff;border-bottom:1px solid var(--rule)}
 }
+
+/* A heading that is linked to does not stick to the header */
+#h-land,#h-own{scroll-margin-top:28px}
