@@ -108,8 +108,8 @@
       l.film=k==='yacht'&&!wide?'yachtb':k;
       l.v.muted=true;
       l.v.addEventListener('playing',function(){l.v.classList.add('on')});
-      /* These two do not loop by themselves: the end fades to the first picture */
-      if(k==='yacht'||k==='crane')l.v.addEventListener('timeupdate',function(){
+      /* This one does not loop by itself: the end fades to the first picture */
+      if(k==='yacht')l.v.addEventListener('timeupdate',function(){
         var t=l.v.currentTime, d=l.v.duration;
         if(d&&isFinite(d)&&d-t<.9)l.v.classList.remove('on');
         else if(t>.05&&t<1&&!l.v.paused)l.v.classList.add('on');
@@ -137,7 +137,7 @@
       now=k;
       Object.keys(layers).forEach(function(n){layers[n].el.classList.toggle('vis',n===k)});
       if(l){
-        if(change&&(k==='yacht'||k==='crane')&&l.v.currentTime>0){l.v.classList.remove('on');l.v.currentTime=0}
+        if(change&&(k==='yacht')&&l.v.currentTime>0){l.v.classList.remove('on');l.v.currentTime=0}
         start(l);
       }else if(main.covered){main.covered=false;sync()}
       /* The film that is covered runs on until the fade is over */
