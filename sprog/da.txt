@@ -2031,17 +2031,8 @@ Ring 24/7
 
 # Den samlede tegning på Services
 
-If it can be damaged, call us
-Kan det tage skade, så ring til os
-
-From a cracked wheelhouse window to a total loss, at sea and on land.
-Fra en revnet rude i styrehuset til et totalhavari, til søs og på land.
-
 Steering gear
 Styremaskine
-
-Lifeboat and davit
-Redningsbåd og davit
 
 Main engine
 Hovedmotor
@@ -2084,9 +2075,6 @@ Entreprenørmaskiner
 
 Power plants
 Kraftvarmeværker
-
-<b>And everything in between.</b> The numbers are only examples. If the damaged part is not here, call us anyway.
-<b>Og alt derimellem.</b> Tallene er kun eksempler. Er den skadede del ikke med, så ring alligevel.
 
 # Forsiden: tre skader fra firmaets egne billeder
 
@@ -2192,3 +2180,20 @@ Honorar
 
 Hourly rate. The first conversation costs nothing.
 Timepris. Den første samtale koster ikke noget.
+
+# Den samlede tegning på Services, rettet
+
+Any damage, on board or ashore
+Alle skader, om bord og på land
+
+From a cracked wheelhouse window to a total loss. Point at a text to see the part.
+Fra en revnet rude i styrehuset til et totalhavari. Hold musen over en tekst for at se delen.
+
+From a cracked wheelhouse window to a total loss. Tap a text to see the part.
+Fra en revnet rude i styrehuset til et totalhavari. Tryk på en tekst for at se delen.
+
+Lifeboat and launching gear
+Redningsbåd og udsætningsgrej
+
+<b>Something else?</b> These 20 are examples. If the damaged part is not here, write or call anyway.
+<b>Noget andet?</b> De 20 er eksempler. Er den skadede del ikke med, så skriv eller ring alligevel.

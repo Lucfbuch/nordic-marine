@@ -1257,7 +1257,7 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .hele .tegnf + .note{margin-top:16px}
 @media (max-width:1000px){.hele .tegnf{grid-auto-flow:row;grid-template-rows:none;gap:14px 16px}.hele .tegnf b{font-size:17px}.hele .tegnf .alt{grid-row:auto}.hele .alt b{font-size:18px}}
 @media (max-width:679px){.hele .tegnf{grid-template-columns:repeat(2,minmax(0,1fr))}.hele .rul .skib .mk{transform:scale(1.2)}}
-@media (max-width:1000px){.hele .tegnf li{flex-wrap:wrap}.hele .tegnf b{flex:1}.hele .tegnf li.aaben{grid-column:1/-1}.hele .tegnf figure{flex:0 0 100%}}
+@media (max-width:1000px){.hele .tegnf{row-gap:4px}.hele .tegnf li{flex-wrap:wrap;min-height:44px}.hele .tegnf b{flex:1}.hele .tegnf li.aaben{grid-column:1/-1}.hele .tegnf figure{flex:0 0 100%}}
 
 /* Front page: three damages from the firm's own photos */
 .skader{padding:0 0 clamp(88px,13vh,140px)}
