@@ -1539,8 +1539,8 @@ Gaffeltrucks
 
 # Cases: de otte sager
 
-Red and white passenger ship aground close to a rocky shore, listing heavily
-Rødt og hvidt passagerskib på grund tæt ved en klippekyst med kraftig slagside
+Blue and white fishing vessel at a quay, with the wheelhouse torn open and crane chains around the hull
+Blåt og hvidt fiskefartøj ved kaj med opflænset styrehus og krankæder om skroget
 
 Covered floating dock lying capsized on its side at a quay
 Overdækket flydedok, der ligger kæntret ved en kaj
@@ -1582,8 +1582,8 @@ Rotor med en knækket vinge, i kranen
 From our cases
 Fra vores sager
 
-Passenger ship aground, listing heavily
-Passagerskib på grund med kraftig slagside
+Fishing vessel, wheelhouse wrecked
+Fiskefartøj med knust styrehus
 
 Covered floating dock capsized with a ship inside
 Kæntret flydedok med et skib i dokken
