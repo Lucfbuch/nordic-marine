@@ -162,33 +162,40 @@
     o.observe(p);
   });
 
-  /* The ship on Services: a part is drawn up in red while the pointer, the keyboard or a tap is on it or its text */
+  /* The drawings: the text under a drawing draws up its part in red, by pointer, keyboard or tap. The drawing itself does not react */
   $$('.tegn').forEach(function(t){
-    var nu='', dele=$$('[data-d]',t);
-    function vis(d){nu=d;if(d)t.setAttribute('data-on',d);else t.removeAttribute('data-on');
-      dele.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)})}
-    dele.forEach(function(e){
-      var d=e.getAttribute('data-d'), svg=e.tagName!=='LI', finger=false;
+    var w=t.querySelector('.wrap'), dele=$$('[data-d]',t), ns='http://www.w3.org/2000/svg',
+        leder=document.createElementNS(ns,'svg'), streg=document.createElementNS(ns,'path');
+    leder.setAttribute('class','leder');leder.setAttribute('aria-hidden','true');streg.setAttribute('pathLength','1');
+    leder.appendChild(streg);w.appendChild(leder);
+    function vis(d){
+      if(d)t.setAttribute('data-on',d);else t.removeAttribute('data-on');
+      dele.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)});
+      leder.classList.remove('on');
+      if(!d)return;
+      /* the line runs over the text and up to the letter in the drawing */
+      var o=w.getBoundingClientRect(), r=t.querySelector('.mark[data-d="'+d+'"] rect').getBoundingClientRect(),
+          c=t.querySelector('li[data-d="'+d+'"]').getBoundingClientRect(), x=r.left+r.width/2-o.left, y=c.top-o.top-13;
+      streg.setAttribute('d','M'+Math.min(c.left-o.left,x)+' '+y+'H'+Math.max(c.right-o.left,x)+'M'+x+' '+y+'V'+(r.bottom-o.top));
+      streg.getBoundingClientRect();leder.classList.add('on');
+    }
+    $$('li[data-d]',t).forEach(function(e){
+      var d=e.getAttribute('data-d'), finger=false;
       e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch')vis(d)});
       e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
-      /* the hand shows only on parts that lead to a page */
-      if(svg&&t.querySelector('li[data-d="'+d+'"] a'))e.classList.add('gaar');
+      e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')});
       e.addEventListener('click',function(ev){
-        if(finger&&!svg&&!ev.target.closest('a')){
-          /* phone: the drawing is brought back into view before the part is drawn up */
-          var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=b.top<over;
-          if(vent){vis('');scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
-          setTimeout(function(){vis(d)},vent&&!still.matches?450:0);
-        }
-        else if(finger)vis(svg&&nu===d?'':d);
-        else if(svg){var l=t.querySelector('li[data-d="'+d+'"] a');if(l)l.click();else vis(d)}
+        if(!finger||ev.target.closest('a'))return;
+        /* phone: the drawing is brought back into view before the part is drawn up */
+        var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=b.top<over;
+        if(vent){vis('');scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
+        setTimeout(function(){vis(d)},vent&&!still.matches?450:0);
         /* phone: the text under a wide drawing brings its part into view */
         var rul=t.querySelector('.rul'), m=t.querySelector('.mark[data-d="'+d+'"]');
-        if(finger&&!svg&&rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
+        if(rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
           rul.scrollTo({left:rul.scrollLeft+k.left+k.width/2-r.left-r.width/2,behavior:still.matches?'auto':'smooth'})}
       });
-      if(!svg){e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')})}
     });
   });
 
