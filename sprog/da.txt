@@ -1928,3 +1928,33 @@ Det, der hører til skaden
 
 If the ship has not been repaired yet, start with the <a>hull and machinery damage survey</a>.
 Er skibet ikke repareret endnu, så start med en <a>besigtigelse af kasko- og maskinskaden</a>.
+
+Technical advice
+Teknisk rådgivning
+
+On the purchase or sale of a vessel, on repair options, and for lawyers on the technical side of a case.
+Ved køb og salg af fartøjer, om muligheder for reparation og til advokater om det tekniske i en sag.
+
+Technical advice and supervision
+Teknisk rådgivning og tilsyn
+
+We advise on the technical side, not on cover or law.
+Vi rådgiver om det tekniske, ikke om dækning og jura.
+
+Purchase and sale
+Køb og salg
+
+Technical advice for the buyer or the seller of a vessel.
+Teknisk rådgivning til køber eller sælger af et fartøj.
+
+Repair options
+Muligheder for reparation
+
+When damage can be repaired in more than one way, we go through the technical options.
+Kan en skade repareres på flere måder, gennemgår vi de tekniske muligheder.
+
+Assistance to lawyers
+Bistand til advokater
+
+Assessment of the technical side of a case.
+Vurdering af det tekniske i en sag.

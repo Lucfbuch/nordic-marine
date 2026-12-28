@@ -1529,3 +1529,5 @@ main p,main dd,main figcaption{text-wrap:pretty}
 /* "Not on the list?" / "Damage to something else?": red, the same everywhere (Lucas 28/12 2026) */
 .omraader-alt{font-size:18px}
 .omraader-alt b,.andet p b,.hele .tegnf li.alt b{color:var(--red);font-size:20px;font-weight:600}
+/* Services: rådgivning som sin egen gruppe under ydelserne */
+.raad{margin-top:clamp(56px,7vw,104px)}.raad p{text-wrap:balance}
