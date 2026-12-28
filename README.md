@@ -3,6 +3,7 @@
 De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lille script, se Sprog. Se siden lokalt med `python3 -m http.server` og åbn http://localhost:8000.
 
 - `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
+- Forsidens valg: fra 681 px står der kun "At sea" og "On land". Et klik folder listen ud over knapperne, og listen vises nedefra, så den linje, der har samme film som siden, ligger nærmest musen. På telefon er den første liste åben fra start. Rækkefølgen rettes i `index.html`, hvor den første linje er den nederste på computeren.
 - Områdesider, en pr. felt, alle med tegning: `ships-and-cargo.html`, `fishing-vessels.html`, `yachts-and-small-craft.html`, `offshore.html` (til søs) og `cranes.html`, `combined-heat-and-power.html`, `wind-turbines.html`, `fish-farms.html`, `construction-and-industrial-machinery.html` (på land).
 - `hull-and-machinery-damage.html`, `cargo-damage.html` (project cargo), `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
 - `insurers.html`, `lawyers.html`, `owners.html`: en side pr. kundetype. De ligger i menuen under "Who we work for".

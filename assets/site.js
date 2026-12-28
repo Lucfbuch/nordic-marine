@@ -69,29 +69,55 @@
   document.addEventListener('visibilitychange',sync);
   setPaused(paused);
 
-  /* The opening has two sides, at sea and on land. A tab shows its list and the film behind it. */
+  /* The opening has two sides, at sea and on land. A tab shows its list and the film behind it.
+     From 681 px only the two tabs are there at first: pointing at one shows its film, a click unfolds its list above it (.valgt),
+     and one more click folds it away. On phones the first list is open from the start. */
   var two=document.querySelector('.tosidet');
   if(two){
-    var tabs=$$('[role=tab]',two);
+    var tabs=$$('[role=tab]',two), box=two.querySelector('.hvor'), first=matchMedia('(min-width: 681px)'), turn=0;
+    var chosen=function(){return !first.matches||box.classList.contains('valgt')};
+    var tell=function(){tabs.forEach(function(t){t.setAttribute('aria-expanded',chosen()&&t.getAttribute('aria-selected')==='true')})};
+    var choose=function(yes){box.classList.toggle('valgt',yes);tell()};
     var side=function(s,focus){
       tabs.forEach(function(t){var on=t.dataset.side===s;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
       $$('[role=tabpanel]',two).forEach(function(x){x.hidden=x.dataset.side!==s});
-      $$('.scene',two).forEach(function(x){
-        var on=x.dataset.side===s, i=x.querySelector('img[data-still]');
-        x.classList.toggle('paa',on);
-        if(on&&i&&!i.getAttribute('src'))picture(i);
-      });
-      sync();
+      tell();
+      /* The film on screen stays until the first picture of the other one has come, so the opening is never empty */
+      var i=two.querySelector('.scene[data-side="'+s+'"] img[data-still]'), n=++turn;
+      var swap=function(){
+        if(n!==turn)return;
+        turn++;
+        $$('.scene',two).forEach(function(x){x.classList.toggle('paa',x.dataset.side===s)});
+        sync();
+      };
+      if(i&&!i.getAttribute('src'))picture(i);
+      if(!i||i.naturalWidth||two.querySelector('.scene.paa[data-side="'+s+'"]'))swap();
+      else{i.addEventListener('load',swap,{once:true});setTimeout(swap,2500)}
     };
     tabs.forEach(function(t,i){
-      t.addEventListener('click',function(){side(t.dataset.side)});
+      t.addEventListener('click',function(){
+        var again=first.matches&&box.classList.contains('valgt')&&t.getAttribute('aria-selected')==='true';
+        if(!again)side(t.dataset.side);
+        choose(!again);
+      });
+      t.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'&&!chosen())side(t.dataset.side)});
       var klar=function(){var i=two.querySelector('.scene[data-side="'+t.dataset.side+'"] img[data-still]');if(i&&!i.getAttribute('src'))picture(i)};
       t.addEventListener('pointerenter',klar);t.addEventListener('focus',klar);
       t.addEventListener('keydown',function(e){
         if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();side(tabs[(i+1)%tabs.length].dataset.side,true)}
       });
     });
+    box.addEventListener('keydown',function(e){
+      if(e.key!=='Escape'||!first.matches||!box.classList.contains('valgt'))return;
+      choose(false);tabs.forEach(function(t){if(t.tabIndex===0)t.focus()});
+    });
+    if(first.addEventListener)first.addEventListener('change',tell);
     side(/[?&]side=land\b/.test(location.search)?'land':'sea');
+    if(/[?&]side=/.test(location.search))choose(true);
+    /* The first picture of the other side is fetched as soon as the film on screen plays */
+    $$('.scene > video',two).forEach(function(v){v.addEventListener('playing',function(){
+      $$('.scene > img[data-still]',two).forEach(function(i){if(!i.getAttribute('src'))picture(i)});
+    },{once:true})});
     $$('.scene[data-side]',two).forEach(rows);
   }
 
