@@ -11,16 +11,16 @@
       selv=nr==='1'||nr==='4'||(nr==='2'&&!mus), mark=nr==='4'||(nr==='2'&&!mus);
   if(mark)root.classList.add('ymark');
 
-  /* Another first film: ?skib=a to d lays a longer film of a whole ship over the bow film */
-  var skib=(/[?&]skib=([a-d])\b/.exec(location.search)||[])[1], bov=document.querySelector('video[data-film="bow"]');
+  /* The first film is a large ship in dock. ?skib=top shows two at the quay from above, ?skib=nu the bow film from the front page */
+  var valg=(/[?&]skib=(dok|top|nu)\b/.exec(location.search)||[])[1], skib=valg==='nu'?'':valg||'dok', bov=document.querySelector('video[data-film="bow"]');
   if(skib&&bov){
     root.setAttribute('data-skib',skib);
     var ny=document.createElement('div');
     ny.className='lag glid'+(nr==='3'||nr==='5'?' vis':'');
     ny.dataset.k='skib';
     /* Each ship is moved up clear of the text on wide screens, and kept in the picture on narrow ones */
-    if(nr!=='3')ny.style.setProperty('--op',{a:'12%',b:'18%',c:'8%',d:'14%'}[skib]);
-    if(!matchMedia('(min-width: 1024px)').matches)ny.style.setProperty('--shut',{a:'42% 50%',b:'50% 50%',c:'30% 50%',d:'40% 50%'}[skib]);
+    if(nr!=='3')ny.style.setProperty('--op',{dok:'8%',top:'10%'}[skib]);
+    if(!matchMedia('(min-width: 1024px)').matches)ny.style.setProperty('--shut',{dok:'52% 50%',top:'35% 50%'}[skib]);
     ny.innerHTML='<img alt="" width="1600" height="900"><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>';
     bov.parentNode.insertBefore(ny,bov.nextSibling);
     [].forEach.call(document.querySelectorAll('#p-sea li[data-k="bow"]'),function(li){li.dataset.k='skib';if(li.dataset.r)li.dataset.r='skib'});
@@ -29,15 +29,17 @@
   var bar=document.querySelector('.kbar');
   if(bar){
     var r2=document.createElement('div'), her2=location.pathname.split('/').pop()||'1.html';
-    r2.innerHTML='<b>F\u00f8rste film</b>'+['','a','b','c','d'].map(function(x){
-      return '<a href="'+her2+(x?'?skib='+x:'')+'"'+(x===skib?' aria-current="true"':'')+'>'+(x?x.toUpperCase():'Nu')+'</a>';
+    r2.innerHTML='<b>F\u00f8rste film</b>'+[['dok','Dok'],['top','Oppefra'],['','Den gamle']].map(function(y){var x=y[0];
+      return '<a href="'+her2+'?skib='+(x||'nu')+'"'+(x===skib?' aria-current="true"':'')+'>'+y[1]+'</a>';
     }).join('');
     bar.appendChild(r2);
-    if(skib)[].forEach.call(bar.firstElementChild.querySelectorAll('a'),function(a){a.href=a.getAttribute('href')+'?skib='+skib});
+    if(valg)[].forEach.call(bar.firstElementChild.querySelectorAll('a'),function(a){a.href=a.getAttribute('href')+'?skib='+valg});
   }
 
   /* Two films of the yacht: seen from above where the picture is wide, bow on where it is tall */
   function navn(k){return k==='skib'?'skib-'+skib:k!=='yacht'?k:nr==='3'||nr==='5'||bred?'yacht':'yachtb'}
+  /* These films do not loop by themselves: the end fades to the first picture */
+  function toner(k){return k==='yacht'||k==='crane'}
   function tid(k){return k==='yacht'?7000:8000}
 
   /* The draft films lie in the draft's own file, the site's films in the site's file */
@@ -45,7 +47,7 @@
     if(!parts[name]){
       var egen=K[name], p=egen||F[name];
       if(!p)return Promise.reject(new Error('no film data'));
-      var url=egen?her+size+'.bin?v=1':her+'../../assets/film/'+size+'.bin?v=3';
+      var url=egen?her+size+'.bin?v=3':her+'../../assets/film/'+size+'.bin?v=3';
       parts[name]=fetch(url,{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
         if(!r.ok)throw new Error(r.status);
         return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
@@ -60,8 +62,7 @@
     var l=lag[el.dataset.k]={box:el,img:el.querySelector('img'),v:el.querySelector('video')};
     l.v.muted=true;
     l.v.addEventListener('playing',function(){l.v.classList.add('on')});
-    /* The yacht films do not loop by themselves: the end fades to the first picture */
-    if(el.dataset.k==='yacht')l.v.addEventListener('timeupdate',function(){
+    if(toner(el.dataset.k))l.v.addEventListener('timeupdate',function(){
       var t=l.v.currentTime, d=l.v.duration;
       if(d&&d-t<.9)l.v.classList.remove('on');
       else if(t>.05&&t<1&&!l.v.paused)l.v.classList.add('on');
@@ -114,7 +115,7 @@
         var on=k===n, l=lag[k];
         l.box.classList.toggle('vis',on);
         if(on){
-          if(skift&&k==='yacht'&&l.v.getAttribute('src')){l.v.classList.remove('on');l.v.currentTime=0}
+          if(skift&&toner(k)&&l.v.getAttribute('src')){l.v.classList.remove('on');l.v.currentTime=0}
           spil(k,scene.classList.contains('paa'));
         }else setTimeout(function(){if(nu!==k)spil(k,false)},1900);
       });
