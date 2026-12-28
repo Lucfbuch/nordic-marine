@@ -21,9 +21,14 @@ SIDER = {
     'owners.html':                  {'da': 'ejere.html'},
     'services.html':                {'da': 'ydelser.html'},
     'ships-and-cargo.html':         {'da': 'skibe-og-last.html'},
-    'fishing-and-small-craft.html': {'da': 'fiskeri-og-mindre-fartoejer.html'},
+    'fishing-vessels.html':         {'da': 'fiskefartoejer.html'},
+    'yachts-and-small-craft.html':  {'da': 'lystbaade-og-mindre-fartoejer.html'},
     'offshore.html':                {'da': 'offshore.html'},
-    'wind-and-power.html':          {'da': 'vind-og-energi.html'},
+    'cranes.html':                  {'da': 'kraner.html'},
+    'combined-heat-and-power.html': {'da': 'kraftvarmevaerker.html'},
+    'wind-turbines.html':           {'da': 'vindmoeller.html'},
+    'fish-farms.html':              {'da': 'havbrug-og-dambrug.html'},
+    'construction-and-industrial-machinery.html': {'da': 'entreprenoer-og-industrimaskiner.html'},
     'hull-and-machinery-damage.html': {'da': 'kasko-og-maskinskader.html'},
     'cargo-damage.html':            {'da': 'lastskader.html'},
     'repair-invoice-review.html':   {'da': 'regningsgennemgang.html'},
@@ -32,6 +37,12 @@ SIDER = {
     'contact.html':                 {'da': 'kontakt.html'},
     'privacy.html':                 {'da': 'privatliv.html'},
 }
+# Gamle adresser, der sender videre: gammel engelsk adresse -> (den nye side, den gamle adresse på hvert sprog)
+VIDERE = {
+    'fishing-and-small-craft.html': ('fishing-vessels.html', {'da': 'fiskeri-og-mindre-fartoejer.html'}),
+    'wind-and-power.html':          ('wind-turbines.html', {'da': 'vind-og-energi.html'}),
+}
+FLYTTET = {'en': 'This page has moved.', 'da': 'Siden er flyttet.'}
 # Kode -> sprogets eget navn. Et nyt sprog skal ind her, i SIDER, i sprog/<kode>.txt og i TEKST øverst i assets/site.js.
 SPROG = {'en': 'English', 'da': 'Dansk'}
 LOCALE = {'en': 'en_GB', 'da': 'da_DK'}
@@ -213,6 +224,14 @@ def vaelger(s, side, kode):
     return felt(s, 'fod', ''.join(f'<li><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a></li>' for k, h in links))
 
 
+def videre(ny, kode):
+    """En lille side på en gammel adresse, der sender videre til den nye"""
+    return (f'<!doctype html>\n<!-- Lavet af sprog/byg.py: gammel adresse, der sender videre. Ret i VIDERE i sprog/byg.py -->\n'
+            f'<html lang="{kode}">\n<head>\n<meta charset="utf-8">\n<title>Nordic Marine</title>\n<meta name="robots" content="noindex">\n'
+            f'<link rel="canonical" href="{adresse(ny, kode)}">\n<meta http-equiv="refresh" content="0; url={fil(ny, kode).split("/")[-1]}">\n</head>\n'
+            f'<body>\n<p><a href="{fil(ny, kode).split("/")[-1]}">{FLYTTET[kode]}</a></p>\n</body>\n</html>\n')
+
+
 def oversaet_ld(o, t, side, kode, noegle=''):
     if isinstance(o, dict):
         fast = o.get('@type') in ('Person', 'WebSite') or str(o.get('@id', '')).endswith('#firm')
@@ -321,6 +340,10 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="{k}" href="{adresse(side, k)}"/>' for k in SPROG) + \
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{adresse(side, "en")}"/></url>\n'
     filer['sitemap.xml'] = kort + '</urlset>\n'
+    for gl, (ny, andre) in VIDERE.items():
+        filer[gl] = videre(ny, 'en')
+        for kode in ANDRE:
+            filer[f'{kode}/{andre[kode]}'] = videre(ny, kode)
     if fejl:
         sys.exit('\nIntet er skrevet, før de manglende sætninger er oversat.')
     aendret = [f for f, s in filer.items() if not (ROD / f).exists() or (ROD / f).read_text('utf-8') != s]

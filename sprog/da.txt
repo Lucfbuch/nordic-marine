@@ -7,9 +7,6 @@
 Cargo damage
 Lastskader
 
-Independent marine surveyors in Svendborg, Denmark. Damage, cargo, liability and condition surveys for insurers and shipowners.
-Uafhængige marine surveyors i Svendborg. Besigtigelse af skader, last, ansvarsskader og skibes tilstand for forsikringsselskaber og rederier.
-
 office
 kontor
 
@@ -40,9 +37,6 @@ Tilsyn med reparation og nybygning
 Wind turbine damage surveys
 Besigtigelse af skader på vindmøller
 
-Power plant damage surveys
-Besigtigelse af skader på kraftværker
-
 CEO, senior marine engineering surveyor
 Direktør, senior marine engineering surveyor
 
@@ -51,12 +45,6 @@ Senior marine engineering surveyor
 
 Marine engineering surveyor
 Marine engineering surveyor
-
-Independent marine surveyors in Svendborg, Denmark, since 2001. Hull and machinery, cargo and liability surveys for insurers and shipowners. On call 24 hours a day.
-Uafhængige marine surveyors i Svendborg siden 2001. Besigtigelse af kasko-, maskin-, last- og ansvarsskader for forsikringsselskaber og rederier. Døgnvagt.
-
-Independent marine surveyors in Denmark | Nordic Marine
-Uafhængige marine surveyors i Danmark | Nordic Marine
 
 Stern of a large ship in dock, seen from the dock side
 Agterenden af et stort skib i dok, set fra dokkanten
@@ -103,15 +91,6 @@ Bestil en besigtigelse
 24-hour line: +45 20 27 70 63
 Døgnvagt: +45 20 27 70 63
 
-Based in Svendborg, working worldwide
-Kontor i Svendborg, opgaver i hele verden
-
-Nordic Marine Consult is a firm of independent marine surveyors. Since 2001 we have surveyed damage to vessels, machinery and cargo.
-Nordic Marine Consult er et firma med uafhængige marine surveyors. Siden 2001 har vi besigtiget skader på skibe, maskineri og last.
-
-Insurers instruct us on hull and machinery, cargo and liability claims. <a>Owners</a> use us for condition surveys, dry-docking and repair supervision. We attend on board, in dock or at the yard, and report in English or Danish.
-Forsikringsselskaber bruger os ved kasko-, maskin-, last- og ansvarsskader. <a>Rederier og ejere</a> bruger os til tilstandsbesigtigelse, dokning og tilsyn med reparationer. Vi møder op om bord, i dok eller på værftet og rapporterer på dansk eller engelsk.
-
 For underwriters and claims handlers
 Til underwritere og skadebehandlere
 
@@ -145,12 +124,6 @@ Offshore
 Damage to offshore vessels and their machinery. Survey on site, report and repair supervision.
 Skader på offshoreskibe og deres maskineri. Besigtigelse på stedet, rapport og tilsyn med reparationen.
 
-Wind and power
-Vind og energi
-
-Damage surveys of wind turbines and power plants, and attendance during repairs.
-Besigtigelse af skader på vindmøller og kraftværker og opfølgning under reparationen.
-
 Floating crane lifting a burnt wreck out of calm water inside an oil boom
 Flydekran løfter et udbrændt vrag op af stille vand inden for en flydespærring
 
@@ -159,9 +132,6 @@ Umoe Ventus, udbrændt ved Bagenkop
 
 December 2015
 December 2015
-
-Fire on board the wind farm service vessel, off the island of Langeland.
-Brand om bord på vindmølleserviceskibet ud for Langeland.
 
 January 2016
 Januar 2016
@@ -202,9 +172,6 @@ Vi offentliggør ikke, hvem vi arbejder for.
 The team
 Vores folk
 
-We travel to where the vessel is. Call any of us directly, or use the <span>24-hour</span> number.
-Vi rejser derhen, hvor skibet er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
-
 About the firm
 Om firmaet
 
@@ -229,9 +196,6 @@ Kontorsekretær
 Instruct a surveyor
 Bestil en surveyor
 
-Answered 24 hours a day. Office: <a>+45 62 21 58 63</a>
-Telefonen bliver taget hele døgnet. Kontor: <a>+45 62 21 58 63</a>
-
 Or write to <a>info@nordic-marine.dk</a>
 Eller skriv til <a>info@nordic-marine.dk</a>
 
@@ -246,9 +210,6 @@ Adresse
 
 Jessens Mole 1<br>5700 Svendborg, Denmark
 Jessens Mole 1<br>5700 Svendborg
-
-Independent surveyors based in Svendborg, Denmark, working worldwide. Marine and non-marine surveys for insurers and owners.
-Uafhængige surveyors med kontor i Svendborg og opgaver i hele verden. Besigtigelse til søs og på land for forsikringsselskaber og ejere.
 
 Office
 Kontor
@@ -273,17 +234,11 @@ Baggrundsfilm: Adobe Stock
 
 # ===== insurers.html =====
 
-Marine surveys for insurers and claims handlers | Nordic Marine
-Skibsbesigtigelse for forsikringsselskaber | Nordic Marine
-
 Hull and machinery, cargo and liability surveys for insurers
 Besigtigelse af kasko-, maskin-, last- og ansvarsskader for forsikringsselskaber
 
 Marine survey
 Skibsbesigtigelse
-
-Independent surveys for underwriters and claims handlers: hull and machinery damage, cargo and liability, repair follow-up and review of the repair invoice.
-Uafhængig besigtigelse for underwritere og skadebehandlere: kasko- og maskinskader, last og ansvar, opfølgning på reparationen og gennemgang af regningen.
 
 Hull and machinery damage
 Kasko- og maskinskader
@@ -300,23 +255,11 @@ Lastskader
 Liability and property damage
 Ansvars- og tingsskader
 
-Marine surveys for underwriters and claims handlers
-Besigtigelse for underwritere og skadebehandlere
-
-Most of our instructions come from insurers. We survey damage for hull and machinery, cargo and liability claims in Denmark and abroad, and report in English or Danish.
-De fleste af vores opgaver kommer fra forsikringsselskaber. Vi besigtiger kasko-, maskin-, last- og ansvarsskader i Danmark og udlandet og rapporterer på dansk eller engelsk.
-
 What you can instruct us on
 Det kan I bruge os til
 
 Instruct us before repairs start, so the damage can be surveyed as found.
 Kontakt os, før reparationen går i gang, så skaden kan besigtiges, som den er.
-
-All instructions are handled in confidence.
-Alle opgaver behandles fortroligt.
-
-By area: <a>Ships and cargo</a>, <a>Fishing and small craft</a>, <a>Offshore</a>, <a>Wind and power</a>.
-Efter område: <a>Skibe og last</a>, <a>Fiskeri og mindre fartøjer</a>, <a>Offshore</a>, <a>Vind og energi</a>.
 
 Nature, cause and extent of the damage, recorded with photos.
 Skadens art, årsag og omfang, dokumenteret med fotos.
@@ -348,9 +291,6 @@ På telefon eller mail, fra forsikringsselskabet eller ejeren.
 Survey
 Besigtigelse
 
-On board, in dock, at the yard or on site.
-Om bord, i dok, på værftet eller på stedet.
-
 Follow-up
 Opfølgning
 
@@ -363,9 +303,6 @@ Rapport
 A written report with photos on the nature, cause and extent of the damage.
 En skriftlig rapport med fotos om skadens art, årsag og omfang.
 
-The wind farm service vessel burnt out off Langeland in December 2015. We represented the hull insurer until a floating crane lifted the wreck in February 2016.
-Vindmølleserviceskibet udbrændte ud for Langeland i december 2015. Vi repræsenterede kaskoforsikringen, indtil en flydekran løftede vraget i februar 2016.
-
 Send what you have. The rest can follow by phone.
 Send det, I har. Resten kan vi tage på telefon.
 
@@ -374,29 +311,8 @@ Direkte numre
 
 # ===== services.html =====
 
-Hull and machinery damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
-Besigtigelse af kasko- og maskinskader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
-
-Marine surveys in Denmark and worldwide | Nordic Marine
-Skibsbesigtigelse i Danmark og hele verden | Nordic Marine
-
-Hull and machinery damage, cargo, liability and condition surveys, repair supervision and invoice review.
-Besigtigelse af kasko- og maskinskader, last, ansvar og tilstand, tilsyn med reparationer og gennemgang af regninger.
-
-Areas
-Områder
-
-Hull and machinery damage, cargo and condition surveys.
-Kasko- og maskinskader, last og tilstand.
-
-Fishing vessels, yachts and other small craft.
-Fiskefartøjer, yachter og andre mindre fartøjer.
-
 Vessels and machinery working offshore.
 Skibe og maskineri, der arbejder offshore.
-
-Wind turbines and power plants.
-Vindmøller og kraftværker.
 
 # ===== ships-and-cargo.html =====
 
@@ -489,12 +405,6 @@ Andre områder
 
 # ===== fishing-and-small-craft.html =====
 
-Surveys of fishing vessels, yachts and small craft
-Besigtigelse af fiskefartøjer, yachter og mindre fartøjer
-
-Damage, engine and condition surveys of fishing vessels, yachts and small craft, for insurers and owners. Grounding, collision and engine damage.
-Besigtigelse af skader, motor og tilstand på fiskefartøjer, yachter og mindre fartøjer for forsikring og ejere. Grundstødning, kollision og motorskade.
-
 Grounding and collision
 Grundstødning og kollision
 
@@ -507,23 +417,8 @@ Skade på tredjemands ejendom
 Condition survey
 Tilstandsbesigtigelse
 
-Fishing vessel and yacht surveyors, Denmark | Nordic Marine
-Besigtigelse af fiskefartøjer og yachter | Nordic Marine
-
-Fishing vessel and small craft surveys
-Besigtigelse af fiskefartøjer og mindre fartøjer
-
-Fishing vessels, yachts and other small craft, surveyed for insurers and for the owners themselves.
-Fiskefartøjer, yachter og andre mindre fartøjer, besigtiget for forsikringsselskaber og for ejerne selv.
-
-Survey instruction: fishing vessel or small craft
-Bestilling af besigtigelse: fiskefartøj eller mindre fartøj
-
 For insurers, skippers and owners
 For forsikring, skippere og ejere
-
-A fishing vessel laid up for repair is not earning. We survey the damage before repairs start and attend at the yard while they are carried out. Owners also use us before a purchase, a sale or a conversion. We report in English or Danish.
-Et fiskefartøj, der ligger til reparation, tjener ingen penge. Vi besigtiger skaden, før reparationen begynder, og følger arbejdet på værftet. Ejere bruger os også før køb, salg eller ombygning. Vi rapporterer på dansk eller engelsk.
 
 Bent and broken connecting rod lying on green deck plates
 Bøjet og knækket plejlstang på grønne dørkplader
@@ -589,38 +484,14 @@ Skader på installationer, kajer og andre skibe.
 
 # ===== wind-and-power.html =====
 
-Wind turbine and power plant damage surveys
-Besigtigelse af skader på vindmøller og kraftværker
-
 Damage survey
 Skadebesigtigelse
-
-Independent damage surveys of wind turbines, power plants and components in transit, with repair follow-up and invoice review, for insurers and owners.
-Uafhængig besigtigelse af skader på vindmøller, kraftværker og komponenter under transport, opfølgning på reparation og regning, for forsikring og ejere.
 
 Wind turbine damage
 Skader på vindmøller
 
-Power plant damage
-Skader på kraftværker
-
 Transport damage
 Transportskader
-
-Wind turbine and power plant damage surveys | Nordic Marine
-Besigtigelse af vindmøller og kraftværker | Nordic Marine
-
-Wind turbine and power plant surveys
-Besigtigelse af vindmøller og kraftværker
-
-Damage surveys for insurers and owners of wind turbines and power plants.
-Skadebesigtigelse for forsikringsselskaber og ejere af vindmøller og kraftværker.
-
-Survey instruction: wind or power
-Bestilling af besigtigelse: vind eller energi
-
-We survey damage to wind turbines on land and at sea, also after a fire. Components are surveyed once they are ashore at the repair shop, and we attend during the repairs. We report in English or Danish.
-Vi besigtiger skader på vindmøller på land og til havs, også efter brand. Komponenter besigtiges, når de er kommet på land hos reparatøren, og vi følger reparationen. Vi rapporterer på dansk eller engelsk.
 
 Workers in high-visibility jackets beside a large round steel structure on a trailer with many wheels
 Arbejdere i refleksjakker ved en stor, rund stålkonstruktion på en blokvogn med mange hjul
@@ -631,14 +502,8 @@ Tung komponent under transport
 Nature, cause and extent of the damage, with a written report.
 Skadens art, årsag og omfang, med skriftlig rapport.
 
-Survey of damaged machinery at the plant, and repair follow-up.
-Besigtigelse af skadet maskineri på værket og opfølgning på reparationen.
-
 Condition of the component and extent of the damage.
 Komponentens tilstand og skadens omfang.
-
-On your instruction, we check the invoice against the scope and the work carried out.
-Hvis I ønsker det, holder vi regningen op mod arbejdsbeskrivelsen og det udførte arbejde.
 
 # ===== hull-and-machinery-damage.html =====
 
@@ -690,49 +555,19 @@ Under reparationen
 Attendance at the yard for the insurer, or supervision for the owner.
 Opfølgning på værftet for forsikringsselskabet eller tilsyn for ejeren.
 
-Case: wind farm service vessel, burnt out off Langeland
-Sag: vindmølleserviceskib, udbrændt ud for Langeland
-
 The fire was in December 2015. We represented the hull insurer until the wreck was lifted in February 2016.
 Branden var i december 2015. Vi repræsenterede kaskoforsikringen, indtil vraget blev løftet i februar 2016.
-
-Other services
-Andre ydelser
 
 # ===== cargo-damage.html =====
 
 Cargo survey
 Lastbesigtigelse
 
-Independent surveys of damaged cargo for cargo insurers and owners. Condition and extent of damage recorded with photos.
-Uafhængig besigtigelse af skadet last for lastforsikring og ejere. Lastens tilstand og skadens omfang dokumenteres med fotos.
-
 Cargo damage surveys
 Besigtigelse af lastskader
 
-Cargo damage surveys | Nordic Marine
-Besigtigelse af lastskader | Nordic Marine
-
-Damaged cargo surveyed for cargo insurers and owners.
-Skadet last, besigtiget for lastforsikring og ejere.
-
 Survey instruction: cargo damage
 Bestilling af besigtigelse: lastskade
-
-Before the cargo is moved
-Før lasten bliver flyttet
-
-Instruct us while the cargo is still where the damage was found. Once it has been moved or repaired, the extent of the damage is hard to document.
-Kontakt os, mens lasten stadig er dér, hvor skaden blev opdaget. Når den er flyttet eller repareret, er skadens omfang svær at dokumentere.
-
-We report in English or Danish.
-Vi rapporterer på dansk eller engelsk.
-
-Damaged cargo
-Skadet last
-
-Condition of the goods and extent of the damage, recorded with photos.
-Varernes tilstand og skadens omfang, dokumenteret med fotos.
 
 Heavy components
 Tunge komponenter
@@ -799,25 +634,10 @@ Udført arbejde
 What was done at the yard. We can attend during the repairs if you instruct us before they start.
 Det, der er lavet på værftet. Vi kan følge reparationen, hvis I kontakter os, før den begynder.
 
-Condition surveys and docking
-Tilstandsbesigtigelse og dokning
-
 # ===== cases.html =====
-
-Cases and photos from marine damage surveys by Nordic Marine, including the fire and wreck removal of the wind farm service vessel Umoe Ventus.
-Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på vindmølleserviceskibet Umoe Ventus og fjernelsen af vraget.
-
-Marine damage survey cases | Nordic Marine
-Sager om skader til søs | Nordic Marine
-
-One case in detail, and photos from other instructions. Clients are not named.
-Én sag i detaljer og fotos fra andre opgaver. Kunder nævnes ikke.
 
 Umoe Ventus: fire and wreck removal
 Umoe Ventus: brand og vragfjernelse
-
-Umoe Ventus was less than a year old and on charter to carry service technicians to the Borkum Riffgrund 1 offshore wind farm when she burnt out off Bagenkop, Langeland. We represented the vessel’s hull insurer. The wreck removal was carried out by J.A. Rederiet on behalf of another insurer.
-Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop på Langeland. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.
 
 23 December 2015
 23. december 2015
@@ -855,9 +675,6 @@ Presse
 Large blue engine block standing on steel supports
 Stor blå motorblok på stålbukke
 
-Engine block
-Motorblok
-
 Large sailing yacht with a dark red hull at a quay
 Stor sejlyacht med mørkerødt skrog ved en kaj
 
@@ -866,26 +683,11 @@ Sejlyacht
 
 # ===== about.html =====
 
-Nordic Marine Consult A/S is a firm of independent marine surveyors in Svendborg, Denmark. Meet Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
-Nordic Marine Consult A/S er et firma med uafhængige marine surveyors i Svendborg. Mød Søren Meyer, Johnny L. Pedersen og Christian S. Meyer.
-
-Marine surveyors in Svendborg since 2001 | Nordic Marine
-Marine surveyors i Svendborg siden 2001 | Nordic Marine
-
-Marine surveyors in Svendborg, working worldwide
-Marine surveyors fra Svendborg med opgaver i hele verden
-
-Nordic Marine Consult is an independent firm with three surveyors. We travel to where the vessel is, in Denmark and abroad. Our office is on Jessens Mole in Svendborg, Denmark.
-Nordic Marine Consult er et uafhængigt firma med tre surveyors. Vi rejser derhen, hvor skibet er, i Danmark og udlandet. Kontoret ligger på Jessens Mole i Svendborg.
-
 The office on Jessens Mole
 Kontoret på Jessens Mole
 
 Who calls us
 Hvem ringer til os
-
-We are instructed by hull, cargo and liability insurers, and by owners who need a condition survey, a scope of work or supervision at the yard. We also survey damage to wind turbines and power plants.
-Vi arbejder for kasko-, last- og ansvarsforsikringsselskaber og for rederier og ejere, der har brug for en tilstandsbesigtigelse, en arbejdsbeskrivelse eller tilsyn på værftet. Vi besigtiger også skader på vindmøller og kraftværker.
 
 You will find no client list and no client logos on this website, and cases are described without naming the client.
 Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.
@@ -894,9 +696,6 @@ Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskr
 
 Call +45 20 27 70 63, 24 hours a day, or the office on +45 62 21 58 63. Email info@nordic-marine.dk. Jessens Mole 1, 5700 Svendborg, Denmark.
 Ring +45 20 27 70 63 hele døgnet eller til kontoret på +45 62 21 58 63. Skriv til info@nordic-marine.dk. Jessens Mole 1, 5700 Svendborg.
-
-Contact a marine surveyor, 24 hours | Nordic Marine
-Kontakt en marine surveyor, døgnvagt | Nordic Marine
 
 Jessens Mole 1<br>5700 Svendborg, Denmark<br><a>Show on map</a>
 Jessens Mole 1<br>5700 Svendborg<br><a>Vis på kort</a>
@@ -995,9 +794,6 @@ Akut? <b>Ring 24/7</b>
 
 Language and 24-hour line
 Sprog og døgnvagt
-
-We do not publish who we work for. You will find no client list and no client logos on this website, and cases are described without naming the client.
-Vi offentliggør ikke, hvem vi arbejder for. Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.
 
 # ===== nye sætninger, 27-12-2026 =====
 
@@ -1119,14 +915,8 @@ Vinger og nav
 Main shaft and bearing
 Hovedaksel og hovedleje
 
-Surveyed once the component is ashore at the repair shop.
-Besigtiges, når komponenten er kommet på land hos reparatøren.
-
 Gearbox
 Gearkasse
-
-Surveyed at the repair shop, with attendance during the repairs.
-Besigtiges hos reparatøren, med tilsyn under reparationen.
 
 Generator
 Generator
@@ -1190,9 +980,6 @@ Skader på bunden af lastrummet, dokumenteret med fotos.
 
 Schematic drawing, not to scale. Section across the ship on the left, section along the ship on the right with the bow to the right. General cargo is drawn as steel coils.
 Skematisk tegning, ikke i skala. Snit på tværs af skibet til venstre og på langs til højre, med stævnen mod højre. Stykgods er tegnet som stålruller.
-
-<b>Damage to something else?</b> The drawing shows examples. Call or write, and we will tell you whether we can survey it.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Ring eller skriv, så siger vi, om vi kan besigtige den.
 
 # Side til ejere (owners.html)
 
@@ -1292,18 +1079,6 @@ Grundstødning, kollision og motorskade samt besigtigelse før køb eller salg.
 Most of our instructions concern hull and machinery damage.
 De fleste af vores opgaver er kasko- og maskinskader.
 
-Scope of work and repair follow-up
-Arbejdsbeskrivelse og opfølgning på reparationen
-
-A scope of work that the yards quote for, and attendance at the yard while the repair is carried out.
-En arbejdsbeskrivelse, som værfterne giver tilbud på, og vi er på værftet, mens reparationen udføres.
-
-Wind turbines and power plants
-Vindmøller og kraftværker
-
-Damage surveys for insurers and owners.
-Skadebesigtigelse for forsikringsselskaber og ejere.
-
 Point at a text to see a photo of the part.
 Hold musen over en tekst for at se et foto af delen.
 
@@ -1327,9 +1102,6 @@ Nordic Marine Consult
 
 Independent surveyors of ships and machinery
 Uafhængige surveyors til skibe og maskiner
-
-Since 2001 Nordic Marine Consult has surveyed damage for insurers and lawyers. About half of our work is on ships. The other half is on cranes, power plants, wind turbines and other machinery on land.
-Siden 2001 har Nordic Marine Consult besigtiget skader for forsikringsselskaber og advokater. Omkring halvdelen af arbejdet er på skibe. Resten er på kraner, kraftværker, vindmøller og andre maskiner på land.
 
 At sea
 Til søs
@@ -1364,8 +1136,920 @@ Havbrug og dambrug
 Construction and industrial machinery
 Entreprenør- og industrimaskiner
 
-Cranes, fish farms and construction machinery
-Kraner, havbrug og entreprenørmaskiner
+# Tegninger på områdesiderne
+Switchboard on a pallet
+Eltavle på palle
 
-Machinery breakdown and damage on land.
-Maskinhavari og skader på land.
+Hold after a fire
+Lastrum efter brand
+
+Point at a text to see the part. B and C also show a photo.
+Hold musen over en tekst for at se delen. Ved B og C er der også et foto.
+
+Tap a text to see the part. B and C also show a photo.
+Tryk på en tekst for at se delen. Ved B og C er der også et foto.
+
+Boiler room after a fire
+Kedelrum efter brand
+
+Burnt electrical panel
+Udbrændt eltavle
+
+Point at a text to see the part. A and D also show a photo.
+Hold musen over en tekst for at se delen. Ved A og D er der også et foto.
+
+Tap a text to see the part. A and D also show a photo.
+Tryk på en tekst for at se delen. Ved A og D er der også et foto.
+
+From wood chips to heat and power
+Fra flis til varme og strøm
+
+Fuel feed
+Brændselsindfødning
+
+Silo, screws and feed hopper, surveyed after fire or breakdown.
+Silo, snegle og fødetragt, besigtiget efter brand eller havari.
+
+Boiler
+Kedel
+
+Cause of damage to grate, furnace walls and tubes.
+Årsagen til skader på rist, fyrboks og rør.
+
+Turbine and gear
+Turbine og gear
+
+Rotor, blades, bearings and gear teeth, recorded with photos.
+Rotor, skovle, lejer og tænder, dokumenteret med fotos.
+
+Extent of damage to windings, cables and panels.
+Omfanget af skader på viklinger, kabler og tavler.
+
+Schematic drawing, not to scale. A small wood chip fired plant supplying electricity and district heating.
+Skematisk tegning, ikke i skala. Et mindre flisfyret værk, der leverer strøm og fjernvarme.
+
+Gear shaft with stripped teeth
+Gearaksel med afrevne tænder
+
+Wheel loader with the engine cover open
+Gummiged med åben motorhjelm
+
+Point at a text to see the part. C and D also show a photo.
+Hold musen over en tekst for at se delen. Ved C og D er der også et foto.
+
+Tap a text to see the part. C and D also show a photo.
+Tryk på en tekst for at se delen. Ved C og D er der også et foto.
+
+Inside the wheel loader
+Inde i gummigeden
+
+Lift arm and linkage
+Løftearm og led
+
+Cracked or bent plates and damaged pins, from bucket to frame.
+Revnede eller bøjede plader og skadede bolte, fra skovl til ramme.
+
+Hydraulics
+Hydraulik
+
+Damage to cylinders, pump, valve and hoses, recorded with photos.
+Skader på cylindre, pumpe, ventil og slanger, dokumenteret med fotos.
+
+Transmission and axles
+Transmission og aksler
+
+Gear teeth, shafts and bearings, with attendance during the repair.
+Tænder, aksler og lejer, med tilsyn under reparationen.
+
+Engine
+Motor
+
+Cause and extent of the breakdown, set out in a written report.
+Havariets årsag og omfang, beskrevet i en skriftlig rapport.
+
+Schematic drawing, not to scale. Side view with the near rear wheel removed, and plan view in a turn. After the repair: <a>Repair invoice review</a>.
+Skematisk tegning, ikke i skala. Set fra siden uden det nærmeste baghjul, og ovenfra i et sving. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
+
+Lattice boom after a collapse
+Gitterudligger efter et havari
+
+Crack testing of a weld at the crane base
+Revneprøvning af en svejsning ved kranfoden
+
+Tracks and undercarriage of a toppled crane
+Bælter og undervogn på en væltet kran
+
+Point at a text to see the part. A, C and D also show a photo.
+Hold musen over en tekst for at se delen. Ved A, C og D er der også et foto.
+
+Tap a text to see the part. A, C and D also show a photo.
+Tryk på en tekst for at se delen. Ved A, C og D er der også et foto.
+
+A crawler crane, part by part
+En bæltekran, del for del
+
+Boom
+Udligger
+
+After a collapse: which chords and lacings failed, and why.
+Efter et havari: hvilke hovedrør og diagonaler der svigtede, og hvorfor.
+
+Winch and ropes
+Spil og wirer
+
+Damage to drum, rope and sheaves, followed to the hook block.
+Skader på tromle, wire og skiver, fulgt helt ud til krogblokken.
+
+Crane base
+Kranfod
+
+Cracks in welds around the slewing ring: position, extent and cause.
+Revner i svejsninger omkring drejekransen: placering, omfang og årsag.
+
+Tracks
+Bælter
+
+The repair scope for chain, rollers and drive, set out in writing.
+Arbejdsbeskrivelse for kæde, ruller og træk, på skrift.
+
+Schematic drawing, not to scale. The boom is lowered and shown shortened.
+Skematisk tegning, ikke i skala. Udliggeren er sænket og vist forkortet.
+
+Collars and pipes adrift in heavy sea
+Flyderinge og rør, der driver i hård sø
+
+Point at a text to see the part. B also shows a photo.
+Hold musen over en tekst for at se delen. Ved B er der også et foto.
+
+Tap a text to see the part. B also shows a photo.
+Tryk på en tekst for at se delen. Ved B er der også et foto.
+
+Sea fish farm in section
+Et havbrug i snit
+
+Mooring
+Fortøjning
+
+Parted rope or chain, lost buoys, and anchors that have dragged.
+Sprængt tov eller kæde, mistede bøjer og ankre, der er gået i drift.
+
+Floating collar
+Flydering
+
+Pipes and brackets broken or torn loose in heavy sea.
+Rør og beslag, der er knækket eller revet løs i hård sø.
+
+Net pen
+Netpose
+
+Extent of the damage to netting, ropes and the sinker tube.
+Omfanget af skaden på net, tove og bundring.
+
+Barge machinery
+Maskineri på foderflåden
+
+Breakdown of blowers, generator sets or feed pipes, and its cause.
+Havari på blæsere, generatorsæt eller foderrør, og årsagen til det.
+
+Schematic drawing, not to scale. Water depth and mooring lines are shortened. The circle shows the collar enlarged.
+Skematisk tegning, ikke i skala. Vanddybde og fortøjninger er forkortet. Cirklen viser flyderingen forstørret.
+
+Rudder, propeller and nozzle in dock
+Ror, propel og dyse i dok
+
+Engine dismantled in the workshop
+Motor skilt ad på værkstedet
+
+Bottom plating cut open in dock
+Åbning skåret i bundpladerne i dok
+
+Fishing vessel with a wrecked wheelhouse
+Fiskefartøj med knust styrehus
+
+Damage and condition surveys, from wheelhouse to keel.
+Besigtigelse af skader og tilstand, fra styrehus til køl.
+
+Main engine with the crankcase torn open
+Hovedmotor, hvor krumtaphuset er revet op
+
+Damaged crankshaft beside the engine block
+Skadet krumtapaksel ved siden af motorblokken
+
+Scored piston
+Stempel med rivninger
+
+Point at a text to see the part. A, B and C also show a photo.
+Hold musen over en tekst for at se delen. Ved A, B og C er der også et foto.
+
+Tap a text to see the part. A, B and C also show a photo.
+Tryk på en tekst for at se delen. Ved A, B og C er der også et foto.
+
+Indentation marked up in dock
+Indtrykning tegnet op i dok
+
+Vessel sunk at the quay
+Fartøj sunket ved kajen
+
+Rudder and nozzle in dock
+Ror og dyse i dok
+
+Keel, rudder and rig
+Køl, ror og rig
+
+Mast and rigging
+Mast og rig
+
+Spars, shrouds and chainplates recorded with photos after a rig failure.
+Mast, bom, vanter og røstjern, dokumenteret med fotos efter et righavari.
+
+Keel and grounding
+Køl og grundstødning
+
+Grounding damage from the bulb up to keel bolts and grid.
+Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.
+
+Engine and saildrive
+Motor og sejldrev
+
+Cause and extent of damage to engine, gearbox or drive leg.
+Årsag til og omfang af skader på motor, gear eller drevben.
+
+Stock, bearings and blades, with attendance while repairs are made.
+Rorstamme, lejer og blade, med tilsyn under reparationen.
+
+Schematic drawing, not to scale. A sailing yacht of about 12 m: sail plan, and side view with the hull partly cut away.
+Skematisk tegning, ikke i skala. En sejlbåd på cirka 12 m: sejlplan og set fra siden med skroget delvist åbnet.
+
+# Egne sider, undermenu, fakta og Cases (28/12)
+
+Independent surveyors in Svendborg, Denmark. Damage surveys of ships, cargo and machinery on land for insurers, owners and lawyers.
+Uafhængige surveyors i Svendborg. Besigtigelse af skader på skibe, last og maskiner på land for forsikringsselskaber, ejere og advokater.
+
+Crane damage surveys
+Besigtigelse af kranskader
+
+Combined heat and power plant damage surveys
+Besigtigelse af skader på kraftvarmeværker
+
+Fish farm damage surveys
+Besigtigelse af skader på havbrug og dambrug
+
+Construction and industrial machinery damage surveys
+Besigtigelse af skader på entreprenør- og industrimaskiner
+
+Independent surveyors in Svendborg, Denmark, since 2001. Damage surveys of ships and of machinery on land, for insurers, owners and lawyers. 24-hour line.
+Uafhængige surveyors i Svendborg siden 2001. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater. Døgnvagt.
+
+Independent surveyors of ships and machinery | Nordic Marine
+Uafhængige surveyors til skibe og maskiner | Nordic Marine
+
+Show the pages under Services
+Vis siderne under Ydelser
+
+All services
+Alle ydelser
+
+Something else? We survey almost any engine or machine. <a>Call or write</a>
+Noget andet? Vi besigtiger næsten alle motorer og maskiner. <a>Ring eller skriv</a>
+
+Since 2001 Nordic Marine Consult has carried out more than 2,800 surveys for insurers, owners and lawyers. About half of our work is on ships. The other half is on land: cranes, power plants, wind turbines and almost any other engine or machine.
+Siden 2001 har Nordic Marine Consult lavet over 2.800 besigtigelser for forsikringsselskaber, ejere og advokater. Omkring halvdelen af arbejdet er på skibe. Resten er på land: kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.
+
+Based in Svendborg, working where the damage is
+Kontor i Svendborg, ude hvor skaden er
+
+Nordic Marine Consult is a firm of independent surveyors. All three of us are marine engineers with seagoing experience.
+Nordic Marine Consult er et firma med uafhængige surveyors. Vi er alle tre maskinmestre med søerfaring.
+
+We survey almost any engine or machine, at sea and on land, from a dent to a total loss. The work has taken us to Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany. Insurers, <a>owners</a> and lawyers instruct us, and we report in English or Danish.
+Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade. Arbejdet har ført os til Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland. Forsikringsselskaber, <a>ejere</a> og advokater bestiller os, og vi rapporterer på dansk eller engelsk.
+
+Damage to blades, main shaft, gearbox and generator. Cause and extent, set out for the claim.
+Skader på vinger, hovedaksel, gear og generator. Årsag og omfang, beskrevet til skadesagen.
+
+Fire on board the wind farm service vessel.
+Brand om bord på vindmølleserviceskibet.
+
+We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
+Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
+
+24-hour line. Office: <a>+45 62 21 58 63</a>
+Døgnvagt. Kontor: <a>+45 62 21 58 63</a>
+
+Independent surveyors based in Svendborg, Denmark. Damage surveys of ships and of machinery on land, for insurers, owners and lawyers.
+Uafhængige surveyors med kontor i Svendborg. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater.
+
+Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 2,800 surveys since 2001. Preliminary report within 48 hours.
+Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 2.800 besigtigelser siden 2001. Foreløbig melding inden for 48 timer.
+
+Damage surveys for insurers and claims handlers | Nordic Marine
+Skadebesigtigelse for forsikringsselskaber | Nordic Marine
+
+Damage surveys for underwriters and claims handlers
+Skadebesigtigelse for underwritere og skadebehandlere
+
+Most of our instructions come from insurers. Since 2001 we have carried out more than 2,800 surveys of ships and of machinery on land.
+De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi lavet over 2.800 besigtigelser af skibe og af maskiner på land.
+
+All three surveyors are marine engineers with seagoing experience. We describe the technical and the factual. Cover and liability are yours to decide.
+Alle tre surveyors er maskinmestre med søerfaring. Vi beskriver det tekniske og det faktuelle. Dækning og ansvar afgør I.
+
+All instructions are handled in confidence, and we do not publish who we work for.
+Alle opgaver behandles fortroligt, og vi offentliggør ikke, hvem vi arbejder for.
+
+What we survey, at sea and on land
+Det besigtiger vi, til søs og på land
+
+Heavy items damaged in transport.
+Tunge emner, der er skadet under transport.
+
+Machinery on land
+Maskiner på land
+
+Cranes, power plants, wind turbines, fish farms and construction machinery.
+Kraner, kraftværker, vindmøller, havbrug og dambrug og entreprenørmaskiner.
+
+On board, in dock, at the yard or on site. So far in Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
+Om bord, i dok, på værftet eller på stedet. Indtil nu i Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
+
+Preliminary report
+Foreløbig melding
+
+By email within 48 hours, when you ask for one.
+På mail inden for 48 timer, når I beder om det.
+
+The wind farm service vessel burnt out in December 2015. We represented the hull insurer until a floating crane lifted the wreck in February 2016.
+Vindmølleserviceskibet udbrændte i december 2015. Vi repræsenterede kaskoforsikringen, indtil en flydekran løftede vraget i februar 2016.
+
+Damage surveys of ships, fishing vessels, yachts, offshore vessels and project cargo, and of cranes, power plants, wind turbines, fish farms and machinery on land.
+Besigtigelse af skader på skibe, fiskefartøjer, lystbåde, offshoreskibe og projektlast og på kraner, kraftværker, vindmøller, havbrug og maskiner på land.
+
+Survey services at sea and on land | Nordic Marine
+Besigtigelse til søs og på land | Nordic Marine
+
+Damage surveys of ships and of machinery on land, repair follow-up and invoice review.
+Besigtigelse af skader på skibe og på maskiner på land, opfølgning på reparationen og gennemgang af regningen.
+
+Hull, machinery and cargo damage, and condition surveys.
+Skader på skrog, maskineri og last og tilstandsbesigtigelse.
+
+Trawlers, cutters and other fishing vessels.
+Trawlere, kuttere og andre fiskefartøjer.
+
+Sailing yachts, motor boats and small commercial craft.
+Sejlbåde, motorbåde og mindre erhvervsfartøjer.
+
+Overturn, collapse and breakdown.
+Væltning, kollaps og havari.
+
+Engines, boilers, generators and switchboards.
+Motorer, kedler, generatorer og eltavler.
+
+Blades, main shaft, gearbox and generator.
+Vinger, hovedaksel, gear og generator.
+
+Sea farms and land-based farms.
+Havbrug og landbaserede anlæg.
+
+Excavators, loaders, forestry machines and production machinery.
+Gravemaskiner, læssemaskiner, skovmaskiner og produktionsmaskiner.
+
+<b>Not on the list?</b> The lists are examples. We survey almost any engine or machine, at sea and on land. <a>Call or write</a>
+<b>Står det ikke på listen?</b> Listerne er eksempler. Vi besigtiger næsten alle motorer og maskiner, til søs og på land. <a>Ring eller skriv</a>
+
+Scope of work and repair <span>follow-up</span>
+Arbejdsbeskrivelse og <span>opfølgning</span> på reparationen
+
+A scope of work the yards can quote for, and attendance during the repair.
+En arbejdsbeskrivelse, værfterne kan give tilbud på, og opfølgning under reparationen.
+
+P&I and liability claims
+P&I- og ansvarsskader
+
+Collision and contact damage to other vessels, quays, bridges and installations.
+Kollisions- og påsejlingsskader på andre skibe, kajer, broer og anlæg.
+
+Damage at the yard
+Skader på værftet
+
+Damage to a vessel during repair, conversion or newbuilding.
+Skader på et skib under reparation, ombygning eller nybygning.
+
+Heavy items damaged in transport, surveyed for condition and extent.
+Tunge emner, der er skadet under transport, besigtiget for tilstand og omfang.
+
+Machinery breakdown on land
+Maskinhavari på land
+
+Cause and extent, for insurers, owners and lawyers.
+Årsag og omfang, for forsikringsselskaber, ejere og advokater.
+
+Expert opinions and technical umpire
+Syn og skøn og teknisk opmand
+
+Technical opinions for lawyers and courts, and umpire work when the parties disagree.
+Tekniske vurderinger til advokater og retter og opmandsopgaver, når parterne er uenige.
+
+Salvage
+Bjærgning
+
+Attendance on site while a grounded or sunk vessel is salvaged.
+Vi er på stedet, mens et grundstødt eller sunket skib bjærges.
+
+The condition of a ship, reported with photos.
+Skibets tilstand, beskrevet med fotos.
+
+Pre-purchase and pre-entry surveys
+Besigtigelse før køb og før forsikring
+
+Condition of a vessel before a purchase, or before an insurer takes it on.
+Skibets tilstand før et køb, eller før et forsikringsselskab tager det ind.
+
+Owner’s representative
+Ejerens repræsentant
+
+Specification and attendance at dry-docking, conversion and newbuilding.
+Specifikation og opfølgning ved dokning, ombygning og nybygning.
+
+Inspection during newbuilding
+Inspektion under nybygning
+
+Steel, machinery and coating work inspected at the yard.
+Stål, maskineri og malerarbejde inspiceret på værftet.
+
+Shipyard risk assessment
+Risikovurdering af værfter
+
+Assessment of a yard under JH 143 for the builders’ risk insurer.
+Vurdering af et værft efter JH 143 for byggerisikoforsikringen.
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine, at sea or on land, from a dent to a total loss.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade.
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine on board, from a dent to a total loss.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner om bord, fra en bule til en totalskade.
+
+Surveys of fishing vessels
+Besigtigelse af fiskefartøjer
+
+Damage, engine and condition surveys of fishing vessels for insurers, skippers and owners. Grounding, collision and engine damage.
+Besigtigelse af skader, motor og tilstand på fiskefartøjer for forsikring, skippere og ejere. Grundstødning, kollision og motorskade.
+
+Fishing vessel surveyors, Denmark | Nordic Marine
+Besigtigelse af fiskefartøjer | Nordic Marine
+
+Fishing vessel surveys
+Besigtigelse af fiskefartøjer
+
+Trawlers, cutters and other fishing vessels, surveyed for insurers and for the owners themselves.
+Trawlere, kuttere og andre fiskefartøjer, besigtiget for forsikringsselskaber og for ejerne selv.
+
+Survey instruction: fishing vessel
+Bestilling af besigtigelse: fiskefartøj
+
+<b>Damage to something else?</b> The drawing shows examples. Winch, gear, engine or hull: we survey almost anything on board. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Spil, gear, motor eller skrog: vi besigtiger næsten alt om bord. Ring eller skriv.
+
+A fishing vessel laid up for repair is not earning. We survey the damage before repairs start and attend at the yard while they are carried out. Owners also use us before a purchase, a sale or a conversion.
+Et fiskefartøj, der ligger til reparation, tjener ingen penge. Vi besigtiger skaden, før reparationen begynder, og følger arbejdet på værftet. Ejere bruger os også før køb, salg eller ombygning.
+
+How a survey runs, from instruction to report
+Sådan forløber en besigtigelse, fra bestilling til rapport
+
+Surveys of yachts and small craft
+Besigtigelse af lystbåde og mindre fartøjer
+
+Damage and condition surveys of sailing yachts, motor boats and small commercial craft for insurers and owners. Grounding, collision, fire and engine damage.
+Besigtigelse af skader og tilstand på sejlbåde, motorbåde og mindre erhvervsfartøjer for forsikring og ejere. Grundstødning, kollision, brand og motorskade.
+
+Grounding
+Grundstødning
+
+Collision
+Kollision
+
+Fire and sinking
+Brand og forlis
+
+Purchase and sale
+Køb og salg
+
+Yacht and small craft surveyors, Denmark | Nordic Marine
+Besigtigelse af lystbåde og mindre fartøjer | Nordic Marine
+
+Yacht and small craft surveys
+Besigtigelse af lystbåde og mindre fartøjer
+
+Sailing yachts, motor boats and small commercial craft, surveyed for insurers and for the owners themselves.
+Sejlbåde, motorbåde og mindre erhvervsfartøjer, besigtiget for forsikringsselskaber og for ejerne selv.
+
+Survey instruction: yacht or small craft
+Bestilling af besigtigelse: lystbåd eller mindre fartøj
+
+<b>Damage to something else?</b> The drawing shows examples. From a dent in the hull to a boat that has sunk, we survey almost any damage. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Fra en bule i skroget til en båd, der er sunket: vi besigtiger næsten alle skader. Ring eller skriv.
+
+For insurers and owners
+For forsikring og ejere
+
+After a grounding or a collision we survey hull, keel, rudder and rig before the repair starts. Owners also use us before a purchase or a sale. We report in English or Danish.
+Efter en grundstødning eller en kollision besigtiger vi skrog, køl, ror og rig, før reparationen begynder. Ejere bruger os også før køb eller salg. Vi rapporterer på dansk eller engelsk.
+
+Keel, rudder and hull, surveyed before repairs start.
+Køl, ror og skrog, besigtiget før reparationen begynder.
+
+Damage to your own boat and to the other party’s.
+Skader på din egen båd og på modpartens.
+
+Cause and extent of the damage.
+Skadens årsag og omfang.
+
+Extent of the damage, and whether the boat can be repaired.
+Skadens omfang, og om båden kan repareres.
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any machine on board or on deck. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle maskiner om bord eller på dækket. Ring eller skriv.
+
+Damage surveys of cranes
+Besigtigelse af skader på kraner
+
+Machinery survey
+Maskinbesigtigelse
+
+Independent damage surveys of crawler, mobile and truck-mounted cranes for insurers, owners and lawyers. Overturns, structural damage and breakdowns.
+Uafhængig besigtigelse af skader på bæltekraner, mobilkraner og lastbilkraner for forsikringsselskaber, ejere og advokater. Væltning, skader på konstruktionen og havari.
+
+Overturn and collapse
+Væltning og kollaps
+
+Boom and structure
+Bom og konstruktion
+
+Engine, gear and hydraulics
+Motor, gear og hydraulik
+
+What the crane hit
+Det, kranen ramte
+
+Crane damage surveys | Nordic Marine
+Besigtigelse af kranskader | Nordic Marine
+
+Crawler, mobile and truck-mounted cranes, surveyed after an overturn, a collapse or a breakdown.
+Bæltekraner, mobilkraner og lastbilkraner, besigtiget efter væltning, kollaps eller havari.
+
+Survey instruction: crane
+Bestilling af besigtigelse: kran
+
+Green lattice boom of a crawler crane lying on the ground at a wind turbine site
+Grøn gitterbom fra en bæltekran ligger på jorden på en vindmølleplads
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any crane or lifting machine, whatever the make. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle kraner og løftemaskiner, uanset fabrikat. Ring eller skriv.
+
+What carries the load
+Det, der bærer lasten
+
+On a crane it is the load-bearing parts that matter: boom, wire ropes, slewing ring and foundation. We record the damage where the crane lies, before it is cut up or moved, and report in English or Danish.
+På en kran er det de bærende dele, der tæller: bom, wirer, krøjekrans og fundament. Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyttet, og rapporterer på dansk eller engelsk.
+
+Damage to boom, superstructure and undercarriage, recorded on site.
+Skader på bom, overvogn og undervogn, registreret på stedet.
+
+Deformation and cracks, and what the repair involves.
+Deformation og revner, og hvad reparationen indebærer.
+
+Cause and extent of a breakdown.
+Havariets årsag og omfang.
+
+Survey of the load or the property, for the liability claim.
+Besigtigelse af lasten eller ejendommen til ansvarssagen.
+
+Damage surveys at combined heat and power plants
+Besigtigelse af skader på kraftvarmeværker
+
+Independent surveys of engines, boilers, generators and switchboards at combined heat and power plants after fire or breakdown. For insurers, owners and lawyers.
+Uafhængig besigtigelse af motorer, kedler, generatorer og eltavler på kraftvarmeværker efter brand eller havari. For forsikringsselskaber, ejere og advokater.
+
+Engines
+Motorer
+
+Boilers
+Kedler
+
+Generators and switchboards
+Generatorer og eltavler
+
+Gears and pumps
+Gear og pumper
+
+Combined heat and power plant surveys | Nordic Marine
+Besigtigelse af kraftvarmeværker | Nordic Marine
+
+Combined heat and power plant surveys
+Besigtigelse af kraftvarmeværker
+
+Engines, boilers, generators and switchboards, surveyed after a fire or a breakdown.
+Motorer, kedler, generatorer og eltavler, besigtiget efter brand eller havari.
+
+Survey instruction: combined heat and power plant
+Bestilling af besigtigelse: kraftvarmeværk
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine at the plant. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner på værket. Ring eller skriv.
+
+The same machinery as in an engine room
+Det samme maskineri som i et maskinrum
+
+The engines, boilers and generators at a plant are the kind of machinery a ship carries in its engine room, and all three of us are marine engineers with seagoing experience.
+Motorer, kedler og generatorer på et værk er den slags maskineri, et skib har i maskinrummet, og vi er alle tre maskinmestre med søerfaring.
+
+When the plant is down, we survey the damage, find the cause and follow the repair.
+Når værket står stille, besigtiger vi skaden, finder årsagen og følger reparationen.
+
+Cause and extent of the damage, and attendance during the repairs.
+Skadens årsag og omfang og opfølgning under reparationen.
+
+Damage survey after fire or breakdown.
+Skadebesigtigelse efter brand eller havari.
+
+Damage recorded with cause and extent.
+Skaden registreret med årsag og omfang.
+
+Independent damage surveys of wind turbines for insurers, owners and lawyers: blades, main shaft, gearbox and generator.
+Uafhængig besigtigelse af skader på vindmøller for forsikringsselskaber, ejere og advokater: vinger, hovedaksel, gear og generator.
+
+Fire
+Brand
+
+Cranes at the site
+Kraner på pladsen
+
+Wind turbine damage surveys | Nordic Marine
+Besigtigelse af skader på vindmøller | Nordic Marine
+
+Blades, main shaft, gearbox and generator, surveyed for insurers, owners and lawyers.
+Vinger, hovedaksel, gear og generator, besigtiget for forsikringsselskaber, ejere og advokater.
+
+Survey instruction: wind turbine
+Bestilling af besigtigelse: vindmølle
+
+Damage to shaft and bearing, with cause and extent.
+Skader på aksel og leje, med årsag og omfang.
+
+Damage survey, and attendance during the repairs.
+Skadebesigtigelse og opfølgning under reparationen.
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any part of a turbine, and the crane beside it. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle dele af en mølle, og kranen ved siden af. Ring eller skriv.
+
+We survey damage to wind turbines, also after a fire, and report in English or Danish.
+Vi besigtiger skader på vindmøller, også efter brand, og rapporterer på dansk eller engelsk.
+
+Extent of the damage, and what can be repaired.
+Skadens omfang, og hvad der kan repareres.
+
+Damage to the crane and to the turbine parts it carried.
+Skader på kranen og på de mølledele, den bar.
+
+Damage surveys of fish farms
+Besigtigelse af skader på havbrug og dambrug
+
+Independent damage surveys of sea farms and land-based fish farms for insurers, owners and lawyers: cages, moorings, pumps and machinery.
+Uafhængig besigtigelse af skader på havbrug og landbaserede anlæg for forsikringsselskaber, ejere og advokater: bure, fortøjninger, pumper og maskineri.
+
+Storm damage
+Stormskader
+
+Pumps and aeration
+Pumper og beluftning
+
+Feeding equipment and rafts
+Foderudstyr og flåder
+
+Fish farm damage surveys | Nordic Marine
+Besigtigelse af skader på havbrug og dambrug | Nordic Marine
+
+Sea farms and land-based farms, surveyed after storm damage or a breakdown.
+Havbrug og landbaserede anlæg, besigtiget efter stormskade eller havari.
+
+Survey instruction: fish farm
+Bestilling af besigtigelse: havbrug eller dambrug
+
+Long outdoor fish pond covered with netting, beside a gravel track
+Lang udendørs fiskedam dækket af net, ved siden af en grusvej
+
+<b>Damage to something else?</b> The drawing shows examples. We survey almost any machine or structure at a farm, at sea or on land. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle maskiner og konstruktioner på et anlæg, til søs og på land. Ring eller skriv.
+
+The installation, at sea and on land
+Anlægget, til søs og på land
+
+At a sea farm we survey cages, rings, moorings and feeding equipment. At a land-based farm it is pumps, aeration and the rest of the machinery.
+På et havbrug besigtiger vi bure, ringe, fortøjninger og foderudstyr. På et landbaseret anlæg er det pumper, beluftning og resten af maskineriet.
+
+We record the damage, find the cause and follow the repair.
+Vi registrerer skaden, finder årsagen og følger reparationen.
+
+Cages, rings and moorings torn loose or broken.
+Bure, ringe og fortøjninger, der er revet løs eller brækket.
+
+Damage survey and repair follow-up.
+Skadebesigtigelse og opfølgning på reparationen.
+
+Damage surveys of construction and industrial machinery
+Besigtigelse af skader på entreprenør- og industrimaskiner
+
+Independent damage surveys of construction, forestry and industrial machinery for insurers, owners and lawyers: fire, breakdown, gears and shafts.
+Uafhængig besigtigelse af skader på entreprenør-, skov- og industrimaskiner for forsikringsselskaber, ejere og advokater: brand, havari, gear og aksler.
+
+Engine and hydraulics
+Motor og hydraulik
+
+Gears and shafts
+Gear og aksler
+
+Overturn and collision
+Væltning og kollision
+
+Production machinery
+Produktionsmaskiner
+
+Construction and industrial machinery surveys | Nordic Marine
+Besigtigelse af entreprenør- og industrimaskiner | Nordic Marine
+
+Construction and industrial machinery surveys
+Besigtigelse af entreprenør- og industrimaskiner
+
+Excavators, loaders, forestry machines and production machinery, surveyed after a fire, a breakdown or an accident.
+Gravemaskiner, læssemaskiner, skovmaskiner og produktionsmaskiner, besigtiget efter brand, havari eller uheld.
+
+Survey instruction: construction or industrial machine
+Bestilling af besigtigelse: entreprenør- eller industrimaskine
+
+Burnt-out forestry machine standing in a beech forest
+Udbrændt skovmaskine i en bøgeskov
+
+<b>Damage to something else?</b> The drawing shows examples. If it has an engine or moving parts, we can almost always survey it. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Har den en motor eller bevægelige dele, kan vi næsten altid besigtige den. Ring eller skriv.
+
+From a dent to a total loss
+Fra en bule til en totalskade
+
+A machine on land is built from the same parts as a ship’s engine room: engine, gear, shafts and hydraulics.
+En maskine på land er bygget af de samme dele som et skibs maskinrum: motor, gear, aksler og hydraulik.
+
+We survey the damage, find the cause and say what the repair involves. If the machine cannot be repaired, we say that too.
+Vi besigtiger skaden, finder årsagen og siger, hvad reparationen indebærer. Kan maskinen ikke repareres, siger vi også det.
+
+Damaged worm shaft lying on cardboard beside a folding rule
+Skadet snekkeaksel på et stykke pap ved siden af en tommestok
+
+Damaged worm shaft
+Skadet snekkeaksel
+
+Extent of the damage, and whether the machine can be repaired.
+Skadens omfang, og om maskinen kan repareres.
+
+Broken teeth, worn shafts and damaged bearings.
+Knækkede tænder, slidte aksler og skadede lejer.
+
+From a dent in the cab to a machine that is written off.
+Fra en bule i førerhuset til en maskine, der er totalskadet.
+
+Breakdown at the factory, and follow-up of the repair.
+Havari på fabrikken og opfølgning på reparationen.
+
+<b>Damage to something else?</b> The drawing shows examples. Almost any engine can be surveyed, on a ship or on land. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Næsten alle motorer kan besigtiges, på et skib eller på land. Ring eller skriv.
+
+Independent surveys of project cargo and other heavy items damaged in transport, for cargo insurers and owners. Condition and extent recorded with photos.
+Uafhængig besigtigelse af projektlast og andre tunge emner, der er skadet under transport, for lastforsikring og ejere. Tilstand og omfang dokumenteret med fotos.
+
+Project cargo damage surveys | Nordic Marine
+Besigtigelse af skader på projektlast | Nordic Marine
+
+Project cargo surveys
+Besigtigelse af projektlast
+
+Machines, components and other heavy items damaged in transport, surveyed for cargo insurers and owners.
+Maskiner, komponenter og andre tunge emner, der er skadet under transport, besigtiget for lastforsikring og ejere.
+
+<b>Damage to something else?</b> The drawing shows examples. Almost any machine or heavy component can be surveyed, on the quay, on the road or on site.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Næsten alle maskiner og tunge komponenter kan besigtiges, på kajen, på vejen eller på pladsen.
+
+Before the item is moved
+Før emnet bliver flyttet
+
+Instruct us while the item is still where the damage was found. Once it has been moved or repaired, the extent of the damage is hard to document.
+Kontakt os, mens emnet stadig står der, hvor skaden blev opdaget. Når det er flyttet eller repareret, er skadens omfang svært at dokumentere.
+
+Damaged in transport
+Skadet under transport
+
+Condition of the item and extent of the damage, recorded with photos.
+Emnets tilstand og skadens omfang, dokumenteret med fotos.
+
+Fire in the hold
+Brand i lastrummet
+
+Extent of the damage to cargo and hold.
+Skadens omfang på last og lastrum.
+
+Cases and photos from damage surveys by Nordic Marine at sea and on land, including the fire and wreck removal of the wind farm service vessel Umoe Ventus.
+Sager og fotos fra Nordic Marines skadebesigtigelser til søs og på land, blandt andet brand og vragfjernelse på vindmølleserviceskibet Umoe Ventus.
+
+Damage survey cases at sea and on land | Nordic Marine
+Sager fra skadebesigtigelser til søs og på land | Nordic Marine
+
+One case in detail, and photos from our work at sea and on land. Clients are not named.
+Én sag i detaljer og fotos fra vores arbejde til søs og på land. Kunderne er ikke nævnt.
+
+Umoe Ventus was less than a year old and on charter to carry service technicians to the Borkum Riffgrund 1 offshore wind farm when she burnt out off Bagenkop. We represented the vessel’s hull insurer. The wreck removal was carried out by J.A. Rederiet on behalf of another insurer.
+Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.
+
+Green main engine in an engine room, with the crankcase torn open between two cylinders
+Grøn hovedmotor i et maskinrum med krumtaphuset revet op mellem to cylindre
+
+Main engine, crankcase torn open
+Hovedmotor med krumtaphuset revet op
+
+Cargo hold after a fire, with scrap lying in water and the bulkheads blackened
+Lastrum efter brand med skrot i vand og sodede skotter
+
+Bottom of a ship on blocks in dry dock, with an indentation marked in yellow
+Skibsbund på klodser i tørdok med en indtrykning tegnet op med gult
+
+Indentation in the bottom, marked up in dock
+Indtrykning i bunden, tegnet op i dok
+
+Piston with scoring marks and a connecting rod lying on a pallet
+Stempel med rivninger og en plejlstang på en palle
+
+Scored piston and connecting rod
+Stempel med rivninger og plejlstang
+
+Yellow engine block and a crankshaft on pallets in a workshop
+Gul motorblok og en krumtapaksel på paller i et værksted
+
+Engine block and crankshaft in the workshop
+Motorblok og krumtapaksel på værkstedet
+
+Green lattice boom crane lying overturned on a construction site, with a turbine tower behind
+Grøn gitterkran ligger væltet på en byggeplads med et mølletårn bagved
+
+Lattice boom crane, overturned at a wind turbine site
+Gitterkran, væltet på en vindmølleplads
+
+Boiler room blackened by soot after a fire, with boiler, silo and feed screws
+Kedelrum sodet til efter brand med kedel, silo og fødesnegle
+
+Mobile crane holding a three-bladed rotor beside a turbine tower
+Mobilkran holder en rotor med tre vinger ved siden af et mølletårn
+
+Burnt-out forwarder standing in a beech forest
+Udbrændt udkørselsmaskine i en bøgeskov
+
+Burnt-out forestry machine
+Udbrændt skovmaskine
+
+Fish farm at sea in rough water, with rings and hoses torn loose and floating
+Havbrug i hård sø med ringe og slanger, der er revet løs og flyder
+
+Sea farm in heavy seas
+Havbrug i hård sø
+
+Worm shaft with damaged threads, a broken-off piece and a folding rule beside it
+Snekkeaksel med ødelagte gænger, et afbrækket stykke og en tommestok ved siden af
+
+Worm shaft with stripped threads
+Snekkeaksel med ødelagte gænger
+
+Large gear wheel with several teeth broken off
+Stort tandhjul med flere knækkede tænder
+
+Gear wheel with broken teeth
+Tandhjul med knækkede tænder
+
+Generator windings blackened by fire
+Generatorviklinger sværtet af brand
+
+Nordic Marine Consult A/S is a firm of independent surveyors in Svendborg, Denmark. Three marine engineers with seagoing experience: Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
+Nordic Marine Consult A/S er et firma med uafhængige surveyors i Svendborg. Tre maskinmestre med søerfaring: Søren Meyer, Johnny L. Pedersen og Christian S. Meyer.
+
+Independent surveyors in Svendborg since 2001 | Nordic Marine
+Uafhængige surveyors i Svendborg siden 2001 | Nordic Marine
+
+Independent surveyors in Svendborg since 2001
+Uafhængige surveyors i Svendborg siden 2001
+
+Nordic Marine Consult is an independent firm with three surveyors, all marine engineers with seagoing experience. Since 2001 we have carried out more than 2,800 surveys of ships and of machinery on land.
+Nordic Marine Consult er et uafhængigt firma med tre surveyors, alle maskinmestre med søerfaring. Siden 2001 har vi lavet over 2.800 besigtigelser af skibe og af maskiner på land.
+
+Insurers, owners and lawyers. About half of the work is on ships. The other half is on land: cranes, combined heat and power plants, wind turbines, fish farms and almost any other engine or machine.
+Forsikringsselskaber, ejere og advokater. Omkring halvdelen af arbejdet er på skibe. Resten er på land: kraner, kraftvarmeværker, vindmøller, havbrug og næsten alle andre motorer og maskiner.
+
+We travel to where the damage is. So far that has been Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
+Vi rejser derhen, hvor skaden er. Indtil nu har det været Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
+
+Contact a surveyor, 24-hour line | Nordic Marine
+Kontakt en surveyor, døgnvagt | Nordic Marine

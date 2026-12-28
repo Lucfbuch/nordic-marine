@@ -231,4 +231,17 @@
   $$('nav a',top).forEach(function(a){a.addEventListener('click',function(){show(false)})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('show')){show(false);menu.focus()}});
   document.addEventListener('click',function(e){if(!top.contains(e.target))show(false)});
+
+  /* Pages under a menu item: the arrow opens and closes the list */
+  $$('.und',top).forEach(function(u){
+    var k=u.querySelector('.und-k');
+    function set(on){u.classList.toggle('aaben',on);k.setAttribute('aria-expanded',on)}
+    k.addEventListener('click',function(){
+      var on=!u.classList.contains('aaben');
+      $$('.und.aaben',top).forEach(function(x){x.classList.toggle('aaben',false);x.querySelector('.und-k').setAttribute('aria-expanded','false')});
+      set(on);
+    });
+    u.addEventListener('keydown',function(e){if(e.key==='Escape'&&u.classList.contains('aaben')){e.stopPropagation();set(false);k.focus()}});
+    document.addEventListener('click',function(e){if(!u.contains(e.target))set(false)});
+  });
 })();
