@@ -651,8 +651,8 @@ Skader på fartøjet, anlægget eller begge dele.
 Installation
 Anlæg
 
-Liability and property damage when a vessel has struck it.
-Ansvars- og tingsskader, når et fartøj har ramt anlægget.
+Liability and property damage when a vessel has struck it.<span>Damage to installations, quays and other vessels.</span>
+Ansvars- og tingsskader, når et fartøj har ramt anlægget.<span>Skader på installationer, kajer og andre skibe.</span>
 
 Blades and hub
 Vinger og nav
@@ -897,8 +897,8 @@ Mast og rig
 Keel and grounding
 Køl og grund&shy;stødning
 
-Grounding damage from the bulb up to keel bolts and grid.
-Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.
+Grounding damage from the bulb up to keel bolts and grid.<span>Damage to keel, rudder and hull.</span>
+Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.<span>Skader på køl, ror og skrog.</span>
 
 Engine and saildrive
 Motor og sejldrev
@@ -1082,8 +1082,8 @@ For forsikring og ejere
 Damage to your own boat and to the other party’s.
 Skader på din egen båd og på modpartens.
 
-Cause and extent of the damage.
-Skadens årsag og omfang.
+Cause and extent of the damage.<span>Attendance during the repairs.</span>
+Skadens årsag og omfang.<span>Tilsyn under reparationen.</span>
 
 Extent of the damage, and whether the boat can be repaired.
 Skadens omfang, og om båden kan repareres.
@@ -1644,8 +1644,8 @@ Fra styrehus til køl.
 Spars, shrouds and chainplates after a rig failure.
 Mast, bom, vanter og røstjern efter et righavari.
 
-Engine, gearbox or drive leg.
-Motor, gear eller drevben.
+Engine, gearbox or drive leg.<span>Cause and extent of the damage.</span>
+Motor, gear eller drevben.<span>Skadens årsag og omfang.</span>
 
 Stock, bearings and blades.
 Rorstamme, lejer og blade.
@@ -1668,14 +1668,14 @@ Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyt
 Silo, screws and feed hopper.
 Silo, snegle og fødetragt.
 
-Grate, furnace walls and tubes.
-Rist, fyrboks og rør.
+Grate, furnace walls and tubes.<span>Damage survey after fire or breakdown.</span>
+Rist, fyrboks og rør.<span>Skadebesigtigelse efter brand eller havari.</span>
 
 Rotor, blades, bearings and gear teeth.
 Rotor, skovle, lejer og tænder.
 
-Windings, cables and panels.
-Viklinger, kabler og tavler.
+Windings, cables and panels.<span>Damage recorded with cause and extent.</span>
+Viklinger, kabler og tavler.<span>Skaden registreret med årsag og omfang.</span>
 
 We survey the damage and report on its cause and extent. On your instruction, we attend during the repairs.
 Vi besigtiger skaden og rapporterer om årsag og omfang. Vi fører tilsyn under reparationen, når I beder om det.
@@ -1695,8 +1695,8 @@ Blæsere, generatorsæt og foderrør.
 Cylinders, pump, valve and hoses.
 Cylindre, pumpe, ventil og slanger.
 
-Gear teeth, shafts and bearings.
-Tænder, aksler og lejer.
+Gear teeth, shafts and bearings.<span>Broken teeth, worn shafts and damaged bearings.</span>
+Tænder, aksler og lejer.<span>Knækkede tænder, slidte aksler og skadede lejer.</span>
 
 Cause and extent of the breakdown.
 Havariets årsag og omfang.
@@ -2016,3 +2016,30 @@ Gå til trin 4, Opfølgning
 
 Go to step 5, Report
 Gå til trin 5, Rapport
+
+Fishing vessel at a quay with the wheelhouse torn open
+Fiskefartøj ved kaj med ødelagt styrehus
+
+Boiler room with soot on walls and machinery after a fire
+Kedelrum med sod på vægge og maskineri efter en brand
+
+Generator windings, burnt black along one side
+Generatorviklinger, brændt sorte i den ene side
+
+Fish farm at sea with collars and pipes adrift in heavy sea
+Havbrug med ringe og rør, der driver i høj sø
+
+Cause and extent of the damage.
+Skadens årsag og omfang.
+
+Heat and power
+Kraftvarme&shy;værker
+
+Hull and machinery
+Kasko- og maskin&shy;skader
+
+Construction machinery
+Entreprenør&shy;maskiner
+
+Offshore
+Offshore
