@@ -13,8 +13,8 @@
 <link rel="icon" href="assets/logo/ikon.svg?v=7" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/logo/ikon-180.png?v=7">
 <link rel="preload" href="assets/fonts/overskrift.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=88">
-<link rel="stylesheet" href="assets/telefon.css?v=4" media="(max-width:679px)">
+<link rel="stylesheet" href="assets/site.css?v=90">
+<link rel="stylesheet" href="assets/telefon.css?v=5" media="(max-width:679px)">
 <link rel="canonical" href="https://nordic-marine.dk/insurers.html">
 <!-- sprog:head -->
 <link rel="alternate" hreflang="en" href="https://nordic-marine.dk/insurers.html">
@@ -33,6 +33,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordic Marine","item":"https://nordic-marine.dk/"},{"@type":"ListItem","position":2,"name":"For insurers","item":"https://nordic-marine.dk/insurers.html"}]},{"@type":"Service","name":"Hull and machinery, cargo and liability surveys for insurers","serviceType":"Marine survey","url":"https://nordic-marine.dk/insurers.html","description":"Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 3,000 cases since 2001. Preliminary report within 48 hours.","provider":{"@type":"ProfessionalService","@id":"https://nordic-marine.dk/#firm","name":"Nordic Marine Consult A/S","url":"https://nordic-marine.dk/"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"For insurers","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Hull and machinery damage"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repair follow-up"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repair invoice review"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cargo claims"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Liability and property damage"}}]}}]}
 </script>
+<link rel="stylesheet" href="assets/3d/tre.css?v=1">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -102,16 +103,20 @@
   </div>
 </section>
 
-<section class="fotos" id="how" aria-labelledby="h-t">
-  <div class="wrap">
-    <h2 id="h-t">How a survey runs</h2>
-    <ol class="trin tal" role="list">
-      <li><strong>Enquiry</strong><span>By phone or email.</span></li>
-      <li><strong>Survey</strong><span>On board, at the yard, at the plant or on site. We know large parts of Europe, Greenland and the USA.</span></li>
-      <li><strong>Preliminary report</strong><span>By email within 48 hours, when you ask for one.</span></li>
-      <li><strong>Follow-up</strong><span>We keep you updated, and attend during the repairs if you instruct us to.</span></li>
-      <li><strong>Report</strong><span>A written report with photos on the nature, cause and extent of the damage.</span></li>
+<section class="tre" id="how" aria-labelledby="h-how">
+  <script data-src="assets/3d/trin.js?v=1">(function(j,s){var g,l;if(matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver)return;try{g=document.createElement('canvas').getContext('webgl2')}catch(e){}if(!g)return;l=g.getExtension('WEBGL_lose_context');l&&l.loseContext();s.classList.add('lev');new IntersectionObserver(function(e,o){if(!e[0].isIntersecting)return;o.disconnect();var n=document.createElement('script');n.src=j;n.onerror=function(){s.classList.remove('lev')};document.body.appendChild(n)},{rootMargin:'1500px'}).observe(s)})(document.currentScript.getAttribute('data-src'),document.currentScript.parentNode)</script>
+  <div class="tre-f">
+    <canvas aria-hidden="true"></canvas>
+    <svg class="tre-l" aria-hidden="true"><path pathLength="1"/><circle r="4.5"/></svg>
+    <h2 id="h-how">How a survey runs</h2>
+    <ol role="list">
+      <li class="paa"><img class="tre-s" src="assets/3d/trin-1.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">1</i><strong>Enquiry</strong><span>By phone or email.</span></li>
+      <li><img class="tre-s" src="assets/3d/trin-2.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">2</i><strong>Survey</strong><span>On board, at the yard, at the plant or on site. We know large parts of Europe, Greenland and the USA.</span></li>
+      <li><img class="tre-s" src="assets/3d/trin-3.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">3</i><strong>Preliminary report</strong><span>By email within 48 hours, when you ask for one.</span></li>
+      <li><img class="tre-s" src="assets/3d/trin-4.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">4</i><strong>Follow-up</strong><span>We keep you updated, and attend during the repairs if you instruct us to.</span></li>
+      <li><img class="tre-s" src="assets/3d/trin-5.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">5</i><strong>Report</strong><span>A written report with photos on the nature, cause and extent of the damage.</span></li>
     </ol>
+    <div class="tre-t"><button type="button" aria-label="Go to step 1, Enquiry"></button><button type="button" aria-label="Go to step 2, Survey"></button><button type="button" aria-label="Go to step 3, Preliminary report"></button><button type="button" aria-label="Go to step 4, Follow-up"></button><button type="button" aria-label="Go to step 5, Report"></button></div>
   </div>
 </section>
 
@@ -167,6 +172,6 @@
 </footer>
 
 <script src="assets/film/film.js?v=1ff60909"></script>
-<script src="assets/site.js?v=44"></script>
+<script src="assets/site.js?v=46"></script>
 </body>
 </html>
