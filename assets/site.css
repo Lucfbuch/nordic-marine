@@ -1525,3 +1525,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
   [data-start="3"].js .tosidet .scene::after{background:linear-gradient(to top,rgba(7,20,43,.85),rgba(7,20,43,.55) 45%,rgba(7,20,43,.05) 80%),linear-gradient(to right,rgba(7,20,43,.45),transparent 60%)}
 }
 @media (prefers-reduced-motion:reduce){.js .hvor [role=tabpanel]{animation:none}.js .hvor button,.js .hvor button::after{transition:none}}
+
+/* "Not on the list?" / "Damage to something else?": red, the same everywhere (Lucas 28/12 2026) */
+.omraader-alt{font-size:18px}
+.omraader-alt b,.andet p b,.hele .tegnf li.alt b{color:var(--red);font-size:20px;font-weight:600}
