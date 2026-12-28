@@ -174,7 +174,7 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 .rows dt a,.rows dt a:hover{position:static;display:block;margin:0;padding:0 28px 0 0;text-decoration:none}
 .rows dt a::before{content:"";position:absolute;inset:0}
 .rows dt a::after{content:"";position:absolute;right:9px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid var(--red);border-width:2px 2px 0 0;transform:rotate(45deg)}
-.rows>div:has(>dt a) dd{padding-right:28px}
+.rows>div:not(:has(.fold)):has(>dt a) dd{padding-right:28px}
 .rows>div:has(>dt a) dd :is(a,summary){position:relative;z-index:1}
 .rows>div:has(>dt a):active{background:var(--mist)}
 .omraader li a::after{border-color:var(--red);border-width:2px 2px 0 0}
