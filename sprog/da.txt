@@ -133,23 +133,11 @@ Vraget er skrøbeligt og fyldt med sand. Det bliver løftet af en flydekran.
 Read the case
 Læs om sagen
 
-Call before the repair starts
-Ring, før reparationen går i gang
-
-Once the yard has cropped the plating or stripped the engine, the damage can no longer be surveyed as found. Instruct us first, and we record its nature, cause and extent with photos.
-Når værftet har skåret pladerne ud eller skilt motoren ad, kan skaden ikke længere besigtiges, som den så ud. Kontakt os først, så registrerer vi skadens art, årsag og omfang med fotos.
-
-On your instruction, we then draw up the scope of work, attend during the repairs and check the yard’s invoice against the scope and the work carried out.
-Hvis I ønsker det, udarbejder vi derefter arbejdsbeskrivelsen, følger reparationen og holder værftets regning op mod arbejdsbeskrivelsen og det udførte arbejde.
-
 Bow of a ship in dock with a deep vertical dent in the plating
 Stævnen af et skib i dok med en dyb, lodret bule i pladerne
 
 Indented bow, in dock
 Indtrykket stævn, i dok
-
-We do not publish who we work for.
-Vi offentliggør ikke, hvem vi arbejder for.
 
 The team
 Vores folk
@@ -221,9 +209,6 @@ Ansvars- og tingsskader
 
 What you can instruct us on
 Det kan I bruge os til
-
-Instruct us before repairs start, so the damage can be surveyed as found.
-Kontakt os, før reparationen går i gang, så skaden kan besigtiges, som den er.
 
 Nature, cause and extent of the damage, recorded with photos.
 Skadens art, årsag og omfang, dokumenteret med fotos.
@@ -1232,9 +1217,6 @@ Alle ydelser
 Something else? We survey almost any engine or machine. <a>Call or write</a>
 Noget andet? Vi besigtiger næsten alle motorer og maskiner. <a>Ring eller skriv</a>
 
-Since 2001 Nordic Marine Consult has carried out more than 2,800 surveys for insurers, owners and lawyers. About half of our work is marine. The other half is on land: cranes, power plants, wind turbines and almost any other engine or machine.
-Siden 2001 har Nordic Marine Consult lavet over 2.800 besigtigelser for forsikringsselskaber, ejere og advokater. Omkring halvdelen af arbejdet er maritimt. Resten er på land: kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.
-
 Based in Svendborg, working where the damage is
 Kontor i Svendborg, ude hvor skaden er
 
@@ -1250,20 +1232,11 @@ Brand om bord på vindmølleserviceskibet.
 We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
 Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgntelefonen</span>.
 
-Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 2,800 surveys since 2001. Preliminary report within 48 hours.
-Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 2.800 besigtigelser siden 2001. Foreløbig melding inden for 48 timer.
-
 Damage surveys for insurers and claims handlers | Nordic Marine
 Skadebesigtigelse for forsikringsselskaber | Nordic Marine
 
 Damage surveys for underwriters and claims handlers
 Skadebesigtigelse for underwritere og skadebehandlere
-
-Most of our instructions come from insurers. Since 2001 we have carried out more than 2,800 surveys of ships and of machinery on land.
-De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi lavet over 2.800 besigtigelser af skibe og af maskiner på land.
-
-All instructions are handled in confidence, and we do not publish who we work for.
-Alle opgaver behandles fortroligt, og vi offentliggør ikke, hvem vi arbejder for.
 
 What we survey, at sea and on land
 Det besigtiger vi, til søs og på land
@@ -1748,15 +1721,6 @@ Uafhængige surveyors i Svendborg siden 2001 | Nordic Marine
 Independent surveyors in Svendborg since 2001
 Uafhængige surveyors i Svendborg siden 2001
 
-Nordic Marine Consult is an independent firm with three surveyors, all marine engineers with seagoing experience. Since 2001 we have carried out more than 2,800 surveys of ships and of machinery on land.
-Nordic Marine Consult er et uafhængigt firma med tre surveyors, alle maskinmestre med søerfaring. Siden 2001 har vi lavet over 2.800 besigtigelser af skibe og af maskiner på land.
-
-Insurers, owners and lawyers. About half of the work is marine. The other half is on land: cranes, combined heat and power plants, wind turbines, fish farms and almost any other engine or machine.
-Forsikringsselskaber, ejere og advokater. Omkring halvdelen af arbejdet er maritimt. Resten er på land: kraner, kraftvarmeværker, vindmøller, havbrug og næsten alle andre motorer og maskiner.
-
-We travel to where the damage is. So far that has been Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
-Vi rejser derhen, hvor skaden er. Indtil nu har det været Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
-
 Contact a surveyor, 24-hour line | Nordic Marine
 Kontakt en surveyor, døgntelefon | Nordic Marine
 
@@ -1822,9 +1786,6 @@ Flere fotos fra vores arbejde
 The firm in short
 Firmaet kort
 
-More than 2,800 surveys since 2001.
-Over 2.800 besigtigelser siden 2001.
-
 Surveyors
 Surveyors
 
@@ -1833,15 +1794,6 @@ Tre maskinmestre med søerfaring.
 
 By email within 48 hours, when the insurer asks for one.
 På mail inden for 48 timer, når forsikringsselskabet beder om det.
-
-Countries so far
-Lande indtil nu
-
-Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
-Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
-
-We do not name our clients.
-Vi nævner ikke vores kunder.
 
 # Side til advokater og menuen Who we work for
 
@@ -1883,9 +1835,6 @@ Ingen juridisk vurdering
 
 We do not assess law, liability or cover.
 Vi vurderer ikke jura, ansvar eller dækning.
-
-Three marine engineers with seagoing experience. More than 2,800 surveys since 2001.
-Tre maskinmestre med søerfaring. Over 2.800 besigtigelser siden 2001.
 
 At sea and on land
 Til søs og på land
@@ -1992,9 +1941,6 @@ Gaffeltrucks
 
 # Cases: de otte sager
 
-Cases and photos from our work at sea and on land. Clients are not named.
-Sager og billeder fra vores arbejde til søs og på land. Kunder nævnes ikke ved navn.
-
 Red and white passenger ship aground close to a rocky shore, listing heavily
 Rødt og hvidt passagerskib på grund tæt ved en klippekyst med kraftig slagside
 
@@ -2031,9 +1977,6 @@ Baggrundsfilmen på hjemmesiden er licenseret fra Adobe Stock.
 
 Green main engine in an engine room, with the crankcase torn open at one cylinder
 Grøn hovedmotor i et maskinrum med krumtaphuset revet op ud for én cylinder
-
-On board, at the yard, at the plant or on site. So far in Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
-Om bord, på værftet, på værket eller på stedet. Indtil nu i Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
 
 Hull and machinery damage is the largest single part of our work.
 Kasko- og maskinskader er den største enkelte del af vores arbejde.
@@ -2100,9 +2043,6 @@ Når en sag afhænger af, hvad der er sket med et skib, en motor eller en maskin
 Technical facts
 Det tekniske og det faktuelle
 
-Engine damage. Call us before the repair starts.
-Motorskader. Ring, før reparationen går i gang.
-
 Grounding and collision damage.
 Skader efter grundstødning og kollision.
 
@@ -2124,17 +2064,11 @@ Kort fortalt
 Since 2001
 Siden 2001
 
-More than 2,800 surveys.
-Over 2.800 besigtigelser.
-
 Trawlers and other fishing vessels, surveyed for insurers and owners.
 Trawlere og andre fiskefartøjer, besigtiget for forsikringsselskaber og ejere.
 
 Damage after grounding or collision.
 Skader efter grundstødning eller kollision.
-
-Grounding and collision damage. Call us before repairs start.
-Skader efter grundstødning og kollision. Ring, før reparationen går i gang.
 
 From wheelhouse to keel.
 Fra styrehus til køl.
@@ -2234,3 +2168,59 @@ Skader på bunden af lastrummet.
 
 Condition of the item and extent of the damage.
 Emnets tilstand og skadens omfang.
+
+# Christians rettelser 28/12: 3.000 sager, dækker bredt, ingen landeliste
+
+Since 2001 Nordic Marine Consult has handled more than 3,000 cases for insurers, owners and lawyers. We cover a broad field, at sea and on land: ships, cranes, power plants, wind turbines and almost any other engine or machine.
+Siden 2001 har Nordic Marine Consult haft over 3.000 sager for forsikringsselskaber, ejere og advokater. Vi dækker bredt, til søs og på land: skibe, kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.
+
+Quick, efficient case handling
+Hurtig og effektiv sagsgennemgang
+
+We aim to handle every case quickly and efficiently, with good dialogue between all parties.
+Vi bestræber os på en hurtig og effektiv sagsgennemgang med god dialog mellem alle parter.
+
+We record the nature, cause and extent of the damage with photos. On your instruction, we then draw up the scope of work, attend during the repairs and check the yard’s invoice against the scope and the work carried out.
+Vi registrerer skadens art, årsag og omfang med fotos. Hvis I ønsker det, udarbejder vi derefter arbejdsbeskrivelsen, følger reparationen og holder værftets regning op mod arbejdsbeskrivelsen og det udførte arbejde.
+
+More than 3,000 cases since 2001.
+Over 3.000 sager siden 2001.
+
+Experience from
+Kendskab til
+
+Large parts of Europe, Greenland and the USA.
+Store dele af Europa, Grønland og USA.
+
+Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 3,000 cases since 2001. Preliminary report within 48 hours.
+Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 3.000 sager siden 2001. Foreløbig melding inden for 48 timer.
+
+Most of our instructions come from insurers. Since 2001 we have handled more than 3,000 cases, on ships and on machinery on land.
+De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi haft over 3.000 sager, på skibe og på maskiner på land.
+
+All instructions are handled in confidence.
+Alle opgaver behandles fortroligt.
+
+On board, at the yard, at the plant or on site. We know large parts of Europe, Greenland and the USA.
+Om bord, på værftet, på værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
+
+Three marine engineers with seagoing experience. More than 3,000 cases since 2001.
+Tre maskinmestre med søerfaring. Over 3.000 sager siden 2001.
+
+Main and auxiliary engines, gears and shafting.
+Hoved- og hjælpemotorer, gear og akselledning.
+
+More than 3,000 cases.
+Over 3.000 sager.
+
+Cases and photos from our work at sea and on land.
+Sager og billeder fra vores arbejde til søs og på land.
+
+Nordic Marine Consult is an independent firm with three surveyors, all marine engineers with seagoing experience. Since 2001 we have handled more than 3,000 cases, on ships and on machinery on land.
+Nordic Marine Consult er et uafhængigt firma med tre surveyors, alle maskinmestre med søerfaring. Siden 2001 har vi haft over 3.000 sager, på skibe og på maskiner på land.
+
+Insurers, owners and lawyers. We cover a broad field, at sea and on land: ships, cranes, combined heat and power plants, wind turbines, fish farms and almost any other engine or machine.
+Forsikringsselskaber, ejere og advokater. Vi dækker bredt, til søs og på land: skibe, kraner, kraftvarmeværker, vindmøller, havbrug og næsten alle andre motorer og maskiner.
+
+We travel to where the damage is, and we know large parts of Europe, Greenland and the USA.
+Vi rejser derhen, hvor skaden er, og har kendskab til store dele af Europa, Grønland og USA.
