@@ -822,9 +822,6 @@ Skadens art, årsag og omfang.
 Schematic drawing, not to scale. Semi-spade rudder on a horn and oil-lubricated stern tube shown.
 Skematisk tegning, ikke i skala. Vist med halvbalanceret ror på rorhorn og oliesmurt stævnrør.
 
-The vessel, part by part
-Fartøjet, del for del
-
 Rudder and propeller
 Ror og skrue
 
@@ -893,9 +890,6 @@ Skaden dokumenteret i en skriftlig rapport.
 
 Schematic drawing, not to scale. After the repair: <a>Repair invoice review</a>.
 Skematisk tegning, ikke i skala. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
-
-Inside the engine
-Inde i motoren
 
 Connecting rod
 Plejlstang
@@ -1128,9 +1122,6 @@ Hold musen over en tekst for at se delen. Ved A og D er der også et foto.
 Tap a text to see the part. A and D also show a photo.
 Tryk på en tekst for at se delen. Ved A og D er der også et foto.
 
-From wood chips to heat and power
-Fra flis til varme og strøm
-
 Fuel feed
 Brændselsindfødning
 
@@ -1166,9 +1157,6 @@ Hold musen over en tekst for at se delen. Ved C og D er der også et foto.
 
 Tap a text to see the part. C and D also show a photo.
 Tryk på en tekst for at se delen. Ved C og D er der også et foto.
-
-Inside the wheel loader
-Inde i gummigeden
 
 Lift arm and linkage
 Løftearm og led
@@ -1212,9 +1200,6 @@ Hold musen over en tekst for at se delen. Ved A, C og D er der også et foto.
 Tap a text to see the part. A, C and D also show a photo.
 Tryk på en tekst for at se delen. Ved A, C og D er der også et foto.
 
-A crawler crane, part by part
-En bæltekran, del for del
-
 Boom
 Udligger
 
@@ -1250,9 +1235,6 @@ Hold musen over en tekst for at se delen. Ved B er der også et foto.
 
 Tap a text to see the part. B also shows a photo.
 Tryk på en tekst for at se delen. Ved B er der også et foto.
-
-Sea fish farm in section
-Et havbrug i snit
 
 Mooring
 Fortøjning
@@ -1319,9 +1301,6 @@ Fartøj sunket ved kajen
 
 Rudder and nozzle in dock
 Ror og dyse i dok
-
-Keel, rudder and rig
-Køl, ror og rig
 
 Mast and rigging
 Mast og rig
@@ -1830,7 +1809,7 @@ Overturn and collision
 Væltning og kollision
 
 Production machinery
-Produktionsmaskiner
+Maskiner i produktion
 
 Construction and industrial machinery surveys | Nordic Marine
 Besigtigelse af entreprenør- og industrimaskiner | Nordic Marine
@@ -2058,12 +2037,6 @@ Bovpropel
 Anchor and windlass
 Anker og ankerspil
 
-Quays and cranes
-Kajer og kraner
-
-Construction machinery
-Entreprenørmaskiner
-
 Power plants
 Kraftvarmeværker
 
@@ -2193,3 +2166,69 @@ Redningsbåd og udsætningsgrej
 
 Write to info@nordic-marine.dk to instruct a surveyor. 24-hour line +45 20 27 70 63, office +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg, Denmark.
 Skriv til info@nordic-marine.dk for at bestille en surveyor. Døgnvagt +45 20 27 70 63, kontor +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg.
+
+Any crane, shown here on a crawler crane
+Alle kraner, her vist på en bæltekran
+
+The same survey covers every other type
+Den samme besigtigelse gælder alle andre typer
+
+Any machine, shown here on a wheel loader
+Alle maskiner, her vist på en gummiged
+
+The same survey covers every other machine
+Den samme besigtigelse gælder alle andre maskiner
+
+Any fish farm, shown here at sea
+Alle fiskeopdræt, her vist til havs
+
+Any plant, shown here with a wood chip boiler
+Alle værker, her vist med en fliskedel
+
+Any boat, shown here on a sailing yacht
+Alle både, her vist på en sejlbåd
+
+Any fishing vessel, shown here on a stern trawler
+Alle fiskefartøjer, her vist på en hæktrawler
+
+Any engine, shown here with six cylinders
+Alle motorer, her vist med seks cylindre
+
+Quays and any crane
+Kajer og alle kraner
+
+Any machine on land
+Alle maskiner på land
+
+Mobile cranes
+Mobilkraner
+
+Tower cranes
+Tårnkraner
+
+Harbour cranes
+Havnekraner
+
+Lorry loaders
+Lastbilkraner
+
+Gantry cranes
+Portalkraner
+
+Deck cranes
+Dækskraner
+
+Excavators
+Gravemaskiner
+
+Bulldozers
+Bulldozere
+
+Dumpers
+Dumpere
+
+Forestry machines
+Skovmaskiner
+
+Forklifts
+Gaffeltrucks
