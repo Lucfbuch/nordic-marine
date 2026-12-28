@@ -318,7 +318,12 @@
       p.id=id+'-f';p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',id);p.setAttribute('data-d',d);
       p.appendChild(tx);
       [].slice.call(li.children).forEach(function(e){(e.tagName==='FIGURE'?p:tx).appendChild(e)});
-      k.addEventListener('click',function(){vis(tlf.matches&&t.getAttribute('data-on')===d?'':d)});
+      k.addEventListener('click',function(){
+        /* Phone: the row stays under the finger, also when an open row above it closes */
+        var y=k.getBoundingClientRect().top;
+        vis(tlf.matches&&t.getAttribute('data-on')===d?'':d);
+        if(tlf.matches)scrollBy({top:k.getBoundingClientRect().top-y,behavior:'instant'});
+      });
       kn.appendChild(k);fe.appendChild(p);knapper.push(k);
     });
     kn.addEventListener('keydown',function(e){
@@ -368,10 +373,25 @@
   /* The ship with twenty numbers on Services: the text under the drawing draws up its part in red, by pointer, keyboard or tap */
   $$('.tegn.hele').forEach(function(t){
     var w=t.querySelector('.wrap'), dele=$$('[data-d]',t);
+    /* Phone and tablet: the drawing and a field with the chosen part stay in view, and the list under them never moves */
+    var smal=matchMedia('(max-width:1000px)'), fast=document.createElement('div'), felt=document.createElement('div'), rul=t.querySelector('.rul');
+    fast.className='fast';felt.className='valgt-del';felt.setAttribute('aria-live','polite');
+    rul.parentNode.insertBefore(fast,rul);fast.appendChild(rul);fast.appendChild(felt);
+    function udfyld(d){
+      felt.textContent='';
+      var li=t.querySelector('li[data-d="'+d+'"]'), f=li.querySelector('figure'), tx=document.createElement('p');
+      tx.appendChild(li.querySelector('b').cloneNode(true));
+      felt.appendChild(li.querySelector('i').cloneNode(true));felt.appendChild(tx);
+      if(f){
+        var s=document.createElement('span'), im=f.querySelector('img').cloneNode();
+        s.textContent=f.querySelector('figcaption').textContent;tx.appendChild(s);im.loading='eager';im.sizes='150px';felt.appendChild(im);
+      }
+    }
+    function form(){clearTimeout(slip);y0=null;t.classList.remove('finger');if(smal.matches){vis('4');udfyld('4')}else vis('')}
     function vis(d){
       if(d)t.setAttribute('data-on',d);else t.removeAttribute('data-on');
       dele.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)});
-      if(!d)return;
+      if(!d||smal.matches)return;
       var o=w.getBoundingClientRect(), r=t.querySelector('.mark[data-d="'+d+'"] rect').getBoundingClientRect();
       /* a photo of the part lies over the quiet side of the drawing */
       var fo=t.querySelector('li[data-d="'+d+'"] figure');
@@ -391,20 +411,20 @@
     document.addEventListener('keydown',function(){finger=false});
     $$('li[data-d]',t).forEach(function(e){
       var d=e.getAttribute('data-d'), foto=e.querySelector('figure');
-      if(foto)e.tabIndex=0;
-      e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch'){t.classList.remove('finger');vis(d)}});
-      e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
+      if(foto||d!=='alt'&&smal.matches)e.tabIndex=0;
+      e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch'&&!smal.matches){t.classList.remove('finger');vis(d)}});
+      e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch'&&!smal.matches)vis('')});
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
-      e.addEventListener('focusin',function(){if(!finger){t.classList.remove('finger');vis(d)}});e.addEventListener('focusout',function(){if(!finger)vis('')});
+      e.addEventListener('focusin',function(){if(!finger&&!smal.matches){t.classList.remove('finger');vis(d)}});e.addEventListener('focusout',function(){if(!finger&&!smal.matches)vis('')});
       e.addEventListener('click',function(ev){
-        if(!finger||ev.target.closest('a'))return;
-        if(foto)e.classList.toggle('aaben');
-        /* phone: the drawing is brought back into view before the part is drawn up */
-        var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=!foto&&b.top<over;
-        if(vent){fri();scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
-        setTimeout(function(){tryk(d)},vent&&!still.matches?450:0);
+        if(ev.target.closest('a'))return;
+        if(!smal.matches){if(finger)tryk(d);return}
+        if(d==='alt')return;
+        vis(d);udfyld(d);
       });
+      e.addEventListener('keydown',function(ev){if(smal.matches&&(ev.key==='Enter'||ev.key===' ')&&ev.target===e){ev.preventDefault();e.click()}});
     });
+    form();if(smal.addEventListener)smal.addEventListener('change',form);
   });
 
   /* Front page: the header is see-through over the film and turns solid when the page is scrolled */
