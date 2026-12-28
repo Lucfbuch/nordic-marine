@@ -437,20 +437,31 @@
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}
   menu.addEventListener('click',function(){show(!top.classList.contains('show'))});
-  $$('nav a',top).forEach(function(a){a.addEventListener('click',function(){show(false)})});
+  $$('nav a',top).forEach(function(a){a.addEventListener('click',function(e){if(!e.defaultPrevented)show(false)})});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&top.classList.contains('show')){show(false);menu.focus()}});
   document.addEventListener('click',function(e){if(!top.contains(e.target))show(false)});
 
   /* Pages under a menu item: the arrow opens and closes the list */
   $$('.und',top).forEach(function(u){
-    var k=u.querySelector('.und-k');
-    function set(on){u.classList.toggle('aaben',on);k.setAttribute('aria-expanded',on)}
+    var k=u.querySelector('.und-k'), side=u.querySelector(':scope>a'), smal=matchMedia('(max-width:900px)');
+    function set(on){u.classList.toggle('aaben',on);k.setAttribute('aria-expanded',on);rolle()}
+    /* Phone menu: the word opens the list, the same as the arrow. The page itself is in the list, "All services" */
+    function rolle(){
+      if(!side)return;
+      if(smal.matches){side.setAttribute('role','button');side.setAttribute('aria-expanded',u.classList.contains('aaben'));k.tabIndex=-1;k.setAttribute('aria-hidden',true)}
+      else{side.removeAttribute('role');side.removeAttribute('aria-expanded');k.removeAttribute('tabindex');k.removeAttribute('aria-hidden')}
+    }
+    if(side){
+      u.addEventListener('click',function(e){if(smal.matches&&side.contains(e.target)){e.preventDefault();k.click()}},true);
+      if(smal.addEventListener)smal.addEventListener('change',rolle);
+      rolle();
+    }
     k.addEventListener('click',function(){
       var on=!u.classList.contains('aaben');
-      $$('.und.aaben',top).forEach(function(x){x.classList.toggle('aaben',false);x.querySelector('.und-k').setAttribute('aria-expanded','false')});
+      $$('.und.aaben',top).forEach(function(x){x.classList.toggle('aaben',false);$$('[aria-expanded]',x).forEach(function(y){y.setAttribute('aria-expanded','false')})});
       set(on);
     });
-    u.addEventListener('keydown',function(e){if(e.key==='Escape'&&u.classList.contains('aaben')){e.stopPropagation();set(false);k.focus()}});
+    u.addEventListener('keydown',function(e){if(e.key==='Escape'&&u.classList.contains('aaben')){e.stopPropagation();set(false);(side&&smal.matches?side:k).focus()}});
     document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
     document.addEventListener('click',function(e){if(!u.contains(e.target))set(false)});
     /* computer: a list opened by click does not stay open when the mouse or the focus leaves it, or when the page is scrolled */
