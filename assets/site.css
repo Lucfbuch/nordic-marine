@@ -1584,4 +1584,4 @@ main p,main dd,main figcaption{text-wrap:pretty}
 }
 
 /* A heading that is linked to does not stick to the header */
-#h-land,#h-own{scroll-margin-top:28px}
+#h-land,#h-own,#h-naar{scroll-margin-top:28px}
