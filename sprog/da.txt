@@ -383,20 +383,20 @@ Direkte numre
 
 # ===== services.html =====
 
-Damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
-Besigtigelse af skader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
+Hull and machinery damage, cargo, liability and condition surveys, repair supervision and invoice review for ships, small craft, offshore, wind and power. Based in Denmark, working worldwide.
+Besigtigelse af kasko- og maskinskader, last, ansvar og tilstand, tilsyn og regningsgennemgang for skibe, mindre fartøjer, offshore, vind og energi. Danmark og hele verden.
 
 Marine surveys in Denmark and worldwide | Nordic Marine
 Skibsbesigtigelse i Danmark og hele verden | Nordic Marine
 
-Damage, cargo, liability and condition surveys, repair supervision and invoice review.
-Besigtigelse af skader, last, ansvar og tilstand, tilsyn med reparationer og gennemgang af regninger.
+Hull and machinery damage, cargo, liability and condition surveys, repair supervision and invoice review.
+Besigtigelse af kasko- og maskinskader, last, ansvar og tilstand, tilsyn med reparationer og gennemgang af regninger.
 
 Areas
 Områder
 
-Damage, cargo and condition surveys.
-Skader, last og tilstand.
+Hull and machinery damage, cargo and condition surveys.
+Kasko- og maskinskader, last og tilstand.
 
 Fishing vessels, yachts and other small craft.
 Fiskefartøjer, yachter og andre mindre fartøjer.
@@ -409,11 +409,11 @@ Vindmøller og kraftværker.
 
 # ===== ships-and-cargo.html =====
 
-Condition surveys, scope of work for dry-docking, newbuilding supervision and purchase inspections for shipowners. Damage and cargo surveys for insurers.
-Tilstandsbesigtigelse, arbejdsbeskrivelse til dokning, tilsyn med nybygning og besigtigelse ved køb og salg for rederier samt skader og last for forsikring.
+Hull and machinery damage and cargo surveys for insurers. Condition surveys, scope of work for dry-docking, newbuilding supervision and purchase inspections for shipowners.
+Besigtigelse af kasko- og maskinskader og last for forsikring. Tilstandsbesigtigelse, arbejdsbeskrivelse til dokning, tilsyn med nybygning og besigtigelse ved køb og salg for rederier.
 
-Ship condition surveys and dry-docking | Nordic Marine
-Tilstandsbesigtigelse af skibe og dokning | Nordic Marine
+Ship damage, cargo and condition surveys | Nordic Marine
+Besigtigelse af skader, last og tilstand på skibe | Nordic Marine
 
 Ship damage, cargo and condition surveys
 Besigtigelse af skibsskader, last og tilstand
@@ -1297,3 +1297,18 @@ Skadebesigtigelse, tilsyn med reparation og besigtigelse før køb eller salg.
 
 Grounding, collision and engine damage, and inspection before a sale or purchase.
 Grundstødning, kollision og motorskade samt besigtigelse før køb eller salg.
+
+Most of our instructions concern hull and machinery damage.
+De fleste af vores opgaver er kasko- og maskinskader.
+
+Scope of work and repair follow-up
+Arbejdsbeskrivelse og opfølgning på reparationen
+
+A scope of work that the yards quote for, and attendance at the yard while the repair is carried out.
+En arbejdsbeskrivelse, som værfterne giver tilbud på, og vi er på værftet, mens reparationen udføres.
+
+Wind turbines and power plants
+Vindmøller og kraftværker
+
+Damage surveys for insurers and owners.
+Skadebesigtigelse for forsikringsselskaber og ejere.
