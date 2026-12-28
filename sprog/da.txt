@@ -1574,9 +1574,6 @@ Risikovurdering af værfter
 Assessment of a yard under JH 143 for the builders’ risk insurer.
 Vurdering af et værft efter JH 143 for byggerisikoforsikringen.
 
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine, at sea or on land, from a dent to a total loss.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade.
-
 <b>Damage to something else?</b> The drawing shows examples. We survey almost any engine or machine on board, from a dent to a total loss.
 <b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle motorer og maskiner om bord, fra en bule til en totalskade.
 
@@ -2052,3 +2049,62 @@ Akut? Ring 24/7
 
 Call 24/7
 Ring 24/7
+
+# Den samlede tegning på Services
+
+If it can be damaged, call us
+Kan det tage skade, så ring til os
+
+From a cracked wheelhouse window to a total loss, at sea and on land.
+Fra en revnet rude i styrehuset til et totalhavari, til søs og på land.
+
+Steering gear
+Styremaskine
+
+Lifeboat and davit
+Redningsbåd og davit
+
+Main engine
+Hovedmotor
+
+Generators and pumps
+Generatorer og pumper
+
+Switchboards and cables
+Eltavler og kabler
+
+Cabins and galley
+Kahytter og kabys
+
+Wheelhouse windows
+Ruder i styrehuset
+
+Radar and electronics
+Radar og elektronik
+
+Hatches and deck cranes
+Luger og dækskraner
+
+Hull plating and paint
+Skrogplader og maling
+
+Tanks and piping
+Tanke og rør
+
+Bow thruster
+Bovpropel
+
+Anchor and windlass
+Anker og ankerspil
+
+Quays and cranes
+Kajer og kraner
+
+Construction machinery
+Entreprenørmaskiner
+
+Power plants
+Kraftvarmeværker
+
+<b>And everything in between.</b> The numbers are only examples. If the damaged part is not here, call us anyway.
+<b>Og alt derimellem.</b> Tallene er kun eksempler. Er den skadede del ikke med, så ring alligevel.

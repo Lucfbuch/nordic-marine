@@ -1239,3 +1239,22 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 @media (prefers-reduced-motion:reduce){[data-start] .top,.hj .ring{transition:none}}
 @media print{.top{position:static;background:#fff;color:#000}.hj,.menu,.top nav{display:none}}
 @media (max-width:900px){.top.show nav{min-height:calc(100vh - var(--head));min-height:calc(100dvh - var(--head))}}
+
+/* The whole-ship drawing on Services: many short points, and a last line that draws up everything */
+.hele .leder,.hele .usynlig,.hele .tegnf li::before{display:none}
+.hele .mk text{font-size:16px}
+.hele .tegnf{grid-auto-flow:column;grid-template-rows:repeat(5,auto);gap:9px clamp(20px,2.4vw,40px)}
+.hele .tegnf li{display:flex;gap:12px;align-items:center;grid-row:auto}
+.hele .tegnf i{flex:none;width:24px;height:24px;font-size:13px}
+.hele .tegnf b{font-size:clamp(17px,1.35vw,21px)}
+.hele .tegnf .alt{grid-column:1/-1;grid-row:6;display:flex;flex-wrap:wrap;gap:4px 40px;justify-content:space-between;margin-top:14px;padding:12px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:18px;line-height:1.45}
+.hele .alt p:first-child{flex:1 1 26em}.hele .alt b{font:inherit;font-weight:600}
+.hele .alt .veje{display:flex;flex-wrap:wrap;gap:0 28px}.hele .alt a{margin:0;padding:8px 0;font-size:18px}
+.tegn.hele[data-on] .tegnf li.alt{opacity:1}.hele[data-on=alt] .mark{opacity:1!important}
+.hele .op.on[data-d=alt] path{stroke-width:1.8;transition-duration:.9s}
+@media (min-width:1001px){.hele .tegnf figure{box-shadow:0 0 0 28px #fff}.hele .tegnf li.on figure{clip-path:inset(-8px -28px -12px)}}
+.tegn.hele{--under:272px}
+.hele .tegnf + .note{margin-top:16px}
+@media (max-width:1000px){.hele .tegnf{grid-auto-flow:row;grid-template-rows:none;gap:14px 16px}.hele .tegnf b{font-size:17px}.hele .tegnf .alt{grid-row:auto}.hele .alt b{font-size:18px}}
+@media (max-width:679px){.hele .tegnf{grid-template-columns:repeat(2,minmax(0,1fr))}.hele .rul .skib .mk{transform:scale(1.2)}}
+@media (max-width:1000px){.hele .tegnf li{flex-wrap:wrap}.hele .tegnf b{flex:1}.hele .tegnf li.aaben{grid-column:1/-1}.hele .tegnf figure{flex:0 0 100%}}
