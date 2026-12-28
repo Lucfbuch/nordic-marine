@@ -198,7 +198,7 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 
 /* Area pages: one large photo of a damage, and the rows under it stand open */
 .kun-pc{display:none!important}
-#main>section.luft.medstort{margin-top:48px;padding:0 0 30px;background:var(--mist)}
+#main>section.luft.medstort{padding:0 0 30px}
 .luft .stort{margin:0!important}
 .stort img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
 .stort figcaption{margin:0;padding:10px var(--p) 0;font-size:16px;line-height:1.35;color:var(--ink)}
@@ -216,3 +216,24 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 .baand .folk.tre span{margin:2px 0 4px;font-size:14px;line-height:1.35;text-wrap:balance}
 .baand .folk.tre a{font-size:clamp(12.7px,3.55vw,17px);letter-spacing:-.01em;white-space:nowrap;align-self:flex-start;margin-top:auto}
 }
+
+/* Sections: white and a light blue grey by turns, so the eye is told once that something new begins. Chosen by Lucas 29 December.
+   Default order: intro white, first section toned, next white, the surveyors toned, contact navy. Exceptions follow. */
+:root{--tone:#E5EBF2}
+.tegn.deles,#main>.bred+section.luft,#main>section.send.luft,#main>section.by:has(+.by),#main>.op0,.baand,.ro .skd,.ro .hold,.hvor #p-land,.omraader .wrap>div+div,#main .raad,.skader>article:nth-child(even){background:var(--tone)}
+.tegn.deles{padding:36px 0 44px!important}
+.tegn .andet{margin-top:36px}
+#main>.bred+.tegn.deles,#main>.bred+section.luft{margin-top:36px}
+#main>section.luft:not(.medstort){padding:44px 0 48px}
+#main>section.luft:has(+.fotos){padding-bottom:0}#main>.fotos{padding-bottom:48px}
+#main>:is(.op0,#owners)+.tegn.deles,.op0+.baand,.bred+.luft+.baand{background:#fff}
+#main>section.luft.medstort{margin-top:0;background:#fff}#main>section#owners{background:var(--tone)}
+.baand .wrap{gap:40px}.baand .b1{align-self:stretch}.baand .folk[class]{margin-top:40px}
+.hvor #p-land{margin:36px calc(-1*var(--p)) 0;padding:32px var(--p) 36px}
+.ro .skd{margin-top:48px;padding-bottom:28px}.ro :is(.skd,.hold) .w{padding-top:44px}
+.ro .raadg{background:#fff}.ro .raadg .w{padding-block:44px 48px}
+.ro .hold{padding-bottom:44px}.ro .kon{margin-top:0}
+.omraader .wrap>div+div{margin:34px calc(-1*var(--p)) 0;padding:32px var(--p) 36px}
+#main>section.ydl{padding-bottom:0}#main .raad{margin-top:48px;padding-block:44px 48px}
+.tegn.hele{padding-bottom:44px!important}
+.skader>article,.skader>article+article{margin:0 calc(-1*var(--p));padding:36px var(--p) 32px}.skader>article:first-child{padding-top:0}
