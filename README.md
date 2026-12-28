@@ -3,13 +3,16 @@
 De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lille script, se Sprog. Se siden lokalt med `python3 -m http.server` og åbn http://localhost:8000.
 
 - `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
-- `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
-- `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
-- `owners.html`: siden til ejere. Den fører videre til områder og ydelser og skal ikke konkurrere med dem i Google.
-- `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
+- Områdesider, en pr. felt, alle med tegning: `ships-and-cargo.html`, `fishing-vessels.html`, `yachts-and-small-craft.html`, `offshore.html` (til søs) og `cranes.html`, `combined-heat-and-power.html`, `wind-turbines.html`, `fish-farms.html`, `construction-and-industrial-machinery.html` (på land).
+- `hull-and-machinery-damage.html`, `cargo-damage.html` (project cargo), `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
+- `insurers.html`, `lawyers.html`, `owners.html`: en side pr. kundetype. De ligger i menuen under "Who we work for".
+- `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
+- `fishing-and-small-craft.html` og `wind-and-power.html` er kun viderestillinger til de nye sider. De skrives af `sprog/byg.py` (listen `VIDERE`).
+- Menuen har undermenuer: "Who we work for" og "Services" (til søs, på land, ydelser). Menu, sidefod og listen "Other areas" nederst på områdesiderne er ens på alle sider. Skal der en ny side i menuen, så ret alle sider på én gang.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
 - Siden viser ingen kundenavne, kundelogoer eller kundecitater (besluttet 27.12.2026: fortrolighed frem for kundeliste). Sager beskrives uden kundens navn.
-- Søg efter `data-draft` for pladser, der venter på firmaet. De vises kun med `?draft` i adressen.
+- Toppen er én mørkeblå linje med logo, menu, døgnnummer og sprogvalg. På forsiden ligger den gennemsigtig med en mørk toning oven på filmen og bliver mørkeblå, når man ruller.
+- Der er ingen skjulte kladdefelter mere. Det, firmaet ikke har bekræftet, står ikke på siden.
 - `assets/site.css` og `assets/site.js`: fælles udseende og funktion.
 - `assets/photo/`: firmaets egne billeder.
 - `assets/film/`: baggrundsfilm fra Adobe Stock, samlet i én fil til computer og én til telefon. De er licenseret til denne side og må ikke tages ud og bruges andre steder.
@@ -26,7 +29,6 @@ De engelske sider i roden er kilden. Den danske udgave ligger i `da/` og laves a
 - **Tjek før du lægger noget op:** `python3 sprog/byg.py --tjek`.
 - **Ny side:** sæt den ind i `SIDER` i `sprog/byg.py`, og kopiér de tre pladser `<!-- sprog:head -->`, `<!-- sprog:top -->` og `<!-- sprog:fod -->` fra en anden side. Scriptet fylder dem ud.
 - **Nyt sprog:** sæt koden ind i `SIDER`, `SPROG` og `LOCALE` i `sprog/byg.py` og i `TEKST` i `assets/site.js`, og lav `sprog/<kode>.txt`.
-- Kladdepladser (`data-draft`) kommer først med på dansk, når de er gjort synlige på engelsk.
 - Siden skifter ikke selv sprog og husker ikke valget, så den kan undvære cookies.
 
 ## Ved lancering på nordic-marine.dk
@@ -36,13 +38,3 @@ De engelske sider i roden er kilden. Den danske udgave ligger i `da/` og laves a
 3. Send `https://nordic-marine.dk/sitemap.xml` ind i Google Search Console og Bing Webmaster Tools.
 
 Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.dk. Ændres telefon, adresse eller medarbejdere, så ret det også i `application/ld+json` øverst i `index.html`.
-
-## Pladser, der venter på firmaet (kun på `?draft`)
-
-- `cases.html`: tabellen "More cases" med fast format (skibstype, skade, sted, bestilt af), uden kundenavne.
-- `about.html`: to linjers baggrund under hver surveyor.
-- `insurers.html`: trinene "Conflict check" og "Preliminary report" i forløbet.
-- `owners.html`: linjen om, hvad firmaet gør, når ejer og forsikringsselskab er uenige.
-- `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: rækker mærket "To be filled in". Skriv svaret ind, fjern `data-draft hidden` og `class="ex"`, og kør `sprog/byg.py`.
-
-Alt er mærket "Example". Fjern `data-draft hidden` på et element, når indholdet er rigtigt og godkendt.
