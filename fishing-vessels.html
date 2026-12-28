@@ -12,7 +12,7 @@
 <link rel="icon" href="assets/logo/ikon.svg?v=6" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/logo/ikon-180.png?v=6">
 <link rel="preload" href="assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=53">
+<link rel="stylesheet" href="assets/site.css?v=54">
 <link rel="canonical" href="https://nordic-marine.dk/fishing-vessels.html">
 <!-- sprog:head -->
 <link rel="alternate" hreflang="en" href="https://nordic-marine.dk/fishing-vessels.html">
@@ -39,7 +39,12 @@
 <header class="top">
   <a class="logo gl" href="index.html" aria-label="Nordic Marine, front page"><img src="assets/logo/nordic-marine-consult-linje-negativ.svg?v=1" alt="Nordic Marine Consult" width="365" height="85"></a>
   <nav id="nav" aria-label="Main">
-    <a href="insurers.html">For insurers</a>
+    <div class="und smal">
+      <button class="und-k tekst" type="button" aria-expanded="false" aria-controls="und-h"><b>Who we work for</b></button>
+      <div class="und-p" id="und-h">
+        <div><ul role="list"><li><a href="insurers.html">Insurers</a></li><li><a href="lawyers.html">Lawyers</a></li><li><a href="owners.html">Owners</a></li></ul></div>
+      </div>
+    </div>
     <div class="und">
       <a href="services.html" aria-current="true">Services</a><button class="und-k" type="button" aria-expanded="false" aria-controls="und-s"><span>Show the pages under Services</span></button>
       <div class="und-p" id="und-s">
@@ -179,6 +184,7 @@
         <h2>Services</h2>
         <ul role="list">
           <li><a href="insurers.html">For insurers</a></li>
+          <li><a href="lawyers.html">For lawyers</a></li>
           <li><a href="owners.html">For owners</a></li>
           <li><a href="hull-and-machinery-damage.html">Hull and machinery damage</a></li>
           <li><a href="repair-invoice-review.html">Repair invoice review</a></li>
