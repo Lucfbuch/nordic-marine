@@ -1898,9 +1898,6 @@ Sager og fotos fra Nordic Marines skadebesigtigelser til søs og på land, bland
 Damage survey cases at sea and on land | Nordic Marine
 Sager fra skadebesigtigelser til søs og på land | Nordic Marine
 
-One case in detail, and photos from our work at sea and on land. Clients are not named.
-Én sag i detaljer og fotos fra vores arbejde til søs og på land. Kunderne er ikke nævnt.
-
 Umoe Ventus was less than a year old and on charter to carry service technicians to the Borkum Riffgrund 1 offshore wind farm when she burnt out off Bagenkop. We represented the vessel’s hull insurer. The wreck removal was carried out by J.A. Rederiet on behalf of another insurer.
 Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.
 
@@ -1945,9 +1942,6 @@ Mobilkran holder en rotor med tre vinger ved siden af et mølletårn
 
 Burnt-out forwarder standing in a beech forest
 Udbrændt udkørselsmaskine i en bøgeskov
-
-Burnt-out forestry machine
-Udbrændt skovmaskine
 
 Fish farm at sea in rough water, with rings and hoses torn loose and floating
 Havbrug i hård sø med ringe og slanger, der er revet løs og flyder
@@ -2232,3 +2226,95 @@ Skovmaskiner
 
 Forklifts
 Gaffeltrucks
+
+# Cases: de otte sager
+
+Cases and photos from our work at sea and on land. Clients are not named.
+Sager og billeder fra vores arbejde til søs og på land. Kunder nævnes ikke ved navn.
+
+More cases
+Flere sager
+
+Red and white passenger ship aground close to a rocky shore, listing heavily
+Rødt og hvidt passagerskib på grund tæt ved en klippekyst med kraftig slagside
+
+At sea · Grounding
+Til søs · Grundstødning
+
+Passenger ship aground
+Passagerskib på grund
+
+A passenger ship aground on a rocky coast, listing heavily.
+Et passagerskib står på grund ved en klippekyst med kraftig slagside.
+
+Covered floating dock lying capsized on its side at a quay
+Overdækket flydedok, der ligger væltet om på siden ved en kaj
+
+Inside the capsized dock hall, where a ship lies on its side in the water
+Inde i den væltede dokhal, hvor et skib ligger på siden i vandet
+
+At sea · Dock accident
+Til søs · Dokulykke
+
+Floating dock capsized with a ship inside
+Flydedok væltet med et skib inde
+
+A covered floating dock lies capsized at the quay. The ship that was docked in it lies on its side inside the hall.
+En overdækket flydedok ligger væltet ved kajen. Skibet, der stod i dokken, ligger på siden inde i hallen.
+
+At sea · Machinery damage
+Til søs · Maskinskade
+
+The main engine is torn open in the side between two cylinders.
+Hovedmotoren er revet op i siden mellem to cylindre.
+
+At sea · Fire
+Til søs · Brand
+
+Fire in a cargo hold
+Brand i et lastrum
+
+A hold with scrap after a fire. The bulkheads are blackened, and water stands in the bottom.
+Et lastrum med skrot efter en brand. Skotterne er sodede, og der står vand i bunden.
+
+On land · Cranes
+På land · Kraner
+
+Lattice boom crane overturned
+Gitterkran væltet
+
+A large lattice boom crane lies overturned on a site with turbine towers and other cranes.
+En stor gitterkran ligger væltet på en plads med mølletårne og andre kraner.
+
+On land · Wind turbines
+På land · Vindmøller
+
+Wind turbine with the rotor in the crane
+Vindmølle med rotoren i kranen
+
+A mobile crane holds the three-bladed rotor beside the turbine tower.
+En mobilkran holder rotoren med de tre vinger ved siden af mølletårnet.
+
+On land · Combined heat and power
+På land · Kraftvarmeværker
+
+Fire in a boiler room
+Brand i et kedelrum
+
+The boiler room of a plant, covered in soot after a fire.
+Kedelrummet på et værk, sodet til efter en brand.
+
+On land · Forestry and construction machinery
+På land · Skov- og entreprenørmaskiner
+
+Forestry machine burnt out
+Skovmaskine udbrændt
+
+A forestry machine stands burnt out in the forest.
+En skovmaskine står udbrændt i skoven.
+
+More photos from our work at sea
+Flere billeder fra vores arbejde til søs
+
+More photos from our work on land
+Flere billeder fra vores arbejde på land
