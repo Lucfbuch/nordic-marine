@@ -1279,3 +1279,9 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .ord-stor.fakta dd{margin:0;font-size:clamp(18px,1.4vw,20px);line-height:1.5;color:#fff}
 .ord-stor.fakta p.lille{margin-top:22px;font-size:17px}
 @media (max-width:679px){.ord-stor.fakta dl div{grid-template-columns:1fr}}
+
+/* Contact: the email first and biggest, the numbers below */
+.contact .big.mail{font-size:clamp(27px,4.3vw,64px);letter-spacing:-.005em;overflow-wrap:anywhere}
+.contact .big.mail + p{margin:18px 0 26px}
+.contact .btn + .alt{margin-top:14px}
+@media (max-width:420px){.contact .big.mail{font-size:clamp(24px,7.6vw,30px);white-space:normal}}

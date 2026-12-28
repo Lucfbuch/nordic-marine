@@ -187,9 +187,6 @@ Eller skriv til <a>info@nordic-marine.dk</a>
 Copy email address
 Kopiér mailadressen
 
-Email
-Mail
-
 Address
 Adresse
 
@@ -675,9 +672,6 @@ Who calls us
 Hvem ringer til os
 
 # ===== contact.html =====
-
-Call +45 20 27 70 63, 24 hours a day, or the office on +45 62 21 58 63. Email info@nordic-marine.dk. Jessens Mole 1, 5700 Svendborg, Denmark.
-Ring +45 20 27 70 63 hele døgnet eller til kontoret på +45 62 21 58 63. Skriv til info@nordic-marine.dk. Jessens Mole 1, 5700 Svendborg.
 
 Jessens Mole 1<br>5700 Svendborg, Denmark<br><a>Show on map</a>
 Jessens Mole 1<br>5700 Svendborg<br><a>Vis på kort</a>
@@ -1402,9 +1396,6 @@ Brand om bord på vindmølleserviceskibet.
 
 We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
 Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
-
-24-hour line. Office: <a>+45 62 21 58 63</a>
-Døgnvagt. Kontor: <a>+45 62 21 58 63</a>
 
 Independent surveyors based in Svendborg, Denmark. Damage surveys of ships and of machinery on land, for insurers, owners and lawyers.
 Uafhængige surveyors med kontor i Svendborg. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater.
@@ -2197,3 +2188,8 @@ Redningsbåd og udsætningsgrej
 
 <b>Something else?</b> These 20 are examples. If the damaged part is not here, write or call anyway.
 <b>Noget andet?</b> De 20 er eksempler. Er den skadede del ikke med, så skriv eller ring alligevel.
+
+# Kontakt: skriv først
+
+Write to info@nordic-marine.dk to instruct a surveyor. 24-hour line +45 20 27 70 63, office +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg, Denmark.
+Skriv til info@nordic-marine.dk for at bestille en surveyor. Døgnvagt +45 20 27 70 63, kontor +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg.
