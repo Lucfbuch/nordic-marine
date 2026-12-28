@@ -1539,14 +1539,20 @@ Gaffeltrucks
 
 # Cases: de otte sager
 
+Two masts of a sunken vessel above the water at a quay, with a yellow oil boom around it
+To master fra et sunket fartøj over vandet ved en kaj, med en gul flydespærring omkring
+
+Red bottom of a ship on keel blocks in dry dock, with the damaged area marked in yellow
+Rød skibsbund på kølklodser i tørdok, hvor det skadede område er markeret med gult
+
+Vessel sunk at the quay
+Fartøj sunket ved kajen
+
+Damage to a ship’s bottom, in dry dock
+Skade på en skibsbund, i tørdok
+
 Blue and white fishing vessel at a quay, with the wheelhouse torn open and crane chains around the hull
 Blåt og hvidt fiskefartøj ved kaj med opflænset styrehus og krankæder om skroget
-
-Covered floating dock lying capsized on its side at a quay
-Overdækket flydedok, der ligger kæntret ved en kaj
-
-Inside the capsized dock hall, where a ship lies on its side in the water
-Inde i den kæntrede dokhal, hvor et skib ligger på siden i vandet
 
 # Sidefod i tre dele
 
@@ -1585,9 +1591,6 @@ Fra vores sager
 Fishing vessel, wheelhouse wrecked
 Fiskefartøj med knust styrehus
 
-Covered floating dock capsized with a ship inside
-Kæntret flydedok med et skib i dokken
-
 Fire in a hold with scrap
 Brand i et lastrum med skrot
 
@@ -1599,9 +1602,6 @@ Skovmaskine, udbrændt i skoven
 
 More damage we have surveyed
 Flere skader, vi har besigtiget
-
-The ship that was docked in it lies on its side inside the hall.
-Skibet, der stod i dokken, ligger på siden inde i hallen.
 
 Mobile crane holding a three-bladed rotor with one blade broken off, beside a turbine tower
 Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved siden af et mølletårn
