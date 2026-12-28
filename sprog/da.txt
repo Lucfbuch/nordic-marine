@@ -1026,7 +1026,7 @@ Shipyard risk assessment
 Risikovurdering af værfter
 
 Assessment of a yard under JH 143 for the builders’ risk insurer.
-Vurdering af et værft efter JH 143 for byggerisikoforsikringen.
+Vurdering af et værft efter JH&nbsp;143 for byggerisikoforsikringen.
 
 Surveys of fishing vessels
 Besigtigelse af fiskefartøjer
