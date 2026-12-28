@@ -822,8 +822,11 @@ Bælter og undervogn på en væltet kran
 Boom
 Udligger
 
-After a collapse: which chords and lacings failed, and why.
-Efter et havari: hvilke hovedrør og diagonaler der svigtede, og hvorfor.
+After a collapse: which chords and lacings failed, and why.<span>Deformation and cracks, and what the repair involves.</span>
+Efter et havari: hvilke hovedrør og diagonaler der svigtede, og hvorfor.<span>Deformation og revner, og hvad reparationen indebærer.</span>
+
+Weld on a crane, sprayed white for crack testing
+Svejsning på en kran, sprøjtet hvid til revneprøvning
 
 Winch and ropes
 Spil og wirer
