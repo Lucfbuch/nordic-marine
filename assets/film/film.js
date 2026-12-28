@@ -2,10 +2,11 @@
    name-l1.bin holds the still and the first second and a half, name-l2.bin the rest (l for computers, m for phones).
    The first file is enough to begin; the rest streams in while the film plays. */
 window.FILM=(function(){
-  var V='39c6fe7b', base=document.currentScript.src.replace(/film\.js.*$/,''), F0=window.FILM0||{}, first=F0.n, not=F0.not,
+  var V='1fc3041d', base=document.currentScript.src.replace(/film\.js.*$/,''), F0=window.FILM0||{}, first=F0.n, not=F0.not,
       con=navigator.connection||{}, still=matchMedia('(prefers-reduced-motion: reduce)'),
       kind=F0.k||(matchMedia('(max-width: 760px)').matches||con.downlink<4?'m':'l'),
       MS=window.ManagedMediaSource||window.MediaSource, managed=!!window.ManagedMediaSource,
+      webkit=/AppleWebKit/.test(navigator.userAgent)&&!/Chrome|Chromium/.test(navigator.userAgent),
       items={}, queue=[], busy=false, speed=0;
   function now(){return performance.now()}
   function quiet(){return still.matches||!!con.saveData}
@@ -25,16 +26,28 @@ window.FILM=(function(){
     })();
   }
 
+  /* How fast the line is, in bytes per millisecond: the whole fetch so far, or the last half second if that was faster */
+  function meter(t){
+    var sum=0, last=0, at=t, top=0;
+    return function(n){
+      sum+=n;last+=n;
+      var x=now();
+      if(x-at>500){top=last/(x-at);last=0;at=x}
+      return Math.max(sum/Math.max(1,x-t),top);
+    };
+  }
+
   /* First file: length of the header, header, still, start of the film */
   function begin(it){
     if(it.state)return;
     it.state=1;
-    var t=now(), k=it.k, r, raw=new Uint8Array(0), bytes=0, opened=false, stopped='';
+    var t=now(), k=it.k, r, raw=new Uint8Array(0), opened=false, stopped='';
     if(F0.r&&F0.n===it.n&&F0.k===k){r=F0.r;t=F0.t;F0={}}
     else r=fetch(base+it.n+'-'+k+'1.bin?v='+V);
+    var rate=meter(t);
     r.then(function(r){
       return read(r,function(c){
-        bytes+=c.length;
+        speed=rate(c.length);
         if(!opened){
           var j=new Uint8Array(raw.length+c.length);j.set(raw);j.set(c,raw.length);raw=j;
           if(raw.length<4)return;
@@ -47,7 +60,6 @@ window.FILM=(function(){
           c=raw.subarray(4+n+it.head.s);raw=null;opened=true;
           if(quiet()&&!it.full){stopped='quiet';return false}
         }
-        speed=bytes/Math.max(1,now()-t);
         /* A computer on a slow line gets the phone's version rather than a wait */
         if(k==='l'&&now()-t>700&&speed*it.head.d*1000<it.head.b*1.1){stopped='slow';return false}
         add(it,c);
@@ -66,11 +78,12 @@ window.FILM=(function(){
   function rest(it){
     if(it.state!==2)return;
     it.state=3;
-    var t=now(), bytes=0, had=it.buf.length, got=it.got;
+    var rate=meter(now()), bytes=0, had=it.buf.length, got=it.got;
     fetch(base+it.n+'-'+it.k+'2.bin?v='+V).then(function(r){
       return read(r,function(c){
         bytes+=c.length;
-        if(bytes>150000)speed=bytes/Math.max(1,now()-t);
+        var x=rate(c.length);
+        if(bytes>150000)speed=x;
         add(it,c);
       });
     }).then(function(){it.done=true;pump(it);ready(it)})
@@ -141,6 +154,8 @@ window.FILM=(function(){
     it.sinks.push(s);v._film=s;
     if(!s.blob)attach(s,it);
     v.addEventListener('error',function(){if(!s.blob&&s.i)plain(s,it)});
+    /* Safari's engine can lose the film when it loops by itself, so there it is started over by hand */
+    if(webkit){v.loop=false;v.addEventListener('ended',function(){v.currentTime=0;if(s.play)start(s)})}
     /* iPhones may throw away what has been played. Then it is handed over again. */
     if(managed)v.addEventListener('waiting',function(){
       if(it.done&&s.sb&&s.i===it.buf.length&&!s.sb.updating&&!has(v)){s.i=0;feed(s,it)}
