@@ -46,7 +46,7 @@ TAG = re.compile(r'<!--.*?-->|<[^>]+>', re.S)
 LD_FELTER = {'name', 'description', 'jobTitle', 'serviceType', 'contactType', 'knowsAbout'}
 # Navne, numre og adresser, der er ens på alle sprog
 ENS = re.compile(r'^(?:[\W\d]*|\+45[\d ]+|[a-z]+@nordic-marine\.dk|Nordic Marine(?: Consult A/S)?|CVR \d+|© Nordic Marine Consult A/S'
-                 r'|[A-D]|LPP|T|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|Johannes Odder|Sanna Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
+                 r'|[A-D]|LPP|T|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|Sanna Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
 
 
 def navn(tag):

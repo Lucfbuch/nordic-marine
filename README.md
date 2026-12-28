@@ -5,7 +5,7 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 - `index.html`: forsiden. Åbningen med film i fuld skærm er standard. `?start=1` viser den anden åbning med filmen til højre.
 - `ships-and-cargo.html`, `fishing-and-small-craft.html`, `offshore.html`, `wind-and-power.html`: en side pr. område med ydelser og instruktion.
 - `hull-and-machinery-damage.html`, `cargo-damage.html`, `repair-invoice-review.html`: en side pr. ydelse, skrevet til Google. Områdesiderne linker til dem.
-- `owners.html`: siden til ejere. Den fører videre til områder og ydelser og skal ikke konkurrere med dem i Google. Knappen åbner en mail uden krav om skadenummer.
+- `owners.html`: siden til ejere. Den fører videre til områder og ydelser og skal ikke konkurrere med dem i Google.
 - `insurers.html`, `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
 - Siden viser ingen kundenavne, kundelogoer eller kundecitater (besluttet 27.12.2026: fortrolighed frem for kundeliste). Sager beskrives uden kundens navn.
