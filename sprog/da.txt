@@ -1439,7 +1439,7 @@ Bestilling af besigtigelse: kraftvarmeværk
 The same machinery as in an engine room
 Det samme maskineri som i et maskinrum
 
-The engines, boilers and generators at a plant are the kind of machinery a ship carries in its engine room, and all three of us are marine engineers with seagoing experience.
+The engines, boilers and generators at a plant are the kind of machinery a ship carries in its engine room, and all three of us are qualified marine engineers with seagoing experience.
 Motorer, kedler og generatorer på et værk er den slags maskineri, et skib har i maskinrummet, og vi er alle tre maskinmestre med søerfaring.
 
 Cause and extent of the damage, and attendance during the repairs.
@@ -1646,7 +1646,7 @@ Snekkeaksel med ødelagte gænger
 Generator windings blackened by fire
 Generatorviklinger sværtet af brand
 
-Nordic Marine Consult A/S is a firm of independent surveyors in Svendborg, Denmark. Three marine engineers with seagoing experience: Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
+Nordic Marine Consult A/S is a firm of independent surveyors in Svendborg, Denmark. Three qualified marine engineers with seagoing experience: Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
 Nordic Marine Consult A/S er et firma med uafhængige surveyors i Svendborg. Tre maskinmestre med søerfaring: Søren Meyer, Johnny L. Pedersen og Christian S. Meyer.
 
 Independent surveyors in Svendborg since 2001 | Nordic Marine
@@ -1717,7 +1717,7 @@ Skader, vi har besigtiget
 Surveyors
 Surveyors
 
-Three marine engineers with seagoing experience.
+Three qualified marine engineers with seagoing experience.
 Tre maskinmestre med søerfaring.
 
 By email within 48 hours, when the insurer asks for one.
@@ -1740,7 +1740,7 @@ Teknisk besigtigelse for advokater
 Technical survey
 Teknisk besigtigelse
 
-Independent technical surveys for lawyers: nature, cause and extent of damage to ships and machinery, described by marine engineers. Reports in Danish or English.
+Independent technical surveys for lawyers: nature, cause and extent of damage to ships and machinery, described by qualified marine engineers. Reports in Danish or English.
 Uafhængig teknisk besigtigelse for advokater: art, årsag og omfang af skader på skibe og maskiner, beskrevet af maskinmestre. Rapporter på dansk eller engelsk.
 
 Technical surveys for lawyers | Nordic Marine
@@ -1962,7 +1962,7 @@ Tandhjul med beskadigede tænder
 Write what is damaged, where it is and your claim number. The rest can follow by phone.
 Skriv, hvad der er skadet, hvor det står, og jeres sagsnummer. Resten kan vi tage på telefon.
 
-All three surveyors are marine engineers with seagoing experience. We report the technical facts. Cover and liability are for you to decide.
+All three surveyors are qualified marine engineers with seagoing experience. We report the technical facts. Cover and liability are for you to decide.
 Alle tre surveyors er maskinmestre med søerfaring. Vi beskriver det tekniske og det faktuelle. Dækning og ansvar afgør I.
 
 When a case turns on what happened to a ship, an engine or a machine, we report the technical facts.
@@ -2028,7 +2028,7 @@ Før kranen bliver flyttet
 We record the damage where the crane lies, before it is cut up or moved.
 Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyttet.
 
-Three marine engineers with seagoing experience. Machines on land have the same engines, gears and hydraulics as a ship.
+Three qualified marine engineers with seagoing experience. Machines on land have the same engines, gears and hydraulics as a ship.
 Tre maskinmestre med søerfaring. Maskiner på land har de samme motorer, gear og hydraulik som et skib.
 
 Silo, screws and feed hopper.
@@ -2070,7 +2070,7 @@ Havariets årsag og omfang.
 The same parts as in an engine room
 De samme dele som i et maskinrum
 
-A machine on land is built from the same parts as a ship’s engine room: engine, gear, shafts and hydraulics. All three of us are marine engineers with seagoing experience.
+A machine on land is built from the same parts as a ship’s engine room: engine, gear, shafts and hydraulics. All three of us are qualified marine engineers with seagoing experience.
 En maskine på land er bygget af de samme dele som et skibs maskinrum: motor, gear, aksler og hydraulik. Vi er alle tre maskinmestre med søerfaring.
 
 From a dent in the cab to a machine that is beyond repair.
@@ -2120,7 +2120,7 @@ Alle opgaver behandles fortroligt.
 On board, at the yard, at the plant or on site. We know large parts of Europe, Greenland and the USA.
 Om bord, på værftet, på værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
 
-Three marine engineers with seagoing experience. More than 3,000 cases since 2001.
+Three qualified marine engineers with seagoing experience. More than 3,000 cases since 2001.
 Tre maskinmestre med søerfaring. Over 3.000 sager siden 2001.
 
 Main and auxiliary engines, gears and shafting.
@@ -2132,7 +2132,7 @@ Over 3.000 sager.
 Cases and photos from our work at sea and on land.
 Sager og billeder fra vores arbejde til søs og på land.
 
-Nordic Marine Consult is an independent firm with three surveyors, all marine engineers with seagoing experience. Since 2001 we have handled more than 3,000 cases, on ships and on machinery on land.
+Nordic Marine Consult is an independent firm with three surveyors, all qualified marine engineers with seagoing experience. Since 2001 we have handled more than 3,000 cases, on ships and on machinery on land.
 Nordic Marine Consult er et uafhængigt firma med tre surveyors, alle maskinmestre med søerfaring. Siden 2001 har vi haft over 3.000 sager, på skibe og på maskiner på land.
 
 Insurers, owners and lawyers. We cover a broad field, at sea and on land: ships, cranes, combined heat and power plants, wind turbines, fish farms and almost any other engine or machine.
@@ -2179,7 +2179,7 @@ Surveyor ved bjærgningen
 <a>DR</a>, <a>Maritime Danmark</a> (in Danish)
 <a>DR</a>, <a>Maritime Danmark</a>
 
-Three marine engineers with seagoing experience
+Three qualified marine engineers with seagoing experience
 Tre maskinmestre med søerfaring
 
 English or Danish.
