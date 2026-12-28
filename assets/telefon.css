@@ -209,9 +209,10 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 /* Area pages: the three surveyors side by side, with their numbers in view */
 @media (min-width:350px){
 .baand .folk.tre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;margin-top:44px}
-.baand .folk.tre li{display:block;padding:0;border:0}
+.baand .folk.tre li{display:flex;flex-direction:column;gap:0;align-items:stretch;padding:0;border:0}
+.baand .folk.tre div{display:flex;flex-direction:column;flex:1}
 .baand .folk.tre img{width:100%;height:auto;aspect-ratio:1/1.08;object-position:50% 12%}
-.baand .folk.tre b{min-height:2.5em;margin-top:10px;font-size:16px}
-.baand .folk.tre span{display:none}
-.baand .folk.tre a{font-size:clamp(13px,3.55vw,17px);letter-spacing:-.01em;white-space:nowrap}
+.baand .folk.tre b{margin-top:10px;font-size:16px}
+.baand .folk.tre span{margin:2px 0 4px;font-size:14px;line-height:1.35;text-wrap:balance}
+.baand .folk.tre a{font-size:clamp(12.7px,3.55vw,17px);letter-spacing:-.01em;white-space:nowrap;align-self:flex-start;margin-top:auto}
 }
