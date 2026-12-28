@@ -8,9 +8,10 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 - `insurers.html`, `lawyers.html`, `owners.html`: en side pr. kundetype. De ligger i menuen under "Who we work for".
 - `services.html`, `cases.html`, `about.html`, `contact.html`, `privacy.html`: resten af siderne.
 - `fishing-and-small-craft.html` og `wind-and-power.html` er kun viderestillinger til de nye sider. De skrives af `sprog/byg.py` (listen `VIDERE`).
-- Menuen har undermenuer: "Who we work for" og "Services" (til søs, på land, ydelser). Menu, sidefod og listen "Other areas" nederst på områdesiderne er ens på alle sider. Skal der en ny side i menuen, så ret alle sider på én gang.
+- Menuen har undermenuer: "Who we work for" og "Services" (til søs, på land, ydelser). Menu og sidefod er ens på alle sider. Skal der en ny side i menuen, så ret alle sider på én gang.
 - Teksten står direkte i hver fil. Telefonnumre, menu og sidefod går igen på alle sider, så ret dem alle steder.
 - Siden viser ingen kundenavne, kundelogoer eller kundecitater (besluttet 27.12.2026: fortrolighed frem for kundeliste). Sager beskrives uden kundens navn.
+- Firmaets egne rettelser 28.12.2026: honorar og timepris nævnes ikke, vi tilbyder ikke arbejdsbeskrivelser (scope of work), og besigtigelsen kan ske både før og efter, at reparationen er begyndt. Hold teksten kort.
 - Toppen er én mørkeblå linje med logo, menu, døgnnummer og sprogvalg. På forsiden ligger den gennemsigtig med en mørk toning oven på filmen og bliver mørkeblå, når man ruller.
 - Der er ingen skjulte kladdefelter mere. Det, firmaet ikke har bekræftet, står ikke på siden.
 - `assets/site.css` og `assets/site.js`: fælles udseende og funktion.

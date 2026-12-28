@@ -306,7 +306,7 @@
   function tegnPlads(){
     var hd=document.querySelector('.top');
     $$('.tegn').forEach(function(t){
-      var s=t.querySelector('.rul .skib'),h=t.querySelector('h2'),f=t.querySelector('.delfelt')||t.querySelector('.tegnf');
+      var s=t.querySelector('.rul .skib'),h=t.querySelector('h2'),f=t.querySelector('.delfelt>.on>div')||t.querySelector('.tegnf');
       if(!s||!h||!f)return;
       s.style.maxHeight='';
       if(innerWidth<1001)return;

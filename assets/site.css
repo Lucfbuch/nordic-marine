@@ -568,11 +568,6 @@ p.wrap.kladde{margin-bottom:40px}
 .sagkort h2 + p{margin-top:16px;max-width:34em}
 .sagkort .go{margin-top:14px}
 /* other areas as a line of links */
-nav.andre{padding:clamp(44px,7vh,72px) 0;border-top:0}
-nav.andre .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 34px}
-nav.andre span{position:static;font:400 16px/1.4 Franklin,"Libre Franklin",Arial,sans-serif;color:#5B6880}
-nav.andre a{position:static;display:inline-block;height:auto;overflow:visible;background:none;color:var(--navy);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em;font:400 clamp(21px,1.7vw,26px)/1.3 Caslon,"Libre Caslon Text",Georgia,serif;padding:8px 0}
-nav.andre a::after{content:none}
 /* services */
 .kort em{display:inline-block;margin-top:12px;font:600 16px/1.3 Franklin,"Libre Franklin",Arial,sans-serif;font-style:normal;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
 /* steps as numbers in a row */
@@ -681,7 +676,6 @@ nav.andre a::after{content:none}
 @media (max-width:679px){
   .folk a{padding:10px 0}
   .folk li{padding:10px 0}
-  nav.andre span,nav.andre a{flex-basis:100%}
   .sagkort figure{max-width:none}
   .sagkort img{aspect-ratio:4/3}
   .sag img,.faar img{aspect-ratio:1;object-fit:cover;object-position:50% 45%}
@@ -757,7 +751,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .skrog h3{font:400 clamp(23px,1.9vw,30px)/1.2 Caslon,"Libre Caslon Text",Georgia,serif}
 .skrog .par p{margin-top:12px}
 .to h2.mel{margin:clamp(48px,8vh,76px) 0 24px}
-.ydelse nav.andre{padding-top:0}
 @media (max-width:1100px){.skrog .par{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:679px){.skrog .par > div{grid-template-columns:minmax(0,1fr)}.skrog .par > div > div{order:-1}.skrog img{aspect-ratio:1;object-fit:cover;object-position:50% 100%}}
 /* the last visible row keeps its line when draft rows are hidden below it */
@@ -969,25 +962,13 @@ main p,main dd,main figcaption{text-wrap:pretty}
 /* Even air between a section and the drawing, the links or the contact band after it */
 @media (min-width:680px){
   .luft:has(+ .tegn){padding-bottom:clamp(40px,6vh,64px)}
-  .luft:has(+ nav.andre){padding-bottom:clamp(40px,6vh,64px)}
   .cases:has(+ .baand){padding-bottom:clamp(56px,8vh,84px)}
 }
 
 /* owners: when to call */
-.naar{margin-top:clamp(28px,4.5vh,44px);font-size:18px;line-height:1.55;table-layout:fixed}
-.naar th:first-child{width:27%}.naar th:nth-child(2){width:29%}
-.naar tbody th,.naar td{padding:20px 36px 22px 0;border-bottom:1px solid var(--rule);vertical-align:top}
-.naar tbody th{font-size:19px;line-height:1.45}
-.naar td span{text-wrap:balance}
-.naar td a{display:block;width:fit-content;margin-top:4px;padding:4px 0}
-.naar td>span{display:block}
 .skrog.ens img{aspect-ratio:3/4;object-fit:cover}
 .sagkort.uden .hoejre p + p{margin-top:14px}
 @media (max-width:679px){
-  .naar tr{padding:18px 0;border-color:var(--rule)}
-  .naar tbody th,.naar th:first-child{display:block;width:auto;padding:0 0 6px;border:0}
-  .naar td{grid-template-columns:6rem minmax(0,1fr);gap:12px;padding:4px 0;border:0;font-size:17px}
-  .naar td a{padding:10px 0;overflow-wrap:anywhere}
   .skrog.ens img{aspect-ratio:1}
 }
 
@@ -1101,12 +1082,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
   html:not(.js) .und-k{display:none}
 }
 
-/* Links to the other areas, in two groups */
-nav.andre .wrap{display:grid;gap:14px}
-nav.andre .wrap>div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px}
-nav.andre .wrap>div>span{min-width:5.2em}
-nav.andre a{font-size:clamp(19px,1.45vw,23px)}
-@media (max-width:900px){nav.andre .wrap>div>span{flex-basis:100%}nav.andre a{flex-basis:auto;padding:6px 0}}
 .forloeb{margin-top:26px}
 
 /* Services: every area page, at sea and on land */
@@ -1296,17 +1271,15 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 
 /* Area pages: four confirmed facts in one calm row, in place of repeated wording */
 .kortfakta{padding:0 0 clamp(64px,10vh,104px)}
-.kortfakta dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px);margin:0}
+.kortfakta dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(18px,2.4vw,36px);margin:0}
 .kortfakta dl div{padding-top:16px;border-top:1px solid var(--rule)}
 .kortfakta dt{font-size:14px;line-height:1.4;color:#5B6880}
 .kortfakta dd{margin:4px 0 0;font-size:17px;line-height:1.45;color:var(--navy)}
-@media (max-width:1000px){.kortfakta dl{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
 @media (max-width:679px){.kortfakta{padding-bottom:52px}.kortfakta dl{grid-template-columns:minmax(0,1fr);row-gap:0}.kortfakta dl div{padding:12px 0 14px}.kortfakta dl div:last-child{border-bottom:1px solid var(--rule)}}
 
 /* Touch widths: every link and button that stands alone is at least 44 px high */
 @media (max-width:1000px){
   .hj .ring{height:44px}
-  nav.andre a{display:flex;align-items:center;min-height:44px}
   .rows dt a{padding:10px 0;margin:-10px 0}
   .hele .alt a{padding:10px 0}
   .contact .big.mail{display:inline-block;padding:7px 0;margin:-3px 0}
@@ -1320,11 +1293,6 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 }
 
 /* Cases: a case without a photo. Heading and summary to the left, the course of events to the right */
-.cases .first.uden{margin-top:clamp(48px,8vh,88px);padding-top:clamp(40px,6vh,64px);border-top:1px solid var(--rule)}
-.cases .first.uden p{margin-bottom:0}
-.cases .first.uden .tid{margin-top:0}
-.cases .first.uden .tid li:first-child{border-top:0;padding-top:0}
-@media (max-width:900px){.cases .first.uden .tid{margin-top:8px}.cases .first.uden .tid li:first-child{border-top:1px solid #C3CCD9;padding-top:13px}}
 
 /* Drawings with four parts: the list to the left, the drawing with the text and photo of the chosen part to the right (built in site.js) */
 .knapper button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0;background:none;border:0;color:var(--navy);font:400 23px/1.2 Caslon,"Libre Caslon Text",Georgia,serif;text-align:left;cursor:pointer}
@@ -1440,3 +1408,28 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
   .sprogr b span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
 }
 @media (prefers-reduced-motion:reduce){.sprogv summary::after{transition:none}}
+
+/* Drawings with photos on a computer: the drawing smaller, the photo larger. From 1200 px they stand side by side, below that the photo stays under the drawing */
+@media (min-width:1001px) and (max-width:1199px){
+  .deles.medfoto .skib{max-width:78%}
+  .deles.medfoto .delfelt>.on{grid-template-columns:minmax(0,1fr) 340px}
+  .deles.medfoto .delfelt{min-height:290px}
+}
+@media (min-width:1200px){
+  .deles.medfoto{--foto:clamp(340px,29vw,560px)}
+  .deles.medfoto .skib .mk{transform:scale(1.9)}
+  .deles.medfoto .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.75fr) var(--foto);column-gap:clamp(36px,3.6vw,72px)}
+  .deles.medfoto .delfelt,.deles.medfoto .delfelt>.on{display:contents}
+  .deles.medfoto .delfelt>.on>div{grid-column:2;grid-row:3;margin-top:22px}
+  .deles.medfoto .delfelt figure{grid-column:3;grid-row:2/5;margin-top:26px}
+  /* parts without a photo keep the same height, so the page does not jump */
+  .deles.medfoto .knapper{min-height:calc(var(--foto)*.75 + 10px)}
+}
+
+/* For owners: the two surveys they ask for most, then the rest as a list */
+.ejer .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(40px,6vw,110px);margin-top:clamp(28px,4.5vh,44px)}
+.ejer .par>div{padding-top:22px;border-top:2px solid var(--navy)}
+.ejer h3{font:400 clamp(25px,2.1vw,34px)/1.15 Caslon,"Libre Caslon Text",Georgia,serif;color:var(--navy)}
+.ejer .par p{margin-top:12px;max-width:30em;font-size:clamp(18px,1.35vw,21px);line-height:1.5;text-wrap:pretty}
+.ejer .rows{margin-top:clamp(48px,8vh,80px)}
+@media (max-width:679px){.ejer .par{grid-template-columns:minmax(0,1fr)}}
