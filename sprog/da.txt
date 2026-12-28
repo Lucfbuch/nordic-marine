@@ -106,23 +106,11 @@ Det besigtiger vi
 Ships and cargo
 Skibe og last
 
-Hull, machinery and cargo damage. Scope of work, attendance at the yard and invoice review.
-Skader på skrog, maskineri og last. Arbejdsbeskrivelse, opfølgning på værftet og gennemgang af regningen.
-
-Read more
-Læs mere
-
 Fishing and small craft
 Fiskeri og mindre fartøjer
 
-Grounding, collision and engine damage. Cause and extent, documented for the claim.
-Grundstødning, kollision og motorskade. Årsag og omfang, dokumenteret til skadesagen.
-
 Offshore
 Offshore
-
-Damage to offshore vessels and their machinery. Survey on site, report and repair supervision.
-Skader på offshoreskibe og deres maskineri. Besigtigelse på stedet, rapport og tilsyn med reparationen.
 
 Floating crane lifting a burnt wreck out of calm water inside an oil boom
 Flydekran løfter et udbrændt vrag op af stille vand inden for en flydespærring
@@ -1415,9 +1403,6 @@ Nordic Marine Consult er et firma med uafhængige surveyors. Vi er alle tre mask
 We survey almost any engine or machine, at sea and on land, from a dent to a total loss. The work has taken us to Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany. Insurers, <a>owners</a> and lawyers instruct us, and we report in English or Danish.
 Vi besigtiger næsten alle motorer og maskiner, til søs og på land, fra en bule til en totalskade. Arbejdet har ført os til Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland. Forsikringsselskaber, <a>ejere</a> og advokater bestiller os, og vi rapporterer på dansk eller engelsk.
 
-Damage to blades, main shaft, gearbox and generator. Cause and extent, set out for the claim.
-Skader på vinger, hovedaksel, gear og generator. Årsag og omfang, beskrevet til skadesagen.
-
 Fire on board the wind farm service vessel.
 Brand om bord på vindmølleserviceskibet.
 
@@ -2108,3 +2093,17 @@ Kraftvarmeværker
 
 <b>And everything in between.</b> The numbers are only examples. If the damaged part is not here, call us anyway.
 <b>Og alt derimellem.</b> Tallene er kun eksempler. Er den skadede del ikke med, så ring alligevel.
+
+# Forsiden: tre skader fra firmaets egne billeder
+
+Damage we have surveyed
+Skader, vi har besigtiget
+
+More photos from our work
+Flere fotos fra vores arbejde
+
+Weld at the base of a truck crane, sprayed white for crack testing
+Svejsning ved foden af en lastbilkran, sprøjtet hvid til revneprøvning
+
+Truck crane, sprayed for crack testing
+Lastbilkran, sprøjtet til revneprøvning
