@@ -290,6 +290,18 @@
     addEventListener('scroll',function(){if(bred.matches&&u.classList.contains('aaben')&&Math.abs(scrollY-ya)>40)set(false)},{passive:true});
   });
 
+  /* Language list: closes on Escape, on a click outside and when the focus leaves it */
+  $$('.sprogv',top).forEach(function(d){
+    document.addEventListener('click',function(e){if(!d.contains(e.target))d.open=false});
+    d.addEventListener('focusout',function(e){if(e.relatedTarget&&!d.contains(e.relatedTarget))d.open=false});
+    document.addEventListener('keydown',function(e){
+      if(e.key!=='Escape'||!d.open)return;
+      var inde=d.contains(document.activeElement);
+      d.open=false;
+      if(inde)d.querySelector('summary').focus();
+    });
+  });
+
   /* Low pc screens: the drawing gives way so the heading, the drawing and its texts are seen together */
   function tegnPlads(){
     var hd=document.querySelector('.top');
