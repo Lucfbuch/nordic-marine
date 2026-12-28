@@ -88,8 +88,11 @@ Bestil en besigtigelse
 Send an instruction by email
 Bestil en besigtigelse på mail
 
-24-hour line: +45 20 27 70 63
-Døgntelefon: +45 20 27 70 63
+<span>24-hour line: </span>+45 20 27 70 63
+<span>Døgntelefon:&nbsp;</span>+45 20 27 70 63
+
+<b>Damage to something else?</b> These are examples. Call or write, whatever is damaged.
+<b>Er skaden en anden?</b> Det her er eksempler. Ring eller skriv, uanset hvad der er skadet.
 
 The office on Jessens Mole, a brick building with a red tiled roof
 Kontoret på Jessens Mole, en rød murstensbygning med rødt tegltag
@@ -1733,8 +1736,8 @@ Emnets tilstand og skadens omfang.
 
 # Christians rettelser 28/12: 3.000 sager, dækker bredt, ingen landeliste
 
-Since 2001 Nordic Marine Consult has handled more than 3,000 cases for insurers, owners and lawyers. We cover a broad field, at sea and on land: ships, cranes, power plants, wind turbines and almost any other engine or machine.
-Siden 2001 har Nordic Marine Consult haft over 3.000 sager for forsikringsselskaber, ejere og advokater. Vi dækker bredt, til søs og på land: skibe, kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.
+Since 2001 Nordic Marine Consult has handled more than 3,000 cases for insurers, owners and lawyers. <span>We cover a broad field, at sea and on land: ships, cranes, power plants, wind turbines and almost any other engine or machine.</span>
+Siden 2001 har Nordic Marine Consult haft over 3.000 sager for forsikringsselskaber, ejere og advokater. <span>Vi dækker bredt, til søs og på land: skibe, kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.</span>
 
 Quick, efficient case handling
 Hurtig og effektiv sagsgennemgang
