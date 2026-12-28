@@ -151,8 +151,13 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 .kon .k1{display:flex;flex-direction:column}.kon .k1 .acts{order:3}.kon .k1 .mailen{order:4;align-self:flex-start}
 .kon .k2{margin-top:18px!important}
 
-/* Left out on a phone, still on a computer: the films of the other rows and the tab line, the first and third short fact, the photo of the office,
+/* The office: a small photo with its line beside it */
+.kon .k3{display:grid;grid-template-columns:124px minmax(0,1fr);gap:16px;align-items:center;margin:24px 0 0;padding-top:22px;border-top:1px solid rgba(255,255,255,.22)}
+.kon .k3 img{width:124px;height:96px;object-fit:cover}
+.kon .k3 figcaption{margin:0;font-size:16px;line-height:1.4;color:#DCE3EE}
+
+/* Left out on a phone, still on a computer: the films of the other rows and the tab line, the first and third short fact,
    the case list and the link to the course of a survey on the area pages, the pictures of other machine types, the copy button */
-.kortfakta dl div:not(:nth-child(2)),.kon .k3,.kon .k2 div:first-child,.sagl,.luft .forloeb,.acts .kopi,.acts .kopi-ok,.alt .kopi,.alt .kopi-ok,.start .pc{display:none!important}
+.kortfakta dl div:not(:nth-child(2)),.kon .k2 div:first-child,.sagl,.luft .forloeb,.acts .kopi,.acts .kopi-ok,.alt .kopi,.alt .kopi-ok,.start .pc{display:none!important}
 
 @media (prefers-reduced-motion:reduce){.rows dd,.svar dd,.js .deles .delfelt>div{animation:none}}
