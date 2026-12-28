@@ -28,8 +28,8 @@ function start(root){
     const n=Math.round(u),q5=i===3?ss(.42,.97,f):0,k=u>3.4&&q5<.8?-1:n;fr.classList.toggle('lys',q5>.58);
     if(k!==cur){cur=k;li.forEach((e,j)=>e.classList.toggle('paa',j===k));tk.forEach((e,j)=>e.toggleAttribute('aria-current',j===Math.max(0,n)));}
     fr.style.setProperty('--slor',u<3.05?1:0);
-    // the heading changes color where the line passes
-    {const q=i===3?ss(.42,.97,f):0,h=root.querySelector('h2'),y=1-(h.offsetTop+h.offsetHeight/2-cv.offsetTop)/w.h;h.style.setProperty('--hx',q>0?(mix(1.32,-.32,q)-(y-.5)*.28*w.h/w.w)*w.w-h.offsetLeft+'px':'300vw')}
+    // the heading changes color where the line passes (WebKit paints it all white if both stops are below 0)
+    {const q=i===3?ss(.42,.97,f):0,h=root.querySelector('h2'),y=1-(h.offsetTop+h.offsetHeight/2-cv.offsetTop)/w.h;h.style.setProperty('--hx',q>0?Math.max(0,(mix(1.32,-.32,q)-(y-.5)*.28*w.h/w.w)*w.w-h.offsetLeft)+'px':'300vw')}
     // red line from the text to the fracture
     const a=ss(.72,.95,i===1?f:0)+(i===2?1-ss(.02,.1,f):0);ln.style.opacity=a;
     if(a>0){m.bad.a.updateWorldMatrix(true,false);v.set(0,1.38,.16).applyMatrix4(m.bad.a.matrixWorld).project(w.C);const X=(v.x+1)/2*w.w,Y=(1-v.y)/2*w.h+cv.offsetTop,F=fr.getBoundingClientRect(),q=li[2].getBoundingClientRect();
