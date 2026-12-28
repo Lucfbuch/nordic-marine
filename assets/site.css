@@ -68,8 +68,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 [data-start="3"] .start{background:var(--navy);align-items:flex-end}
 [data-start="3"] .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(7,20,43,.62),rgba(7,20,43,.12) 70%)}
 [data-start="3"] .ord h1,[data-start="3"] .ord p,[data-start="3"] .ord .ring{color:#fff}
-[data-start="3"] .top{background:var(--navy);color:#fff}
-[data-start="3"] .moerk{display:block}[data-start="3"] .lys{display:none}
 /* 1: split */
 [data-start="1"] .scene{left:54%;--shut:52% 50%}
 [data-start="1"] .ord{width:54%;padding-right:clamp(32px,5vw,90px)}
@@ -504,7 +502,7 @@ figcaption{max-width:30em}
 [data-start="3"] .scene{background:var(--navy)}
 @media (max-width:680px){[data-start="3"] .scene::after{background:linear-gradient(to top,rgba(7,20,43,.8),rgba(7,20,43,.55) 65%,rgba(7,20,43,.15))}}
 @media (max-width:680px) and (max-height:700px){[data-start="3"] .scene::after{background:linear-gradient(to top,rgba(7,20,43,.82),rgba(7,20,43,.68) 72%,rgba(7,20,43,.45))}}
-[data-start="3"] .top :focus-visible,[data-start="3"] .ord :focus-visible{outline-color:#fff}
+[data-start="3"] .ord :focus-visible,.hvor :focus-visible{outline-color:#fff}
 .alt,.hoved .alt{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;margin-top:14px;font-size:16px;line-height:1.5;color:inherit;max-width:none}
 .hoved .alt{grid-column:1/-1;margin-top:0}
 .kopi{display:none;font:inherit;font-weight:600;color:var(--navy);background:none;border:0;padding:10px 0;min-height:44px;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.22em}
@@ -710,7 +708,6 @@ nav.andre a::after{content:none}
 }
 /* 8. Tynd kant under den hvide top, så tekst ikke klippes af ingenting */
 .top{box-shadow:0 1px 0 var(--rule)}
-[data-start="3"] .top{box-shadow:none}
 .ord .ring{font-weight:600}
 
 /* front page: link to the insurers page under the introduction */
@@ -749,7 +746,6 @@ nav.andre a::after{content:none}
 .top .tel{font-weight:400;border:1px solid currentColor;border-radius:2px;transition:background-color .15s}
 .top .tel small{font:inherit;margin-right:10px}
 .top .tel:hover{text-decoration:none;background:rgba(11,31,63,.07)}
-[data-start="3"] .top .tel:hover{background:rgba(255,255,255,.14)}
 @media (min-width:680px){.top .tel{font-size:17px;padding:0 16px}}
 @media (min-width:901px) and (max-width:1239px){.top .tel{font-size:16px;padding:0 13px}}
 @media (min-width:901px) and (max-width:1100px){.top .tel small{display:none}}
@@ -1076,3 +1072,41 @@ main p,main dd,main figcaption{text-wrap:pretty}
   @keyframes fotoind{from{opacity:0}}
 }
 @media (prefers-reduced-motion:reduce){.medfoto .tegnf figure,.medfoto .tegnf li.on figure,.tegnf li.aaben figure{transition:none;animation:none}}
+
+/* The firm's own logo. It is taller than it is wide, so the header is higher than before. */
+:root{--head:76px}
+.top .logo.gl img{width:auto;height:60px}
+@media (min-width:901px){:root{--head:96px}.top .logo.gl img{height:78px}}
+.f-om img.gl{width:128px;height:auto;border-radius:3px}
+.f-om .f-slogan{margin-top:16px;font-size:15px;color:#fff;text-wrap:balance}
+.f-om .f-slogan + p{margin-top:12px}
+
+/* Front page opening with two sides, at sea and on land. The tabs change the list and the film behind it. */
+.start.tosidet{display:grid;grid-template-columns:minmax(0,1fr);align-content:end;gap:30px;padding:44px var(--pad) 28px}
+.tosidet .ord{padding:0;width:auto}
+.tosidet .scene{transition:opacity .5s ease}
+.tosidet .scene:not(.paa){opacity:0}
+[data-start="3"] .tosidet .scene::after{background:rgba(7,20,43,.7)}
+.hvor{position:relative;z-index:2;background:rgba(7,20,43,.72);padding:4px 18px 10px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.hvor .faner{display:none;gap:28px;border-bottom:1px solid rgba(255,255,255,.3)}
+.js .hvor .faner{display:flex}
+.hvor button{min-height:54px;padding:0;color:#C9D3E3;font:400 23px/1 CaslonD,"Libre Caslon Display",Georgia,serif;border-bottom:2px solid transparent;margin-bottom:-1px;transition:color .2s}
+.hvor button:hover{color:#fff}
+.hvor button[aria-selected=true]{color:#fff;border-bottom-color:#fff}
+.hvor h2{color:#fff;font-size:23px;line-height:1;padding:18px 0 14px;border-bottom:1px solid rgba(255,255,255,.3)}
+.js .hvor h2,.js .hvor [role=tabpanel][hidden]{display:none}
+.hvor li + li{border-top:1px solid rgba(255,255,255,.2)}
+.hvor li a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;color:#fff;text-decoration:none;font-size:18px;line-height:1.25;padding:6px 0}
+.hvor li a::after{content:"";flex:none;width:8px;height:8px;border:solid #C9D3E3;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin-right:3px;transition:transform .2s var(--ud)}
+.hvor li a:hover::after{transform:translateX(4px) rotate(45deg);border-color:#fff}
+@media (min-width:680px){
+  .start.tosidet{padding:clamp(40px,8vh,96px) var(--edge) clamp(36px,7vh,80px)}
+  .hvor{padding:8px 26px 14px;max-width:560px}
+}
+@media (min-width:1024px){
+  .start.tosidet{grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:clamp(40px,6vw,96px);align-items:end}
+  [data-start="3"] .tosidet .scene::after{background:linear-gradient(to right,rgba(7,20,43,.8),rgba(7,20,43,.44) 55%,rgba(7,20,43,.6))}
+  .hvor{max-width:none}
+  .hvor li a{font-size:18.5px}
+}
+@media (prefers-reduced-motion:reduce){.tosidet .scene{transition:none}}

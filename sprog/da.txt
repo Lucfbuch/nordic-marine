@@ -67,9 +67,6 @@ Gå til indhold
 Nordic Marine, front page
 Nordic Marine, forside
 
-Nordic Marine. Independent surveyors, a strong link since 2001
-Nordic Marine. Independent surveyors, a strong link since 2001
-
 Main
 Hovedmenu
 
@@ -96,12 +93,6 @@ Stop film
 
 Independent surveyors, a strong link since 2001
 Independent surveyors, a strong link since 2001
-
-Independent surveyors for marine insurance claims
-Uafhængige surveyors til søforsikringsskader
-
-With 25 years in marine surveying, we make sure every hull, machinery and cargo claim rests on a professional, <span>well-documented</span> assessment.
-Med 25 års erfaring som marine surveyors sørger vi for, at hver kasko-, maskin- og lastskade hviler på en faglig og <span>veldokumenteret</span> vurdering.
 
 Survey instruction
 Bestilling af besigtigelse
@@ -1330,3 +1321,51 @@ Gearkasse, skilt ad
 
 Burnt generator windings
 Brændte viklinger i en generator
+
+Nordic Marine Consult
+Nordic Marine Consult
+
+Independent surveyors of ships and machinery
+Uafhængige surveyors til skibe og maskiner
+
+Since 2001 Nordic Marine Consult has surveyed damage for insurers and lawyers. About half of our work is on ships. The other half is on cranes, power plants, wind turbines and other machinery on land.
+Siden 2001 har Nordic Marine Consult besigtiget skader for forsikringsselskaber og advokater. Omkring halvdelen af arbejdet er på skibe. Resten er på kraner, kraftværker, vindmøller og andre maskiner på land.
+
+At sea
+Til søs
+
+On land
+På land
+
+Fishing vessels
+Fiskefartøjer
+
+Yachts and small craft
+Lystbåde og mindre fartøjer
+
+Offshore vessels
+Offshorefartøjer
+
+Project cargo
+Projektlast
+
+Cranes
+Kraner
+
+Combined heat and power plants
+Kraftvarmeværker
+
+Wind turbines
+Vindmøller
+
+Fish farms
+Havbrug og dambrug
+
+Construction and industrial machinery
+Entreprenør- og industrimaskiner
+
+Cranes, fish farms and construction machinery
+Kraner, havbrug og entreprenørmaskiner
+
+Machinery breakdown and damage on land.
+Maskinhavari og skader på land.

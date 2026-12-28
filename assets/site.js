@@ -15,17 +15,8 @@
       saver=!!(navigator.connection&&navigator.connection.saveData),
       paused=still.matches||saver, films=[];
 
-  /* Two openings to choose between: 3 is the film in full screen (standard), 1 has the film to the right (?start=1) */
-  var nr=root.getAttribute('data-start'), film=['dock','windsea','fjord','bow'][nr-1], scene=document.querySelector('.scene');
-  if(scene){scene.querySelector('video').dataset.film=film;scene.querySelector('img').dataset.still=film}
-  if(scene&&/[?&]start=/.test(location.search)){
-    var bar=document.createElement('nav');bar.className='valg';bar.setAttribute('aria-label','Opening');bar.innerHTML='Opening ';
-    [3,1].forEach(function(n){var l=document.createElement('a');l.textContent=n==3?'Full film':'Film to the right';l.href='?start='+n+(/[?&]draft\b/.test(location.search)?'&draft':'');if(n==nr)l.setAttribute('aria-current','true');bar.appendChild(l)});
-    document.body.appendChild(bar);
-  }
-
   $$('video[data-film]').forEach(function(v){
-    var f={v:v,box:v.parentNode,panel:v.closest('.panel'),px:0};
+    var f={v:v,box:v.parentNode,panel:v.closest('.panel'),side:v.closest('.scene[data-side]'),px:0};
     v.muted=true;
     v.addEventListener('playing',function(){v.classList.add('on')});
     films.push(f);
@@ -68,6 +59,7 @@
     var best=null;
     films.forEach(function(f){
       if(f.panel&&!f.panel.classList.contains('open'))return;
+      if(f.side&&!f.side.classList.contains('paa'))return;
       if(f.px>60&&(!best||f.px>best.px))best=f;
     });
     films.forEach(function(f){
@@ -93,6 +85,25 @@
   if(still.addEventListener)still.addEventListener('change',function(){setPaused(still.matches);sync()});
   document.addEventListener('visibilitychange',sync);
   setPaused(paused);
+
+  /* The opening has two sides, at sea and on land. A tab shows its list and the film behind it. */
+  var two=document.querySelector('.tosidet');
+  if(two){
+    var tabs=$$('[role=tab]',two);
+    var side=function(s,focus){
+      tabs.forEach(function(t){var on=t.dataset.side===s;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
+      $$('[role=tabpanel]',two).forEach(function(x){x.hidden=x.dataset.side!==s});
+      $$('.scene',two).forEach(function(x){x.classList.toggle('paa',x.dataset.side===s)});
+      sync();
+    };
+    tabs.forEach(function(t,i){
+      t.addEventListener('click',function(){side(t.dataset.side)});
+      t.addEventListener('keydown',function(e){
+        if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();side(tabs[(i+1)%tabs.length].dataset.side,true)}
+      });
+    });
+    side(/[?&]side=land\b/.test(location.search)?'land':'sea');
+  }
 
   /* Panels. One is always open. */
   var row=document.querySelector('.panels'), panels=$$('.panel'), wait;
