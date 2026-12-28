@@ -27,7 +27,7 @@ De engelske sider i roden er kilden. Den danske udgave ligger i `da/` og laves a
 - **Ret en engelsk sætning:** ret den i HTML-filen, og kør `python3 sprog/byg.py`. Scriptet viser de sætninger, der mangler dansk, og de gamle, der ikke bruges mere. Skriv den nye engelske sætning og den danske under i `sprog/da.txt`, og kør igen. Er noget ikke oversat, skrives der ingenting.
 - **Ret en dansk sætning:** ret linjen i `sprog/da.txt`, og kør scriptet.
 - **Tjek før du lægger noget op:** `python3 sprog/byg.py --tjek`.
-- **Ny side:** sæt den ind i `SIDER` i `sprog/byg.py`, og kopiér de tre pladser `<!-- sprog:head -->`, `<!-- sprog:top -->` og `<!-- sprog:fod -->` fra en anden side. Scriptet fylder dem ud.
+- **Ny side:** sæt den ind i `SIDER` i `sprog/byg.py`, og kopiér de fire pladser `<!-- sprog:head -->`, `<!-- sprog:top -->`, `<!-- sprog:menu -->` (telefonens menu) og `<!-- sprog:fod -->` fra en anden side. Scriptet fylder dem ud.
 - **Nyt sprog:** sæt koden ind i `SIDER`, `SPROG` og `LOCALE` i `sprog/byg.py` og i `TEKST` i `assets/site.js`, og lav `sprog/<kode>.txt`.
 - Siden skifter ikke selv sprog og husker ikke valget, så den kan undvære cookies.
 

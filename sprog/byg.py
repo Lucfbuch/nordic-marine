@@ -46,6 +46,8 @@ VIDERE = {
 FLYTTET = {'en': 'This page has moved.', 'da': 'Siden er flyttet.'}
 # Kode -> sprogets eget navn. Et nyt sprog skal ind her, i SIDER, i sprog/<kode>.txt og i TEKST øverst i assets/site.js.
 SPROG = {'en': 'English', 'da': 'Dansk'}
+# Ordet foran sproget for skærmlæsere. Et nyt sprog skal også have et flag i assets/site.css (.flag.<kode>)
+SPROGORD = {'en': 'Language', 'da': 'Sprog'}
 LOCALE = {'en': 'en_GB', 'da': 'da_DK'}
 # Links ud af huset, der har en udgave på sproget
 LINKS = {'da': {'https://www.datatilsynet.dk/english': 'https://www.datatilsynet.dk/'}}
@@ -220,7 +222,15 @@ def vaelger(s, side, kode):
     head += f'\n<meta property="og:locale" content="{LOCALE[kode]}">'
     head += ''.join(f'\n<meta property="og:locale:alternate" content="{LOCALE[k]}">' for k in SPROG if k != kode) + '\n'
     s = felt(s, 'head', head)
-    a = f'<span class="spr"><b>{kode.upper()}</b>' + ''.join(f'<i>/</i><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a>' for k, h in links) + '</span>'
+    adr = dict(links)
+
+    def punkt(k):
+        ind = f'<i class="flag {k}"></i><span>{SPROG[k]}</span>'
+        return f'<li><b aria-current="true">{ind}</b></li>' if k == kode else f'<li><a href="{adr[k]}" hreflang="{k}" lang="{k}">{ind}</a></li>'
+    liste = '<ul role="list">' + ''.join(punkt(k) for k in SPROG) + '</ul>'
+    a = f'<details class="sprogv"><summary aria-label="{SPROGORD[kode]}: {SPROG[kode]}"><i class="flag {kode}"></i><span>{SPROG[kode]}</span></summary>{liste}</details>'
+    # Telefonens menu viser sprogene i en række uden liste
+    s = felt(s, 'menu', f'<div class="sprogr" role="group" aria-label="{SPROGORD[kode]}">{liste}</div>')
     s = felt(s, 'top', a)
     return felt(s, 'fod', ''.join(f'<li><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a></li>' for k, h in links))
 
@@ -252,7 +262,7 @@ def oversaet_ld(o, t, side, kode, noegle=''):
 
 def byg(side, kode, t):
     s = uden_kladde((ROD / side).read_text('utf-8'))
-    for f in ('head', 'top', 'fod'):
+    for f in ('head', 'top', 'menu', 'fod'):
         s = felt(s, f, '')
     s = s.replace('<html lang="en">', f'<html lang="{kode}">', 1)
     s = re.sub(r'<!doctype html>\n', f'<!doctype html>\n<!-- Lavet af sprog/byg.py ud fra {side}. Ret ikke her, men i sprog/{kode}.txt -->\n', s, count=1)
@@ -317,7 +327,7 @@ def main():
     tjek, filer, fejl = '--tjek' in sys.argv, {}, False
     for side in SIDER:
         s = (ROD / side).read_text('utf-8')
-        for f in ('head', 'top', 'fod'):
+        for f in ('head', 'top', 'menu', 'fod'):
             if f'<!-- sprog:{f} -->' not in s:
                 sys.exit(f'{side}: pladsen <!-- sprog:{f} --><!-- /sprog:{f} --> mangler')
         filer[side] = vaelger(s, side, 'en')

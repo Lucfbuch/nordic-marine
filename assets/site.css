@@ -1410,3 +1410,31 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 @media (max-width:479px){.knapper{column-gap:12px}.knapper button{gap:9px;font-size:18px}.knapper i{width:26px;height:26px}}
 .mennesker img{max-width:100%}
 @media (max-width:900px){.kon .k2 a{display:inline-flex;align-items:center;min-height:44px}.kon .k2{gap:10px}}
+
+/* Language, chosen 28 December: flag, name and a small list. On phones both languages stand in a row last in the menu. Written by sprog/byg.py */
+.flag{flex:none;width:21px;height:15px;border-radius:2px;background:center/cover no-repeat;box-shadow:0 0 0 1px rgba(255,255,255,.38)}
+.flag.en{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 30' preserveAspectRatio='xMidYMid slice'%3E%3CclipPath id='a'%3E%3Cpath d='M30 15h30v15zv15H0zH0V0zV0h30z'/%3E%3C/clipPath%3E%3Cpath fill='%23012169' d='M0 0h60v30H0z'/%3E%3Cpath stroke='%23fff' stroke-width='6' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath clip-path='url(%23a)' stroke='%23C8102E' stroke-width='4' d='M0 0l60 30M60 0L0 30'/%3E%3Cpath stroke='%23fff' stroke-width='10' d='M30 0v30M0 15h60'/%3E%3Cpath stroke='%23C8102E' stroke-width='6' d='M30 0v30M0 15h60'/%3E%3C/svg%3E")}
+.flag.da{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 37 28' preserveAspectRatio='xMidYMid slice'%3E%3Cpath fill='%23C8102E' d='M0 0h37v28H0z'/%3E%3Cpath fill='%23fff' d='M12 0h4v28h-4zM0 12h37v4H0z'/%3E%3C/svg%3E")}
+.sprogv{position:relative}
+.sprogv summary,.sprogv li>*,.sprogr li>*{display:flex;align-items:center;min-height:44px}
+.sprogv summary{gap:8px;list-style:none;cursor:pointer}
+.sprogv summary::-webkit-details-marker{display:none}
+.sprogv summary::after{content:"";width:6px;height:6px;margin-left:2px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:translateY(-2px) rotate(45deg);transition:transform .18s}
+.sprogv[open] summary::after{transform:translateY(1px) rotate(225deg)}
+.sprogv summary:hover span,.sprogv li>a:hover span{text-decoration:underline;text-underline-offset:.25em}
+.sprogv ul{position:absolute;top:calc(100% + 4px);right:-10px;z-index:32;min-width:168px;padding:6px;background:#fff;color:var(--navy);border-radius:3px;box-shadow:0 18px 36px -12px rgba(7,20,43,.4),0 0 0 1px var(--rule)}
+.sprogv li>*{gap:9px;padding:0 12px;border-radius:2px;font-size:16px}
+.sprogv li .flag{box-shadow:0 0 0 1px rgba(11,31,63,.18)}
+.sprogv li>a:hover{background:var(--mist);text-decoration:none}
+.sprogv li>b,.sprogr li>b{font-weight:600}
+.sprogv li>b::after{content:"";width:5px;height:10px;margin:-3px 3px 0 auto;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:rotate(45deg)}
+.top .sprogv ul :focus-visible{outline-color:var(--navy);outline-offset:-3px}
+@media (max-width:900px){
+  .hj .sprogv{display:none}
+  .nav-spr{padding:6px 0}
+  .sprogr ul{display:flex;gap:26px}
+  .top nav .sprogr li>*{gap:10px;text-decoration:none}
+  .sprogr .flag{width:25px;height:18px}
+  .sprogr b span{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}
+}
+@media (prefers-reduced-motion:reduce){.sprogv summary::after{transition:none}}
