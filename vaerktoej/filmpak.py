@@ -43,7 +43,7 @@ def pak(kilde, navn, slags):
         ['-c:v', 'libx264', '-profile:v', 'high', '-pix_fmt', 'yuv420p', '-preset', 'slow', '-crf', '23' if slags == 'l' else '25']
     with tempfile.TemporaryDirectory() as t:
         koer('ffmpeg', '-v', 'error', '-y', '-i', fil, '-an', *kode, '-frag_duration', str(int(STYKKE * 1e6)),
-             '-movflags', '+empty_moov+default_base_moof+negative_cts_offsets+skip_trailer', t + '/f.mp4')
+             '-movflags', '+empty_moov+default_base_moof+negative_cts_offsets+global_sidx', t + '/f.mp4')
         film = open(t + '/f.mp4', 'rb').read()
         koer('ffmpeg', '-v', 'error', '-y', '-i', fil, '-frames:v', '1', '-vf',
              'scale=%d:-2:flags=lanczos' % (1600 if slags == 'l' else 960),
