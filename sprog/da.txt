@@ -196,23 +196,8 @@ Jessens Mole 1<br>5700 Svendborg
 Office
 Kontor
 
-Nordic Marine Consult A/S<br>Jessens Mole 1<br>5700 Svendborg<br>Denmark
-Nordic Marine Consult A/S<br>Jessens Mole 1<br>5700 Svendborg<br>Danmark
-
-Show on map
-Vis på kort
-
-The firm
-Firmaet
-
 Privacy and cookies
 Privatliv og cookies
-
-This website sets no cookies. <a>Read more</a>
-Hjemmesiden sætter ingen cookies. <a>Læs mere</a>
-
-Background film: Adobe Stock
-Baggrundsfilm: Adobe Stock
 
 # ===== insurers.html =====
 
@@ -1376,9 +1361,6 @@ Brand om bord på vindmølleserviceskibet.
 We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
 Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
 
-Independent surveyors based in Svendborg, Denmark. Damage surveys of ships and of machinery on land, for insurers, owners and lawyers.
-Uafhængige surveyors med kontor i Svendborg. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater.
-
 Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 2,800 surveys since 2001. Preliminary report within 48 hours.
 Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 2.800 besigtigelser siden 2001. Foreløbig melding inden for 48 timer.
 
@@ -2318,3 +2300,20 @@ Flere billeder fra vores arbejde til søs
 
 More photos from our work on land
 Flere billeder fra vores arbejde på land
+
+# Sidefod i tre dele
+
+Jessens Mole 1, 5700 Svendborg, Denmark
+Jessens Mole 1, 5700 Svendborg
+
+Footer
+Sidefod
+
+This website sets no cookies. <a>Privacy and cookies</a>
+Hjemmesiden sætter ingen cookies. <a>Privatliv og cookies</a>
+
+Background film
+Baggrundsfilm
+
+The background film on this website is licensed from Adobe Stock.
+Baggrundsfilmen på hjemmesiden er licenseret fra Adobe Stock.

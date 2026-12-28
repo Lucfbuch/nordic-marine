@@ -466,31 +466,17 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 
 /* footer */
 .foot .wrap{display:block;padding-top:clamp(56px,9vh,88px);padding-bottom:0}
-.f-top{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));gap:40px clamp(24px,3.2vw,56px)}
 .f-om img{width:300px}
-.f-om p{margin-top:22px;max-width:23em;font-size:16px;line-height:1.55}
 .foot h2{font:600 16px/1.3 Franklin,"Libre Franklin",Arial,sans-serif;color:#fff;margin-bottom:12px}
-.foot .kol ul{display:block}
-.foot .kol li,.foot address{font-size:16px;line-height:1.5;font-style:normal}
-.foot .kol li{padding:5px 0}
-.foot address{padding:5px 0 3px}
 .foot a{color:#fff;text-decoration:underline;text-decoration-color:rgba(255,255,255,.35);text-underline-offset:.22em}
 .foot a:hover{text-decoration-color:#fff}
 .foot .f-bund{display:flex;flex-wrap:wrap;gap:6px 32px;margin-top:clamp(44px,7vh,72px);padding:22px 0 26px;border-top:1px solid rgba(255,255,255,.16);font-size:14px}
 .by + .by{padding-top:0}
-@media (max-width:1100px){
-  .f-top{grid-template-columns:repeat(4,minmax(0,1fr))}
-  .f-om{grid-column:1/-1}
-}
 @media (max-width:679px){
-  .f-top{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px}
-  .f-om img{width:260px}
-  .foot .kol li{padding:8px 0}
   .foot .f-bund{flex-direction:column;gap:8px}
 }
 .intro p + p{margin-top:14px}
 figcaption{max-width:30em}
-@media (max-width:679px){.foot .kol a[href="mailto:info@nordic-marine.dk"]{white-space:nowrap;font-size:15px}}
 
 /* front page: before the repair, words left and the firm's own photo right */
 .faar .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,430px);gap:40px clamp(40px,8vw,130px);align-items:center}
@@ -513,9 +499,6 @@ figcaption{max-width:30em}
 .faces small{display:block;font-size:15px;line-height:1.4;color:#46546C}
 @media (max-width:679px){
   .faces img{grid-row:1/5}
-  .foot .kol li{padding:0}
-  .foot .kol a{display:inline-block;padding:10px 0}
-  .foot address{padding:10px 0 0}
   .kort a::after{background:linear-gradient(to top,rgba(7,20,43,.9),rgba(7,20,43,.45))}
 }
 .alt a,.contact p .nb{display:inline-block;padding:10px 0}
@@ -768,11 +751,6 @@ main .nb,main a[href^="tel:"],main .btn,main .go,main .acts,main .folk,main .fac
 .intro .stor + p{margin-top:16px}
 main p,main dd,main figcaption{text-wrap:pretty}
 
-/* Footer numbers: label on its own line above each number, on every width */
-.foot .kol li.nr span{display:block;font-size:14px;line-height:1.4;color:#AEBBD0}
-.foot .kol li.nr{padding:5px 0 7px}
-.foot .kol li.nr a{font-size:17px}
-@media (max-width:900px){.foot .kol li.nr{padding:10px 0 2px}.foot .kol li.nr a{padding:2px 0 8px}}
 /* Bold address lines keep full-height figures */
 .contact dd,.kontakt dd{font-family:Franklin,"Libre Franklin",Arial,sans-serif}
 
@@ -808,7 +786,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (max-width:679px){.hoved.lav{padding:16px 0 12px}}
 @media (max-width:359px){.ord .slogan,[data-start] .ord .slogan{font-size:11.5px}}
 /* The narrowest phones (320 px): nothing wider than the screen */
-@media (max-width:359px){.big{font-size:35px}.f-top .f-om + .kol{grid-column:1/-1}.foot .kol a[href="mailto:info@nordic-marine.dk"]{font-size:14px}}
+@media (max-width:359px){.big{font-size:35px}}
 
 /* From the browser test, 27 December */
 /* Phone on its side: the open menu scrolls inside the screen */
@@ -830,7 +808,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .ord-stor{padding:clamp(88px,14vh,150px) 0}
 .crew{padding:clamp(88px,14vh,150px) 0 clamp(72px,11vh,120px)}
 @media (min-width:680px){.sag li{grid-template-columns:9rem minmax(0,1fr)}}
-@media (max-width:359px){.foot .kol a{overflow-wrap:anywhere}}
 .sag time,.sag li b,.tid b,.big,.nb{font-variant-numeric:lining-nums tabular-nums}
 .fotos{padding-bottom:clamp(80px,12vh,130px)}
 .sagkort{padding-bottom:clamp(88px,13vh,140px)}
@@ -1079,7 +1056,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (min-width:901px){:root{--head:96px}.top .logo.gl img{height:78px}}
 .f-om img.gl{width:128px;height:auto;border-radius:3px}
 .f-om .f-slogan{margin-top:16px;font-size:15px;color:#fff;text-wrap:balance}
-.f-om .f-slogan + p{margin-top:12px}
 
 /* Front page opening with two sides, at sea and on land. The tabs change the list and the film behind it. */
 .start.tosidet{display:grid;grid-template-columns:minmax(0,1fr);align-content:end;gap:30px;padding:44px var(--pad) 28px}
@@ -1157,13 +1133,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .und-p .und-alt{margin-top:12px;padding-top:14px;line-height:1.5}
   html:not(.js) .und-k{display:none}
 }
-
-/* Footer with the pages at sea and on land */
-.f-top{grid-template-columns:minmax(0,1.3fr) repeat(5,minmax(0,1fr));gap:40px clamp(20px,2.4vw,44px)}
-.foot .kol address{margin-top:14px}
-.foot .kol address + ul{margin-top:2px}
-@media (max-width:1180px){.f-top{grid-template-columns:repeat(3,minmax(0,1fr))}.f-om{grid-column:1/-1}}
-@media (max-width:679px){.f-top{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Links to the other areas, in two groups */
 nav.andre .wrap{display:grid;gap:14px}
@@ -1308,7 +1277,6 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 @media (max-width:1000px){.hele .tegnf b{flex:1 1 0;min-width:0;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}}
 @media (max-width:419px){.hele .tegnf{column-gap:8px}.hele .tegnf li{gap:8px}.hele .tegnf b{font-size:15.5px}}
 @media (max-width:359px){.acts .btn{padding-left:14px;padding-right:14px;font-size:15px}}
-@media (min-width:680px){.foot .kol li{padding:1px 0}.foot .kol li.nr{padding:5px 0 3px}.foot .kol a{display:inline-block;padding:5px 0}}
 @media (min-width:901px) and (max-width:960px){.top{gap:14px}.top nav{gap:14px}.hj{gap:12px}}
 
 /* Cases: eight cases, each with what the photo shows */
@@ -1321,3 +1289,30 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .otte h3{margin:6px 0 8px;font-size:clamp(22px,1.9vw,28px);line-height:1.2}
 .otte p{margin:0;max-width:34em}
 @media (max-width:679px){.otte{grid-template-columns:minmax(0,1fr);gap:40px}.otte .k{margin-top:14px}}
+
+/* Footer in three calm parts: logo and slogan, contact, a few links. The rest is on the bottom line */
+.f-tre{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,5vw,88px);align-items:start}
+.f-tre ul{display:block}
+.f-tre li,.f-tre address,.f-tre dd{font-size:16px;line-height:1.5;font-style:normal}
+.f-tre a{display:inline-block;padding:5px 0}
+.f-kon .f-mail a{font-size:19px;padding-top:0}
+.f-kon dl{margin:8px 0 0}
+.f-kon dl div{display:flex;align-items:baseline;gap:12px}
+.f-kon dt{flex:0 0 6.6em;font-size:14px;line-height:1.4;color:#AEBBD0}
+.f-kon dd{margin:0}
+.f-kon address{margin-top:12px;color:var(--pale)}
+.f-led{display:grid;grid-template-columns:repeat(2,max-content);gap:0 clamp(28px,4vw,64px)}
+.f-led li:first-child a{padding-top:0}
+@media (min-width:680px){.foot .f-bund li:last-child{margin-left:auto}}
+@media (max-width:1000px){.f-tre{grid-template-columns:repeat(2,minmax(0,1fr))}.f-om{grid-column:1/-1}}
+@media (max-width:679px){
+  .f-tre{grid-template-columns:minmax(0,1fr);gap:30px}
+  .f-tre a{padding:10px 0}
+  .f-kon dl{margin-top:2px}
+  .f-kon dl div{align-items:center}
+  .f-led{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+  .f-led li:first-child a{padding-top:10px}
+}
+.foot .f-bund{align-items:center}
+.foot .f-bund a{display:inline-block;padding:4px 0}
+@media (max-width:679px){.foot .f-bund{align-items:flex-start;gap:4px}.foot .f-bund li{padding:4px 0}.foot .f-bund a{padding:8px 0}}
