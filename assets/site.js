@@ -10,10 +10,9 @@
       assets=document.currentScript.src.replace(/site\.js.*$/,'');
 
   /* Films. One plays at a time: the one that fills most of the screen. */
-  var small=matchMedia('(max-width: 760px)').matches,
-      still=matchMedia('(prefers-reduced-motion: reduce)'),
+  var still=matchMedia('(prefers-reduced-motion: reduce)'),
       saver=!!(navigator.connection&&navigator.connection.saveData),
-      paused=still.matches||saver, films=[];
+      paused=still.matches||saver, films=[], ready=false;
 
   $$('video[data-film]').forEach(function(v){
     var f={v:v,box:v.parentNode,panel:v.closest('.panel'),side:v.closest('.scene[data-side]'),px:0};
@@ -21,31 +20,9 @@
     v.addEventListener('playing',function(){v.classList.add('on')});
     films.push(f);
   });
-  /* Films and stills lie together in one file per screen size. Each part is fetched when it is needed. */
-  /* If film.js did not load, the page still works: stills and films are left out, the menu and the rest run */
-  var FILM=window.FILM||{pos:{large:{},small:{}},still:{}}, size=small?'small':'large', parts={};
-  function part(name,type){
-    if(!parts[name]){
-      var p=FILM.pos[size][name];
-      if(!p)return Promise.reject(new Error('no film data'));
-      parts[name]=fetch(assets+'film/'+size+'.bin?v=3',{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
-        if(!r.ok)throw new Error(r.status);
-        return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
-      }).then(function(b){return URL.createObjectURL(new Blob([b],{type:type}))});
-      parts[name].catch(function(){delete parts[name]});
-    }
-    return parts[name];
-  }
-  function load(f){
-    if(f.asked)return;
-    f.asked=true;
-    part(f.v.dataset.film,'video/mp4').then(function(u){f.v.src=u;sync()},function(){f.asked=false});
-  }
-  function picture(img){
-    var n=img.dataset.still;
-    if(FILM.still[n])img.src=FILM.still[n];
-    else part('s-'+n,'image/webp').then(function(u){img.src=u},function(){});
-  }
+  /* Fetching and starting films is done by film.js. If it did not load, the page still works: stills and films are left out, the menu and the rest run */
+  var none=function(){}, FILM=window.FILM||{still:none,play:none,pause:none,after:none};
+  function picture(img){FILM.still(img.dataset.still,img)}
   var near='IntersectionObserver' in window&&new IntersectionObserver(function(es){
     es.forEach(function(e){if(e.isIntersecting){near.unobserve(e.target);picture(e.target)}});
   },{rootMargin:'900px 0px'});
@@ -70,11 +47,10 @@
     });
     films.forEach(function(f){
       if(f===best&&!paused&&!document.hidden){
-        load(f);
-        if(!f.v.getAttribute('src'))return;
-        var p=f.v.play();
-        if(p)p.catch(function(e){if(e.name==='NotAllowedError'&&!paused){setPaused(true);sync()}});
-      }else if(!f.v.paused)f.v.pause();
+        FILM.play(f.v,f.v.dataset.film,function(){if(!paused){setPaused(true);sync()}});
+        /* The film behind the other tab is made ready, so that it starts at once when the tab is chosen */
+        if(f.side&&!ready){ready=true;FILM.after(f.v.dataset.film,films.filter(function(o){return o.side&&o!==f}).map(function(o){return [o.v,o.v.dataset.film,o.side.querySelector('img[data-still]')]}))}
+      }else FILM.pause(f.v);
     });
   }
   if('IntersectionObserver' in window){
