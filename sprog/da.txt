@@ -151,9 +151,6 @@ Stævnen af et skib i dok med en dyb, lodret bule i pladerne
 Indented bow, in dock
 Indtrykket stævn, i dok
 
-Confidentiality
-Fortrolighed
-
 We do not publish who we work for.
 Vi offentliggør ikke, hvem vi arbejder for.
 
@@ -676,9 +673,6 @@ Kontoret på Jessens Mole
 
 Who calls us
 Hvem ringer til os
-
-You will find no client list and no client logos on this website, and cases are described without naming the client.
-Du finder hverken kundeliste eller kundelogoer på denne side, og sager er beskrevet uden kundens navn.
 
 # ===== contact.html =====
 
@@ -2107,3 +2101,29 @@ Svejsning ved foden af en lastbilkran, sprøjtet hvid til revneprøvning
 
 Truck crane, sprayed for crack testing
 Lastbilkran, sprøjtet til revneprøvning
+
+# Forsiden: det mørke felt med fakta
+
+The firm in short
+Firmaet kort
+
+More than 2,800 surveys since 2001.
+Over 2.800 besigtigelser siden 2001.
+
+Surveyors
+Surveyors
+
+Three marine engineers with seagoing experience.
+Tre maskinmestre med søerfaring.
+
+By email within 48 hours, when the insurer asks for one.
+På mail inden for 48 timer, når forsikringsselskabet beder om det.
+
+Countries so far
+Lande indtil nu
+
+Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
+Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
+
+We do not name our clients.
+Vi nævner ikke vores kunder.

@@ -1270,3 +1270,12 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .skader em{display:inline-block;margin-top:10px;font-style:normal;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
 .skader li a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
 @media (max-width:760px){.skader{padding-bottom:64px}.skader ul{grid-template-columns:1fr;gap:34px}.skader img{aspect-ratio:16/9}}
+
+/* Front page: the dark field with the firm's facts */
+.ord-stor.fakta dl{margin:clamp(30px,5vh,52px) 0 0;max-width:38em}
+.ord-stor.fakta dl div{display:grid;grid-template-columns:11.5em minmax(0,1fr);gap:4px 24px;padding:16px 0;border-top:1px solid rgba(255,255,255,.24)}
+.ord-stor.fakta dl div:last-child{border-bottom:1px solid rgba(255,255,255,.24)}
+.ord-stor.fakta dt{font-size:16px;line-height:1.5;color:var(--pale)}
+.ord-stor.fakta dd{margin:0;font-size:clamp(18px,1.4vw,20px);line-height:1.5;color:#fff}
+.ord-stor.fakta p.lille{margin-top:22px;font-size:17px}
+@media (max-width:679px){.ord-stor.fakta dl div{grid-template-columns:1fr}}
