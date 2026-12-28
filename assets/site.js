@@ -178,17 +178,22 @@
           c=t.querySelector('li[data-d="'+d+'"]').getBoundingClientRect(), x=r.left+r.width/2-o.left, y=c.top-o.top-13;
       streg.setAttribute('d','M'+Math.min(c.left-o.left,x)+' '+y+'H'+Math.max(c.right-o.left,x)+'M'+x+' '+y+'V'+(r.bottom-o.top));
       streg.getBoundingClientRect();leder.classList.add('on');
+      /* a photo of the part lies over the quiet side of the drawing */
+      var fo=t.querySelector('li[data-d="'+d+'"] figure');
+      if(fo&&matchMedia('(min-width:1001px)').matches){var sk=t.querySelector('.skib').getBoundingClientRect();fo.style.top=(sk.top-o.top)+'px';fo.style.width=Math.round((r.top-sk.top-54)*1.25)+'px'}else if(fo)fo.style.width='';
     }
     $$('li[data-d]',t).forEach(function(e){
-      var d=e.getAttribute('data-d'), finger=false;
+      var d=e.getAttribute('data-d'), finger=false, foto=e.querySelector('figure');
+      if(foto)e.tabIndex=0;
       e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch')vis(d)});
       e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
       e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')});
       e.addEventListener('click',function(ev){
         if(!finger||ev.target.closest('a'))return;
+        if(foto)e.classList.toggle('aaben');
         /* phone: the drawing is brought back into view before the part is drawn up */
-        var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=b.top<over;
+        var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=!foto&&b.top<over;
         if(vent){vis('');scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
         setTimeout(function(){vis(d)},vent&&!still.matches?450:0);
         /* phone: the text under a wide drawing brings its part into view */

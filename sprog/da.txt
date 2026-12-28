@@ -1217,3 +1217,21 @@ Vindmøller og kraftværker
 
 Damage surveys for insurers and owners.
 Skadebesigtigelse for forsikringsselskaber og ejere.
+
+Point at a text to see a photo of the part.
+Hold musen over en tekst for at se et foto af delen.
+
+Tap a text to see a photo of the part.
+Tryk på en tekst for at se et foto af delen.
+
+Rotor lifted off the turbine by crane
+Rotoren løftes af møllen med kran
+
+Main shaft with bearing housing
+Hovedaksel med lejehus
+
+Gearbox, dismantled
+Gearkasse, skilt ad
+
+Burnt generator windings
+Brændte viklinger i en generator
