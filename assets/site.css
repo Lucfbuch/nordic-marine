@@ -1083,7 +1083,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .top nav{align-items:stretch}
   .und{display:grid;grid-template-columns:minmax(0,1fr) 56px;align-items:stretch}
   .und-k{width:56px;height:55px;margin:0;border-bottom:1px solid var(--rule)}
-  .und-k.tekst{grid-column:1/-1;width:100%;justify-content:space-between;padding:0 21px 0 0;font-size:20px;text-align:left}
+  .und-k.tekst{grid-column:1/-1;width:100%;justify-content:space-between;padding:0 24.5px 0 0;font-size:20px;text-align:left}
   .und-p{grid-column:1/-1;padding:4px 0 14px;border-bottom:1px solid var(--rule)}
   .und.aaben .und-p,html:not(.js) .und-p{display:block}
   .und-p>div{margin-top:14px}
