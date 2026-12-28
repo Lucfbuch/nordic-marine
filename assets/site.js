@@ -3,11 +3,14 @@
 
   /* The few words this script writes itself, per language */
   var TEKST={
-        en:{play:'Play film',pause:'Pause film',copied:'Copied',close:'Close',menu:'Menu'},
-        da:{play:'Afspil film',pause:'Stop film',copied:'Kopieret',close:'Luk',menu:'Menu'}
+        en:{play:'Play film',pause:'Pause film',copied:'Copied',close:'Close',menu:'Menu',prev:'Previous',next:'Next'},
+        da:{play:'Afspil film',pause:'Stop film',copied:'Kopieret',close:'Luk',menu:'Menu',prev:'Forrige',next:'Næste'}
       }, ord=TEKST[root.lang]||TEKST.en,
       /* The other languages lie in their own folder, so the address of assets/ is taken from this script */
       assets=document.currentScript.src.replace(/site\.js.*$/,'');
+
+  /* Phone: the layout in telefon.css */
+  var tlf=matchMedia('(max-width: 679px)');
 
   /* Films. One plays at a time: the one that fills most of the screen. */
   var still=matchMedia('(prefers-reduced-motion: reduce)'),
@@ -50,7 +53,7 @@
       if(f===best&&!paused&&!document.hidden){
         FILM.play(f.v,f.v.dataset.film,function(){if(!paused){setPaused(true);sync()}});
         /* The film behind the other tab is made ready, so that it starts at once when the tab is chosen */
-        if(f.side&&!ready){ready=true;FILM.after(f.v.dataset.film,films.filter(function(o){return o.side&&o!==f}).map(function(o){return [o.v,o.v.dataset.film,o.side.querySelector('img[data-still]')]}))}
+        if(f.side&&!ready&&!tlf.matches){ready=true;FILM.after(f.v.dataset.film,films.filter(function(o){return o.side&&o!==f}).map(function(o){return [o.v,o.v.dataset.film,o.side.querySelector('img[data-still]')]}))}
       }else FILM.pause(f.v);
     });
   }
@@ -71,7 +74,7 @@
 
   /* The opening has two sides, at sea and on land. A tab shows its list and the film behind it.
      From 681 px only the two tabs are there at first: pointing at one shows its film, a click unfolds its list above it (.valgt),
-     and one more click folds it away. On phones the first list is open from the start. */
+     and one more click folds it away. Phones show both lists, one after the other, and no tabs. */
   var two=document.querySelector('.tosidet');
   if(two){
     var tabs=$$('[role=tab]',two), box=two.querySelector('.hvor'), first=matchMedia('(min-width: 681px)'), turn=0;
@@ -80,7 +83,7 @@
     var choose=function(yes){box.classList.toggle('valgt',yes);tell()};
     var side=function(s,focus){
       tabs.forEach(function(t){var on=t.dataset.side===s;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;if(on&&focus)t.focus()});
-      $$('[role=tabpanel]',two).forEach(function(x){x.hidden=x.dataset.side!==s});
+      $$('[role=tabpanel]',two).forEach(function(x){x.hidden=!tlf.matches&&x.dataset.side!==s});
       tell();
       /* The film on screen stays until the first picture of the other one has come, so the opening is never empty */
       var i=two.querySelector('.scene[data-side="'+s+'"] img[data-still]'), n=++turn;
@@ -112,13 +115,15 @@
       choose(false);tabs.forEach(function(t){if(t.tabIndex===0)t.focus()});
     });
     if(first.addEventListener)first.addEventListener('change',tell);
-    side(/[?&]side=land\b/.test(location.search)?'land':'sea');
+    /* A phone shows both lists under one film (telefon.css) */
+    side(!tlf.matches&&/[?&]side=land\b/.test(location.search)?'land':'sea');
+    if(tlf.addEventListener)tlf.addEventListener('change',function(){side('sea')});
     if(/[?&]side=/.test(location.search))choose(true);
     /* The first picture of the other side is fetched as soon as the film on screen plays */
-    $$('.scene > video',two).forEach(function(v){v.addEventListener('playing',function(){
+    if(!tlf.matches)$$('.scene > video',two).forEach(function(v){v.addEventListener('playing',function(){
       $$('.scene > img[data-still]',two).forEach(function(i){if(!i.getAttribute('src'))picture(i)});
     },{once:true})});
-    $$('.scene[data-side]',two).forEach(rows);
+    if(!tlf.matches)$$('.scene[data-side]',two).forEach(rows);
   }
 
   /* Each row in the two lists has a film of its own, laid over the film of its side (data-k on the row and on the layer).
@@ -292,7 +297,19 @@
     function vis(d){
       t.setAttribute('data-on',d);
       $$('[data-d]',t).forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)});
-      knapper.forEach(function(k){var on=k.getAttribute('data-d')===d;k.setAttribute('aria-selected',on);k.tabIndex=on?0:-1});
+      knapper.forEach(function(k){var on=k.getAttribute('data-d')===d;k.setAttribute(tlf.matches?'aria-expanded':'aria-selected',on);k.tabIndex=on||tlf.matches?0:-1});
+      if(!d)t.removeAttribute('data-on');
+    }
+    /* Computer: tabs, one part always shown. Phone: rows that open and close, all closed from the start */
+    function form(){
+      var f=tlf.matches;
+      if(f)kn.removeAttribute('role');else kn.setAttribute('role','tablist');
+      knapper.forEach(function(k){
+        k.removeAttribute(f?'aria-selected':'aria-expanded');
+        if(f)k.removeAttribute('role');else k.setAttribute('role','tab');
+        var p=document.getElementById(k.id+'-f');if(p)p.setAttribute('role',f?'group':'tabpanel');
+      });
+      vis(f?'':'A');
     }
     $$('li',ul).forEach(function(li){
       var d=li.getAttribute('data-d'), k=document.createElement('button'), p=document.createElement('div'), tx=document.createElement('div'), id='del-'+nr+'-'+d;
@@ -301,16 +318,45 @@
       p.id=id+'-f';p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',id);p.setAttribute('data-d',d);
       p.appendChild(tx);
       [].slice.call(li.children).forEach(function(e){(e.tagName==='FIGURE'?p:tx).appendChild(e)});
-      k.addEventListener('click',function(){vis(d)});
+      k.addEventListener('click',function(){vis(tlf.matches&&t.getAttribute('data-on')===d?'':d)});
       kn.appendChild(k);fe.appendChild(p);knapper.push(k);
     });
     kn.addEventListener('keydown',function(e){
-      var n=/^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0, i=knapper.indexOf(document.activeElement);
+      var n=tlf.matches?0:/^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0, i=knapper.indexOf(document.activeElement);
       if(!n||i<0)return;
       e.preventDefault();var x=knapper[(i+n+knapper.length)%knapper.length];x.focus();x.click();
     });
     ul.parentNode.insertBefore(kn,ul);ul.parentNode.insertBefore(fe,ul);ul.remove();
-    t.classList.add('deles');vis('A');
+    t.classList.add('deles');form();if(tlf.addEventListener)tlf.addEventListener('change',form);
+  });
+
+  /* Phone: long rows show their heading, and a tap opens the text. On a computer the rows are plain text again */
+  var foldes=$$('.tegn~.luft .rows>div,.svar>div:nth-child(odd)').filter(function(d){return !d.querySelector('dt a, details')});
+  function folder(){
+    foldes.forEach(function(d,i){
+      var dt=d.querySelector('dt'), dd=d.querySelector('dd'), k=dt.querySelector('.fold');
+      if(tlf.matches&&!k){
+        k=document.createElement('button');k.type='button';k.className='fold';
+        while(dt.firstChild)k.appendChild(dt.firstChild);
+        dt.appendChild(k);dd.id=dd.id||'fold-'+i;k.setAttribute('aria-controls',dd.id);k.setAttribute('aria-expanded',false);dd.classList.add('lukket');
+        k.addEventListener('click',function(){var on=dd.classList.toggle('lukket');k.setAttribute('aria-expanded',!on)});
+      }else if(!tlf.matches&&k){
+        while(k.firstChild)dt.appendChild(k.firstChild);
+        k.remove();dd.classList.remove('lukket');
+      }
+    });
+  }
+  if(foldes.length){folder();if(tlf.addEventListener)tlf.addEventListener('change',folder)}
+
+  /* Phone: arrows beside the heading for the row of photos that is swiped */
+  $$('.sagr').forEach(function(ul){
+    var d=document.createElement('div');d.className='pil kun-tlf';
+    [['\u2190',ord.prev,-1],['\u2192',ord.next,1]].forEach(function(x){
+      var b=document.createElement('button');b.type='button';b.textContent=x[0];b.setAttribute('aria-label',x[1]);
+      b.addEventListener('click',function(){ul.scrollBy({left:x[2]*(ul.firstElementChild.offsetWidth+12),behavior:still.matches?'auto':'smooth'})});
+      d.appendChild(b);
+    });
+    ul.parentNode.insertBefore(d,ul);
   });
 
   /* The ship with twenty numbers on Services: the text under the drawing draws up its part in red, by pointer, keyboard or tap */

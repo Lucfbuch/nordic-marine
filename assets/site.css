@@ -1438,6 +1438,9 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .ejer .rows{margin-top:clamp(48px,8vh,80px)}
 @media (max-width:679px){.ejer .par{grid-template-columns:minmax(0,1fr)}}
 
+/* Only on phones (assets/telefon.css shows them) */
+.kun-tlf{display:none}
+
 /* Phones and tablets: write to us from the header, next to the call button */
 .hj .brev{display:none}
 @media (max-width:900px){
