@@ -2,7 +2,7 @@
    name-l1.bin holds the still and the first second and a half, name-l2.bin the rest (l for computers, m for phones).
    The first file is enough to begin; the rest streams in while the film plays. */
 window.FILM=(function(){
-  var V='a220fb99', base=document.currentScript.src.replace(/film\.js.*$/,''), F0=window.FILM0||{}, first=F0.n, not=F0.not,
+  var V='39c6fe7b', base=document.currentScript.src.replace(/film\.js.*$/,''), F0=window.FILM0||{}, first=F0.n, not=F0.not,
       con=navigator.connection||{}, still=matchMedia('(prefers-reduced-motion: reduce)'),
       kind=F0.k||(matchMedia('(max-width: 760px)').matches||con.downlink<4?'m':'l'),
       MS=window.ManagedMediaSource||window.MediaSource, managed=!!window.ManagedMediaSource,

@@ -43,6 +43,7 @@
     films.forEach(function(f){
       if(f.panel&&!f.panel.classList.contains('open'))return;
       if(f.side&&!f.side.classList.contains('paa'))return;
+      if(f.covered)return;
       if(f.px>60&&(!best||f.px>best.px))best=f;
     });
     films.forEach(function(f){
@@ -91,6 +92,102 @@
       });
     });
     side(/[?&]side=land\b/.test(location.search)?'land':'sea');
+    $$('.scene[data-side]',two).forEach(rows);
+  }
+
+  /* Each row in the two lists has a film of its own, laid over the film of its side (data-k on the row and on the layer).
+     With a mouse the film follows the row that is pointed at. Without one the films follow each other, and a line runs under the row. */
+  function rows(scene){
+    var list=document.getElementById('p-'+scene.dataset.side), lis=$$('li[data-k]',list), layers={}, mouse=matchMedia('(hover: hover)').matches,
+        wide=matchMedia('(min-width: 1024px)').matches, main=films.filter(function(f){return f.side===scene})[0],
+        base=main&&main.v.dataset.film, order=[], now=base, held=false, timer, seen=true;
+    if(!base||!lis.length)return;
+    $$('.lag[data-k]',scene).forEach(function(el){
+      var k=el.dataset.k, l=layers[k]={k:k,el:el,img:el.querySelector('img'),v:el.querySelector('video')};
+      /* The yacht is seen from above where the picture is wide and bow on where it is tall */
+      l.film=k==='yacht'&&!wide?'yachtb':k;
+      l.v.muted=true;
+      l.v.addEventListener('playing',function(){l.v.classList.add('on')});
+      /* These two do not loop by themselves: the end fades to the first picture */
+      if(k==='yacht'||k==='crane')l.v.addEventListener('timeupdate',function(){
+        var t=l.v.currentTime, d=l.v.duration;
+        if(d&&isFinite(d)&&d-t<.9)l.v.classList.remove('on');
+        else if(t>.05&&t<1&&!l.v.paused)l.v.classList.add('on');
+      });
+    });
+    lis.forEach(function(li){order=order.concat(li.dataset.k.split(' '))});
+    function shown(){return scene.classList.contains('paa')&&seen&&!document.hidden}
+    /* The starts of these films are fetched once film n has all come */
+    function ready(n,ks){
+      FILM.after(n,ks.filter(function(k){return layers[k]&&!layers[k].s}).map(function(k){var l=layers[k];l.s=true;return [l.v,l.film,l.img]}));
+    }
+    function name(k){return layers[k]?layers[k].film:k}
+    function start(l){
+      if(!l.s){l.s=true;FILM.still(l.film,l.img)}
+      if(!paused&&shown())FILM.play(l.v,l.film,null,function(){return now===l.k});
+    }
+    function play(){
+      Object.keys(layers).forEach(function(k){
+        if(k===now&&shown()&&!paused)start(layers[k]);else FILM.pause(layers[k].v);
+      });
+    }
+    function show(k){
+      if(k!==base&&!layers[k])return;
+      var change=k!==now, l=layers[k];
+      now=k;
+      Object.keys(layers).forEach(function(n){layers[n].el.classList.toggle('vis',n===k)});
+      if(l){
+        if(change&&(k==='yacht'||k==='crane')&&l.v.currentTime>0){l.v.classList.remove('on');l.v.currentTime=0}
+        start(l);
+      }else if(main.covered){main.covered=false;sync()}
+      /* The film that is covered runs on until the fade is over */
+      setTimeout(function(){if(now===k){play();if(l&&!main.covered){main.covered=true;sync()}}},held?600:1500);
+      if(!mouse&&!paused)lis.forEach(function(li){
+        li.classList.remove('nu');
+        if(li.dataset.k.split(' ').indexOf(k)>-1){li.style.setProperty('--tid',time(k)+'ms');void li.offsetWidth;li.classList.add('nu')}
+      });
+    }
+    function time(k){return k==='yacht'?7000:8000}
+    /* On a pointed row with two films they take turns. Without a mouse all films of the side do. */
+    function next(){
+      var li=held&&lis.filter(function(x){return x.dataset.k.split(' ').indexOf(now)>-1})[0], r=held?(li?li.dataset.k.split(' '):[]):mouse?[]:order;
+      return r.length>1?r[(r.indexOf(now)+1)%r.length]:null;
+    }
+    function run(){
+      clearTimeout(timer);
+      var n=next();
+      if(!n||paused)return;
+      /* The start of the next film is fetched while this one plays */
+      if(!mouse&&shown())ready(name(now),[n]);
+      timer=setTimeout(function(){if(shown()){if(!held)scene.classList.remove('pegt');show(n)}run()},time(now));
+    }
+    lis.forEach(function(li){
+      var hold=function(){
+        var k=li.dataset.k.split(' ');
+        if(held&&k.indexOf(now)>-1)return;
+        held=true;scene.classList.add('pegt');show(k[0]);run();
+      };
+      if(mouse)li.addEventListener('pointerenter',hold);
+      li.addEventListener('focusin',function(e){if(e.target.matches(':focus-visible'))hold()});
+    });
+    function let_go(){if(!held)return;held=false;if(mouse)show(base);run()}
+    if(mouse)list.addEventListener('pointerleave',let_go);
+    list.addEventListener('focusout',function(e){if(!list.contains(e.relatedTarget))let_go()});
+    var on=scene.classList.contains('paa');
+    new MutationObserver(function(){
+      if(scene.classList.contains('paa')===on)return;
+      on=!on;
+      if(on)begin();
+      if(mouse&&!held&&now!==base)show(base);
+      else if(on&&!mouse){show(now);run()}
+      play();
+    }).observe(scene,{attributes:true,attributeFilter:['class']});
+    document.addEventListener('visibilitychange',play);
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){var s=es[es.length-1].intersectionRatio>.3;if(s!==seen){seen=s;play()}},{threshold:[0,.3,.6]}).observe(scene);
+    /* With a mouse the first moments of every film of the side are made ready, once the film on screen has all come */
+    var begun=false;
+    function begin(){if(!begun&&mouse){begun=true;ready(base,Object.keys(layers))}}
+    if(scene.classList.contains('paa')){begin();if(!mouse){show(base);run()}}
   }
 
   /* Panels. One is always open. */
