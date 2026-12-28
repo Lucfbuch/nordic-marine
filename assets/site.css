@@ -1094,7 +1094,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
   html:not(.js) .und-k{display:none}
 }
 
-.forloeb{margin-top:26px}
 
 /* Services: every area page, at sea and on land */
 .omraader{padding:clamp(34px,4.4vw,64px) 0 clamp(20px,3vw,40px)}
@@ -1439,6 +1438,9 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .ejer .rows{margin-top:clamp(48px,8vh,80px)}
 @media (max-width:679px){.ejer .par{grid-template-columns:minmax(0,1fr)}}
 
+/* Only on phones (assets/telefon.css shows them) */
+.kun-tlf{display:none}
+
 /* Phones and tablets: write to us from the header, next to the call button */
 .hj .brev{display:none}
 @media (max-width:900px){
@@ -1529,3 +1531,24 @@ main p,main dd,main figcaption{text-wrap:pretty}
 /* "Not on the list?" / "Damage to something else?": red, the same everywhere (Lucas 28/12 2026) */
 .omraader-alt{font-size:18px}
 .omraader-alt b,.andet p b,.hele .tegnf li.alt b{color:var(--red);font-size:20px;font-weight:600}
+
+/* Short texts that unfold on the page instead of sending people away (details, works without JavaScript).
+   One look everywhere: .udfold. The five steps of a survey also have .forl */
+.udfold summary{display:inline-flex;align-items:center;gap:12px;min-height:44px;font-weight:600;color:var(--navy);list-style:none;cursor:pointer;text-wrap:balance}
+.udfold summary::-webkit-details-marker{display:none}
+.udfold summary span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+.udfold summary:hover span{text-decoration-thickness:2px}
+.udfold summary:active{color:var(--red)}
+.udfold summary::after{content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);transition:transform .2s ease-out}
+.udfold[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.udfold[open]>:not(summary){animation:udfold .22s ease-out}
+.udfold>p{margin:6px 0 6px;max-width:34em}
+.rows .udfold{margin:4px 0 -10px}
+.rows .udfold[open]{margin-bottom:0}
+.forl{margin-top:26px}
+.forl .trin{margin-top:14px;counter-reset:trin}
+.forl .trin li{counter-increment:trin}
+.forl .trin strong::before{content:counter(trin);display:inline-block;width:1.5em;color:var(--red);font-variant-numeric:lining-nums}
+@media (min-width:1001px){.forl .trin li{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+@keyframes udfold{from{opacity:0;transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.udfold summary::after{transition:none}.udfold[open]>:not(summary){animation:none}}
