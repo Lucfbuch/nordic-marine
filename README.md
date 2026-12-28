@@ -16,7 +16,8 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 - Der er ingen skjulte kladdefelter mere. Det, firmaet ikke har bekræftet, står ikke på siden.
 - `assets/site.css` og `assets/site.js`: fælles udseende og funktion.
 - `assets/photo/`: firmaets egne billeder.
-- `assets/film/`: baggrundsfilm fra Adobe Stock, samlet i én fil til computer og én til telefon. De er licenseret til denne side og må ikke tages ud og bruges andre steder.
+- `assets/film/`: baggrundsfilm fra Adobe Stock, pakket så de starter med det samme. Hver film er delt i en kort begyndelse med stillbillede (`navn-l1.bin`) og resten (`navn-l2.bin`), og `m` i stedet for `l` er telefonens udgave. `film.js` henter og afspiller dem. De er licenseret til denne side og må ikke tages ud, bruges andre steder eller lægges op som `.mp4`.
+- **Ny film:** læg `navn.mp4` (1920 x 1080) og `navn-m.mp4` (1280 x 720) i en mappe uden for repoet, kør `python3 vaerktoej/filmpak.py <mappe> navn`, skriv navnet i `data-film` og `data-still` på siden, og kør så `python3 vaerktoej/filmpak.py --sider` og `python3 sprog/byg.py`. Kør altid de to sidste, når en side får en anden film.
 - `assets/logo/`, `assets/fonts/`: logo og skrifter (Libre Caslon og Libre Franklin, OFL).
 - `sitemap.xml`, `robots.txt`: til Google og AI-søgning. `sitemap.xml` skrives af `sprog/byg.py`.
 - `.htaccess`: sender den gamle sides adresser videre til de nye. Virker kun på et webhotel med LiteSpeed eller Apache.

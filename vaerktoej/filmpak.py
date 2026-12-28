@@ -62,8 +62,9 @@ def pak(kilde, navn, slags):
 
 
 # Kører øverst i <head>. data-src skrives om af sprog/byg.py og kladdens script, så den passer i undermapper.
+# Ingen < i linjen: sprog/byg.py læser det som et tag, og så går den danske side i stykker.
 HEAD = ('<script data-src="assets/film/%s">(function(s){var c=navigator.connection||{},'
-        "k=matchMedia('(max-width: 760px)').matches||c.downlink<4?'m':'l',u=s.getAttribute('data-src');"
+        "k=matchMedia('(max-width: 760px)').matches||4>c.downlink?'m':'l',u=s.getAttribute('data-src');"
         "window.FILM0={k:k,n:u.split('/').pop(),t:performance.now(),r:fetch(u+'-'+k+'1.bin?v=%s')};"
         'window.FILM0.r.catch(function(){})})(document.currentScript)</script>\n')
 
