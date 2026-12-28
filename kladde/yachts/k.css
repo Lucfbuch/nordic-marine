@@ -4,7 +4,9 @@
 .scene .glid{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
 .scene .glid.vis{opacity:1}
 @media (prefers-reduced-motion:reduce){.scene .glid{transition:none}}
-.lag video{transition:opacity .8s ease}
+.lag video{transition:opacity .25s ease}
+/* Pointed at: the change comes at once */
+.scene.hurtig .glid{transition-duration:.35s}
 /* Wide screens: a film whose motif lies in the middle is moved up, clear of the text, and the picture below it fades into the navy.
    The yacht is seen from above there and sails across the top. */
 @media (min-width:1024px){

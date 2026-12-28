@@ -1,10 +1,7 @@
 /* Drafts only: yachts in the opening of the front page. Not part of the site. */
 (function(){
   var root=document.documentElement, nr=root.getAttribute('data-yacht'),
-      her=document.currentScript.src.replace(/k\.js.*$/,''),
-      small=matchMedia('(max-width: 760px)').matches, size=small?'small':'large',
       rolig=matchMedia('(prefers-reduced-motion: reduce)').matches||!!(navigator.connection&&navigator.connection.saveData),
-      K=(window.KFILM||{})[size]||{}, F=(window.FILM&&window.FILM.pos&&window.FILM.pos[size])||{}, parts={},
       drej=nr==='1'||nr==='4', peg=nr==='2'||nr==='4',
       bred=matchMedia('(min-width: 1024px)').matches, mus=matchMedia('(hover: hover)').matches,
       /* 4 lets the films follow each other by themselves. So does 2 where there is no mouse to point with. */
@@ -42,21 +39,6 @@
   function toner(k){return k==='yacht'||k==='crane'}
   function tid(k){return k==='yacht'?7000:8000}
 
-  /* The draft films lie in the draft's own file, the site's films in the site's file */
-  function part(name,type){
-    if(!parts[name]){
-      var egen=K[name], p=egen||F[name];
-      if(!p)return Promise.reject(new Error('no film data'));
-      var url=egen?her+size+'.bin?v=3':her+'../../assets/film/'+size+'.bin?v=3';
-      parts[name]=fetch(url,{headers:{Range:'bytes='+p[0]+'-'+(p[1]-1)}}).then(function(r){
-        if(!r.ok)throw new Error(r.status);
-        return r.arrayBuffer().then(function(b){return r.status===206?b:b.slice(p[0],p[1])});
-      }).then(function(b){return URL.createObjectURL(new Blob([b],{type:type}))});
-      parts[name].catch(function(){delete parts[name]});
-    }
-    return parts[name];
-  }
-
   var lag={};
   [].forEach.call(document.querySelectorAll('.lag[data-k]'),function(el){
     var l=lag[el.dataset.k]={box:el,img:el.querySelector('img'),v:el.querySelector('video')};
@@ -68,24 +50,18 @@
       else if(t>.05&&t<1&&!l.v.paused)l.v.classList.add('on');
     });
   });
-  function still(n){
-    var l=lag[n];
-    if(!l||l.s)return;
-    l.s=true;
-    part('s-'+navn(n),'image/webp').then(function(u){l.img.src=u},function(){l.s=false});
-  }
-  function film(n){
-    var l=lag[n];
-    if(!l||l.f||rolig)return;
-    l.f=true;
-    part(navn(n),'video/mp4').then(function(u){l.v.src=u;if(l.spil)l.v.play().catch(function(){})},function(){l.f=false});
-  }
+  function still(n){var l=lag[n];if(l&&!l.s){l.s=true;FILM.still(navn(n),l.img)}}
   function spil(n,on){
     var l=lag[n];
     if(!l)return;
     l.spil=on;
-    if(on){still(n);film(n);if(l.v.getAttribute('src'))l.v.play().catch(function(){})}
-    else l.v.pause();
+    if(!on){FILM.pause(l.v);return}
+    still(n);
+    if(!rolig)FILM.play(l.v,navn(n),null,function(){return l.box.classList.contains('vis')});
+  }
+  /* The starts of these films are fetched when film n has all come */
+  function klar(n,navne){
+    FILM.after(n,navne.filter(function(k){return lag[k]&&!lag[k].s}).map(function(k){lag[k].s=true;return [lag[k].v,navn(k),lag[k].img]}));
   }
 
   var scene=document.querySelector('.scene[data-side="sea"]');
@@ -103,8 +79,8 @@
   }
 
   /* 1, 2 and 4: one film at a time, laid over the film of the side */
-  function side(navn, base, raekke, par){
-    var scene=document.querySelector('.scene[data-side="'+navn+'"]'), liste=document.getElementById('p-'+navn),
+  function side(hvilken, base, raekke, par){
+    var scene=document.querySelector('.scene[data-side="'+hvilken+'"]'), liste=document.getElementById('p-'+hvilken),
         mine=[].map.call(scene.querySelectorAll('.lag[data-k]'),function(el){return el.dataset.k}),
         nu=base, ur, peger=false, glid=selv&&raekke.length>1, synlig=true;
     function vis(n){
@@ -117,7 +93,7 @@
         if(on){
           if(skift&&toner(k)&&l.v.getAttribute('src')){l.v.classList.remove('on');l.v.currentTime=0}
           spil(k,scene.classList.contains('paa'));
-        }else setTimeout(function(){if(nu!==k)spil(k,false)},1900);
+        }else setTimeout(function(){if(nu!==k)spil(k,false)},peger?600:1900);
       });
       if(mark)[].forEach.call(liste.querySelectorAll('li'),function(li){
         var on=(li.dataset.r||'').split(' ').indexOf(n)>-1&&(glid||peger);
@@ -133,10 +109,10 @@
       if(rolig)return;
       var n=peger?par[nu]:glid?efter():null;
       if(!n)return;
-      /* The next film is fetched while this one plays */
-      setTimeout(function(){still(n);film(n)},2500);
+      /* The start of the next film is fetched while this one plays */
+      if(!mus)klar(navn(nu),[n]);
       ur=setTimeout(function(){
-        if(scene.classList.contains('paa')&&!document.hidden&&synlig)vis(peger?par[nu]||nu:efter());
+        if(scene.classList.contains('paa')&&!document.hidden&&synlig){if(!peger)scene.classList.remove('hurtig');vis(peger?par[nu]||nu:efter())}
         start();
       },tid(nu));
     }
@@ -150,15 +126,13 @@
 
     if(peg){
       var rk=[].slice.call(liste.querySelectorAll('li[data-k]')),
-          klar=function(){rk.forEach(function(li){still(li.dataset.k)})},
           slip=function(){
             peger=false;liste.classList.remove('peger');
             vis(glid?nu:base);
             start();
           };
-      liste.addEventListener('pointerenter',klar);
       rk.forEach(function(li){
-        var gaa=function(){peger=true;liste.classList.add('peger');vis(li.dataset.k);start()};
+        var gaa=function(){peger=true;scene.classList.add('hurtig');liste.classList.add('peger');vis(li.dataset.k);start()};
         if(mus)li.addEventListener('pointerenter',gaa);
         li.addEventListener('focusin',gaa);
       });
@@ -166,10 +140,10 @@
       liste.addEventListener('focusout',function(e){if(!liste.contains(e.relatedTarget))slip()});
     }
     vis(base);
+    if(peg&&mus)klar(navn(foerst),mine);
     start();
   }
-  var alle=nr!=='1';
-  var foerst=skib?'skib':'bow';
+  var alle=nr!=='1', foerst=skib?'skib':'bow';
   side('sea',foerst,alle?[foerst,'kutter','yacht','marina','offshore-vessels','cargo']:[foerst,'yacht','marina'],{yacht:'marina',marina:'yacht'});
   if(alle)side('land','power',['power','crane','burnt-turbine','farm','digger'],{});
 })();

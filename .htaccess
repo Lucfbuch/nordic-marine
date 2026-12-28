@@ -11,3 +11,14 @@ RedirectMatch 301 ^/services/?$ /services.html
 RedirectMatch 301 ^/contact/?$ /contact.html
 # Tomme skabelonsider uden indhold
 RedirectMatch 410 ^/(news|news-title|sample-page|cropped-icon-jpg|category)(/.*)?$
+
+# Film, udseende og script har et versionsnummer i adressen (?v=), og skrifterne skifter ikke. Browseren gemmer dem i et år.
+# Fotos har ikke altid et nummer og gemmes i en uge.
+<IfModule mod_headers.c>
+<FilesMatch "\.(bin|woff2|css|js)$">
+Header set Cache-Control "public, max-age=31536000"
+</FilesMatch>
+<FilesMatch "\.(webp|jpg|png|svg)$">
+Header set Cache-Control "public, max-age=604800"
+</FilesMatch>
+</IfModule>
