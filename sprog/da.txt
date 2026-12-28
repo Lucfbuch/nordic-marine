@@ -85,6 +85,9 @@ Bestilling af besigtigelse
 Send an instruction
 Bestil en besigtigelse
 
+Send an instruction by email
+Bestil en besigtigelse på mail
+
 24-hour line: +45 20 27 70 63
 Døgntelefon: +45 20 27 70 63
 
