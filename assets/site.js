@@ -356,6 +356,12 @@
       b.addEventListener('click',function(){ul.scrollBy({left:x[2]*(ul.firstElementChild.offsetWidth+12),behavior:still.matches?'auto':'smooth'})});
       d.appendChild(b);
     });
+    /* An arrow with nothing more to show is faded */
+    function ende(){
+      d.firstChild.setAttribute('aria-disabled',ul.scrollLeft<4);
+      d.lastChild.setAttribute('aria-disabled',ul.scrollLeft>ul.scrollWidth-ul.clientWidth-4);
+    }
+    ul.addEventListener('scroll',ende,{passive:true});addEventListener('resize',ende);ende();
     ul.parentNode.insertBefore(d,ul);
   });
 

@@ -11,10 +11,10 @@ main h1,.ro h2,main h2{text-wrap:balance}
 .top .logo.gl img{width:auto;height:30px;object-fit:contain}
 
 /* Write and call, side by side */
-.acts .ln{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.acts .ln{font-size:14px;font-weight:400;line-height:1.2;color:var(--ink)}
 .acts:has(.ln){display:grid;grid-template-columns:1.14fr 1fr;gap:10px;margin:0}
 .acts:has(.ln) :is(.btn,a[href^="tel:"]){position:relative;display:flex;align-items:center;justify-content:center;min-height:54px;padding:4px 6px;margin:0;border:1px solid var(--red);border-radius:2px;font-weight:600;font-size:clamp(15px,4.35vw,17px);line-height:1.2;text-align:center;text-decoration:none;white-space:normal}
-.acts:has(.ln) a[href^="tel:"]{background:#fff;color:var(--navy)!important;border-color:var(--navy);white-space:nowrap}
+.acts:has(.ln) a[href^="tel:"]{flex-direction:column;background:#fff;color:var(--navy)!important;border-color:var(--navy);white-space:nowrap}
 .acts:has(.ln) .btn+.go:not([href^="tel:"]),.acts:has(.ln) .go:not([href^="tel:"]){display:none}
 .start .acts a[href^="tel:"],.top-film .acts a[href^="tel:"],.lav .acts a[href^="tel:"],.kon .acts a[href^="tel:"],.baand .acts a[href^="tel:"]{border-color:#fff!important}
 
@@ -73,7 +73,7 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 .sagr li:nth-child(n+6){display:none}
 .sagr img{aspect-ratio:4/3}.sagr small{display:none}.sagr b{margin-top:0;font:400 17px/1.35 Franklin,"Libre Franklin",Arial,sans-serif}
 .skd .w{position:relative}.ro .skd h2{padding-right:96px}
-.pil{display:flex;position:absolute;right:8px;top:80px}.pil button{width:44px;height:44px;padding:0;background:none;border:0;color:var(--red);font:400 24px/1 Franklin,Arial,sans-serif;cursor:pointer}
+.pil{display:flex;position:absolute;right:8px;top:80px}.pil button{width:44px;height:44px;padding:0;background:none;border:0;color:var(--red);font:400 24px/1 Franklin,Arial,sans-serif;cursor:pointer;transition:opacity .2s}.pil button[aria-disabled=true]{opacity:.3;cursor:default}
 
 /* Rows that open: the heading stays, a tap opens the text */
 .maade{background:none}
