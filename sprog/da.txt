@@ -656,11 +656,8 @@ Kajer og anlæg
 Liability and property damage.
 Ansvars- og tingsskader.
 
-Schematic drawing, not to scale. After the survey: <a>Repair invoice review</a>.
-Skematisk tegning, ikke i skala. Efter besigtigelsen: <a>Gennemgang af reparationsregninger</a>.
-
-Schematic drawing, not to scale.
-Skematisk tegning, ikke i skala.
+After the survey: <a>Repair invoice review</a>.
+Efter besigtigelsen: <a>Gennemgang af reparationsregninger</a>.
 
 # Tegningerne på områdesiderne
 In dry dock
@@ -684,9 +681,6 @@ Skrogplader
 Nature, cause and extent of the damage.
 Skadens art, årsag og omfang.
 
-Schematic drawing, not to scale. Semi-spade rudder on a horn and oil-lubricated stern tube shown.
-Skematisk tegning, ikke i skala. Vist med halvbalanceret ror på rorhorn og oliesmurt stævnrør.
-
 Rudder and propeller
 Ror og skrue
 
@@ -698,9 +692,6 @@ Hele fartøjet
 
 Condition survey for owners, buyers and sellers.
 Tilstandsbesigtigelse for ejere, købere og sælgere.
-
-Schematic drawing, not to scale. A North Sea stern trawler, seen from the side and from astern.
-Skematisk tegning, ikke i skala. En hæktrawler til Nordsøen, set fra siden og agterfra.
 
 Vessel and installation
 Fartøj og anlæg
@@ -717,9 +708,6 @@ Anlæg
 Liability and property damage when a vessel has struck it.
 Ansvars- og tingsskader, når et fartøj har ramt anlægget.
 
-Schematic drawing, not to scale. The water depth is shortened, and the turbines behind are shown smaller.
-Skematisk tegning, ikke i skala. Vanddybden er forkortet, og møllerne bagved er vist mindre.
-
 Blades and hub
 Vinger og nav
 
@@ -732,8 +720,8 @@ Gearkasse
 Generator
 Generator
 
-Schematic drawing, not to scale. After the repair: <a>Repair invoice review</a>.
-Skematisk tegning, ikke i skala. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
+After the repair: <a>Repair invoice review</a>.
+Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
 
 Connecting rod
 Plejlstang
@@ -746,9 +734,6 @@ Stempel og foring
 
 Turbocharger
 Turbolader
-
-Schematic drawing, not to scale. Section through cylinder 1 and side view, cut open over four of six cylinders.
-Skematisk tegning, ikke i skala. Snit gennem cylinder 1 og set fra siden, åbnet over fire af seks cylindre.
 
 Any heavy item, shown here in a ship’s hold
 Alt tungt gods, her vist i et lastrum
@@ -861,9 +846,6 @@ Kedel
 Turbine and gear
 Turbine og gear
 
-Schematic drawing, not to scale. A small wood chip fired plant supplying electricity and district heating.
-Skematisk tegning, ikke i skala. Et mindre flisfyret værk, der leverer strøm og fjernvarme.
-
 Wheel loader with the engine cover open
 Gummiged med åben motorhjelm
 
@@ -881,9 +863,6 @@ Transmission og aksler
 
 Engine
 Motor
-
-Schematic drawing, not to scale. Side view with the near rear wheel removed, and plan view in a turn. After the repair: <a>Repair invoice review</a>.
-Skematisk tegning, ikke i skala. Set fra siden uden det nærmeste baghjul, og ovenfra i et sving. Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
 
 Lattice boom after a collapse
 Gitterudligger efter et havari
@@ -912,9 +891,6 @@ Revner i svejsninger omkring drejekransen: placering, omfang og årsag.
 Tracks
 Bælter
 
-Schematic drawing, not to scale. The boom is lowered and shown shortened.
-Skematisk tegning, ikke i skala. Udliggeren er sænket og vist forkortet.
-
 Collars and pipes adrift in heavy sea
 Flyderinge og rør, der driver i hård sø
 
@@ -935,9 +911,6 @@ Netpose
 
 Barge machinery
 Maskineri på foderflåden
-
-Schematic drawing, not to scale. Water depth and mooring lines are shortened. The circle shows the collar enlarged.
-Skematisk tegning, ikke i skala. Vanddybde og fortøjninger er forkortet. Cirklen viser flyderingen forstørret.
 
 Rudder, propeller and nozzle in dock
 Ror, propel og dyse i dok
@@ -980,9 +953,6 @@ Skader efter grundstødning, fra bulben op til kølbolte og bundstokke.
 
 Engine and saildrive
 Motor og sejldrev
-
-Schematic drawing, not to scale. A sailing yacht of about 12 m: sail plan, and side view with the hull partly cut away.
-Skematisk tegning, ikke i skala. En sejlbåd på cirka 12 m: sejlplan og set fra siden med skroget delvist åbnet.
 
 # Egne sider, undermenu, fakta og Cases (28/12)
 
