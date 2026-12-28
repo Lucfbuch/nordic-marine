@@ -168,3 +168,23 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 .udfold summary::after,.udfold[open] summary::after{width:14px;height:14px;border:0;transform:none;transition:none;background:linear-gradient(var(--red),var(--red)) center/14px 2px no-repeat,linear-gradient(var(--red),var(--red)) center/2px 14px no-repeat;margin-right:6px}
 .udfold[open] summary::after{background-size:14px 2px,0 0}
 .forl{margin-top:0;border-bottom:1px solid var(--rule)}.forl summary{min-height:58px;padding:8px 0;font-size:19px;line-height:1.25}.forl .trin{margin-top:0}.forl .trin li:last-child{border-bottom:0}
+
+/* One sign for each kind of row: an arrow opens a page, a plus unfolds. In lists the whole row can be tapped */
+.rows>div:has(>dt a){position:relative}
+.rows dt a,.rows dt a:hover{position:static;display:block;margin:0;padding:0 28px 0 0;text-decoration:none}
+.rows dt a::before{content:"";position:absolute;inset:0}
+.rows dt a::after{content:"";position:absolute;right:9px;top:50%;width:9px;height:9px;margin-top:-5px;border:solid var(--red);border-width:2px 2px 0 0;transform:rotate(45deg)}
+.rows>div:has(>dt a) dd{padding-right:28px}
+.rows>div:has(>dt a) dd :is(a,summary){position:relative;z-index:1}
+.rows>div:has(>dt a):active{background:var(--mist)}
+.omraader li a::after{border-color:var(--red);border-width:2px 2px 0 0}
+
+/* About: air around the two buttons at the end */
+#main>section.send.luft{padding-bottom:48px}
+.send .acts:has(.ln){margin-top:24px}
+
+/* Menu: mail and the 24-hour line at the bottom, after the list when a list is open */
+.top.show nav{display:flex;flex-direction:column;align-items:stretch}
+.top nav .nav-kon{margin:auto 0 0;padding:24px 0 max(28px,env(safe-area-inset-bottom))}
+.top nav .nav-kon a[href^="tel:"]{border-color:#fff}
+.top nav .nav-kon .btn{color:#fff}
