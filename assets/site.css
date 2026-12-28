@@ -1279,16 +1279,21 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 @media (max-width:359px){.acts .btn{padding-left:14px;padding-right:14px;font-size:15px}}
 @media (min-width:901px) and (max-width:960px){.top{gap:14px}.top nav{gap:14px}.hj{gap:12px}}
 
-/* Cases: eight cases, each with what the photo shows */
-.otte{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(44px,7vh,72px) clamp(28px,4vw,64px)}
+/* Cases: eight cards in the form of the front page: photo, at sea or on land, title, and a link to the area page */
+.otte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(40px,6vh,60px) clamp(18px,2.4vw,36px)}
 .otte article{min-width:0}
-.otte figure{position:relative;margin:0}
-.otte figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
-.otte figure .ind{position:absolute;right:14px;bottom:14px;width:36%;box-shadow:0 0 0 4px #fff}
-.otte .k{margin:18px 0 0;font-size:14px;line-height:1.4;letter-spacing:.04em;text-transform:uppercase;color:#5B6880}
-.otte h3{margin:6px 0 8px;font-size:clamp(22px,1.9vw,28px);line-height:1.2}
-.otte p{margin:0;max-width:34em}
-@media (max-width:679px){.otte{grid-template-columns:minmax(0,1fr);gap:40px}.otte .k{margin-top:14px}}
+.otte .dobbelt{grid-column:span 2}
+.otte a{display:block;color:var(--navy);text-decoration:none}
+.otte img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--mist)}
+.otte .par{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,36px)}
+.otte small{display:block;margin-top:16px;font-size:14px;line-height:1.3;color:#5B6880}
+.otte h3{margin-top:5px;font:400 clamp(21px,1.75vw,27px)/1.2 Caslon,"Libre Caslon Text",Georgia,serif;font-variant-ligatures:none;text-wrap:balance}
+.otte .t{display:block;margin-top:8px;max-width:34em}
+.otte em{display:inline-block;margin-top:10px;font-style:normal;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:.22em;text-decoration-thickness:1px}
+.otte a:hover h3{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.16em}
+.sagtop .acts{margin-top:22px}
+@media (max-width:1000px){.otte{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:679px){.otte{grid-template-columns:minmax(0,1fr);gap:36px}.otte .dobbelt{grid-column:auto}.otte .par{gap:8px}}
 
 /* Footer in three calm parts: logo and slogan, contact, a few links. The rest is on the bottom line */
 .f-tre{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,5vw,88px);align-items:start}
@@ -1316,3 +1321,18 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .foot .f-bund{align-items:center}
 .foot .f-bund a{display:inline-block;padding:4px 0}
 @media (max-width:679px){.foot .f-bund{align-items:flex-start;gap:4px}.foot .f-bund li{padding:4px 0}.foot .f-bund a{padding:8px 0}}
+
+/* Review, 28 December. Touch: the other texts under a drawing stay readable while one is drawn up */
+.tegn.finger[data-on] .tegnf li:not(.on){opacity:.72}
+@media (max-width:359px){.typer ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Footer on the front page and Contact, which end on the numbers and the address themselves: logo and links only */
+@media (min-width:1001px){.f-tre.uden .f-led{grid-column:3}}
+/* From an area page to its case on Cases: one calm row with a small photo */
+.sagl{padding:0 0 clamp(64px,10vh,104px)}
+.sagl h2{font:600 18px/1.3 Franklin,"Libre Franklin",Arial,sans-serif;color:var(--navy)}
+.sagl ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px clamp(18px,2.4vw,36px);margin-top:16px}
+.sagl a{display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;align-items:center;color:var(--navy);text-decoration:none}
+.sagl img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--mist)}
+.sagl span{font-size:17px;line-height:1.35;text-decoration:underline;text-decoration-color:rgba(11,27,58,.35);text-underline-offset:.22em;text-decoration-thickness:1px}
+.sagl a:hover span{text-decoration-color:currentColor}
+@media (max-width:1000px){.sagl ul{grid-template-columns:minmax(0,1fr)}.sagl a{grid-template-columns:120px minmax(0,1fr)}}

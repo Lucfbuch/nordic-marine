@@ -195,20 +195,30 @@
         /* a caption on two lines must not reach down over the numbers */
         for(var k=0;k<5&&bw>120&&fo.offsetHeight>plads-12;k++){bw=Math.round(bw*.92);fo.style.width=bw+'px'}}else if(fo)fo.style.width='';
     }
+    /* touch has no "away": the marking lets go by itself after a few seconds, or when the page is scrolled on */
+    var finger=false, slip=0, y0=null;
+    function fri(){clearTimeout(slip);y0=null;vis('')}
+    function tryk(d){
+      t.classList.add('finger');vis(d);clearTimeout(slip);y0=null;
+      slip=setTimeout(fri,matchMedia('(min-width:1001px)').matches?6000:4000);
+      setTimeout(function(){if(t.hasAttribute('data-on'))y0=scrollY},700);
+    }
+    addEventListener('scroll',function(){if(y0!==null&&Math.abs(scrollY-y0)>60)fri()},{passive:true});
+    document.addEventListener('keydown',function(){finger=false});
     $$('li[data-d]',t).forEach(function(e){
-      var d=e.getAttribute('data-d'), finger=false, foto=e.querySelector('figure');
+      var d=e.getAttribute('data-d'), foto=e.querySelector('figure');
       if(foto)e.tabIndex=0;
-      e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch')vis(d)});
+      e.addEventListener('pointerenter',function(ev){if(ev.pointerType!=='touch'){t.classList.remove('finger');vis(d)}});
       e.addEventListener('pointerleave',function(ev){if(ev.pointerType!=='touch')vis('')});
       e.addEventListener('pointerdown',function(ev){finger=ev.pointerType==='touch'});
-      e.addEventListener('focusin',function(){vis(d)});e.addEventListener('focusout',function(){vis('')});
+      e.addEventListener('focusin',function(){if(!finger){t.classList.remove('finger');vis(d)}});e.addEventListener('focusout',function(){if(!finger)vis('')});
       e.addEventListener('click',function(ev){
         if(!finger||ev.target.closest('a'))return;
         if(foto)e.classList.toggle('aaben');
         /* phone: the drawing is brought back into view before the part is drawn up */
         var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=!foto&&b.top<over;
-        if(vent){vis('');scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
-        setTimeout(function(){vis(d)},vent&&!still.matches?450:0);
+        if(vent){fri();scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
+        setTimeout(function(){tryk(d)},vent&&!still.matches?450:0);
         /* phone: the text under a wide drawing brings its part into view */
         var rul=t.querySelector('.rul'), m=t.querySelector('.mark[data-d="'+d+'"]');
         if(rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
@@ -250,7 +260,14 @@
       set(on);
     });
     u.addEventListener('keydown',function(e){if(e.key==='Escape'&&u.classList.contains('aaben')){e.stopPropagation();set(false);k.focus()}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
     document.addEventListener('click',function(e){if(!u.contains(e.target))set(false)});
+    /* computer: a list opened by click does not stay open when the mouse or the focus leaves it, or when the page is scrolled */
+    var bred=matchMedia('(min-width:901px)'), ya=0;
+    k.addEventListener('click',function(){ya=scrollY});
+    u.addEventListener('mouseleave',function(){if(bred.matches)set(false)});
+    u.addEventListener('focusout',function(e){if(bred.matches&&e.relatedTarget&&!u.contains(e.relatedTarget))set(false)});
+    addEventListener('scroll',function(){if(bred.matches&&u.classList.contains('aaben')&&Math.abs(scrollY-ya)>40)set(false)},{passive:true});
   });
 
   /* Low pc screens: the drawing gives way so the heading, the drawing and its texts are seen together */

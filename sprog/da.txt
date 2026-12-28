@@ -11,7 +11,7 @@ office
 kontor
 
 24 hours
-Døgnvagt
+Døgntelefon
 
 Hull and machinery damage surveys
 Besigtigelse af kasko- og maskinskader
@@ -89,7 +89,7 @@ Send an instruction
 Bestil en besigtigelse
 
 24-hour line: +45 20 27 70 63
-Døgnvagt: +45 20 27 70 63
+Døgntelefon: +45 20 27 70 63
 
 For underwriters and claims handlers
 Til underwritere og skadebehandlere
@@ -105,9 +105,6 @@ Det besigtiger vi
 
 Ships and cargo
 Skibe og last
-
-Fishing and small craft
-Fiskeri og mindre fartøjer
 
 Offshore
 Offshore
@@ -563,7 +560,7 @@ Before the claim is settled.
 Før skadesagen bliver gjort op.
 
 Owners
-Rederier
+Ejere
 
 Before the invoice is paid.
 Før regningen bliver betalt.
@@ -742,7 +739,7 @@ Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg, Denmark. CVR 36423455
 Nordic Marine Consult A/S, Jessens Mole 1, 5700 Svendborg. CVR 36423455.
 
 24-hour line
-Døgnvagt
+Døgntelefon
 
 Our office on Jessens Mole in Svendborg.
 Vores kontor på Jessens Mole i Svendborg.
@@ -793,7 +790,7 @@ Damage to blades, hub or cap, recorded with photos.
 Skader på blade, nav eller kappe, dokumenteret med fotos.
 
 Shaft line
-Aksellinje
+Akselledning
 
 Stern tube, bearings and seals, in the scope of work.
 Stævnrør, lejer og tætninger i arbejdsbeskrivelsen.
@@ -841,7 +838,7 @@ Damage survey, and the scope of work before docking.
 Skadebesigtigelse, og arbejdsbeskrivelse før dokning.
 
 Boat landing
-Anløb ved fundamentet
+Boat landing
 
 Damage to the vessel, the installation or both.
 Skader på fartøjet, anlægget eller begge dele.
@@ -854,9 +851,6 @@ Ansvars- og tingsskader, når et fartøj har ramt anlægget.
 
 Schematic drawing, not to scale. The water depth is shortened, and the turbines behind are shown smaller.
 Skematisk tegning, ikke i skala. Vanddybden er forkortet, og møllerne bagved er vist mindre.
-
-Inside the nacelle
-Inde i møllehatten
 
 Blades and hub
 Vinger og nav
@@ -936,7 +930,7 @@ Surveys and supervision for vessel owners
 Besigtigelse og tilsyn for rederier og bådejere
 
 Marine surveyors for vessel owners | Nordic Marine
-Marine surveyors for rederier og bådejere | Nordic Marine
+Besigtigelse for rederier, fiskere og bådejere | Nordic Marine
 
 Enquiry from an owner
 Henvendelse fra en ejer
@@ -1022,17 +1016,11 @@ Skadebesigtigelse, tilsyn med reparation og besigtigelse før køb eller salg.
 Grounding, collision and engine damage, and inspection before a sale or purchase.
 Grundstødning, kollision og motorskade samt besigtigelse før køb eller salg.
 
-Most of our instructions concern hull and machinery damage.
-De fleste af vores opgaver er kasko- og maskinskader.
-
 Point at a text to see a photo of the part.
 Hold musen over en tekst for at se et foto af delen.
 
 Tap a text to see a photo of the part.
 Tryk på en tekst for at se et foto af delen.
-
-Rotor lifted off the turbine by crane
-Rotoren løftes af møllen med kran
 
 Main shaft with bearing housing
 Hovedaksel med lejehus
@@ -1131,9 +1119,6 @@ Omfanget af skader på viklinger, kabler og tavler.
 Schematic drawing, not to scale. A small wood chip fired plant supplying electricity and district heating.
 Skematisk tegning, ikke i skala. Et mindre flisfyret værk, der leverer strøm og fjernvarme.
 
-Gear shaft with stripped teeth
-Gearaksel med afrevne tænder
-
 Wheel loader with the engine cover open
 Gummiged med åben motorhjelm
 
@@ -1225,7 +1210,7 @@ Mooring
 Fortøjning
 
 Parted rope or chain, lost buoys, and anchors that have dragged.
-Sprængt tov eller kæde, mistede bøjer og ankre, der er gået i drift.
+Sprængt tov eller kæde, mistede bøjer og ankre, der har drægget.
 
 Floating collar
 Flydering
@@ -1329,7 +1314,7 @@ Construction and industrial machinery damage surveys
 Besigtigelse af skader på entreprenør- og industrimaskiner
 
 Independent surveyors in Svendborg, Denmark, since 2001. Damage surveys of ships and of machinery on land, for insurers, owners and lawyers. 24-hour line.
-Uafhængige surveyors i Svendborg siden 2001. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater. Døgnvagt.
+Uafhængige surveyors i Svendborg siden 2001. Besigtigelse af skader på skibe og på maskiner på land for forsikringsselskaber, ejere og advokater. Døgntelefon.
 
 Independent surveyors of ships and machinery | Nordic Marine
 Uafhængige surveyors til skibe og maskiner | Nordic Marine
@@ -1359,7 +1344,7 @@ Fire on board the wind farm service vessel.
 Brand om bord på vindmølleserviceskibet.
 
 We travel to where the damage is. Call any of us directly, or use the <span>24-hour</span> number.
-Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgnnummeret</span>.
+Vi rejser derhen, hvor skaden er. Ring direkte til en af os, eller brug <span>døgntelefonen</span>.
 
 Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 2,800 surveys since 2001. Preliminary report within 48 hours.
 Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 2.800 besigtigelser siden 2001. Foreløbig melding inden for 48 timer.
@@ -1390,9 +1375,6 @@ Maskiner på land
 
 Cranes, power plants, wind turbines, fish farms and construction machinery.
 Kraner, kraftværker, vindmøller, havbrug og dambrug og entreprenørmaskiner.
-
-On board, in dock, at the yard or on site. So far in Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
-Om bord, i dok, på værftet eller på stedet. Indtil nu i Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
 
 Preliminary report
 Foreløbig melding
@@ -1718,12 +1700,6 @@ Skader på aksel og leje, med årsag og omfang.
 Damage survey, and attendance during the repairs.
 Skadebesigtigelse og opfølgning under reparationen.
 
-<b>Damage to something else?</b> The drawing shows examples. We survey almost any part of a turbine, and the crane beside it. Call or write.
-<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger næsten alle dele af en mølle, og kranen ved siden af. Ring eller skriv.
-
-We survey damage to wind turbines, also after a fire, and report in English or Danish.
-Vi besigtiger skader på vindmøller, også efter brand, og rapporterer på dansk eller engelsk.
-
 Extent of the damage, and what can be repaired.
 Skadens omfang, og hvad der kan repareres.
 
@@ -1883,9 +1859,6 @@ Sager fra skadebesigtigelser til søs og på land | Nordic Marine
 Umoe Ventus was less than a year old and on charter to carry service technicians to the Borkum Riffgrund 1 offshore wind farm when she burnt out off Bagenkop. We represented the vessel’s hull insurer. The wreck removal was carried out by J.A. Rederiet on behalf of another insurer.
 Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.
 
-Green main engine in an engine room, with the crankcase torn open between two cylinders
-Grøn hovedmotor i et maskinrum med krumtaphuset revet op mellem to cylindre
-
 Main engine, crankcase torn open
 Hovedmotor med krumtaphuset revet op
 
@@ -1911,16 +1884,13 @@ Engine block and crankshaft in the workshop
 Motorblok og krumtapaksel på værkstedet
 
 Green lattice boom crane lying overturned on a construction site, with a turbine tower behind
-Grøn gitterkran ligger væltet på en byggeplads med et mølletårn bagved
+Grøn gittermastkran ligger væltet på en byggeplads med et mølletårn bagved
 
 Lattice boom crane, overturned at a wind turbine site
-Gitterkran, væltet på en vindmølleplads
+Gittermastkran, væltet på en vindmølleplads
 
 Boiler room blackened by soot after a fire, with boiler, silo and feed screws
 Kedelrum sodet til efter brand med kedel, silo og fødesnegle
-
-Mobile crane holding a three-bladed rotor beside a turbine tower
-Mobilkran holder en rotor med tre vinger ved siden af et mølletårn
 
 Burnt-out forwarder standing in a beech forest
 Udbrændt udkørselsmaskine i en bøgeskov
@@ -1936,12 +1906,6 @@ Snekkeaksel med ødelagte gænger, et afbrækket stykke og en tommestok ved side
 
 Worm shaft with stripped threads
 Snekkeaksel med ødelagte gænger
-
-Large gear wheel with several teeth broken off
-Stort tandhjul med flere knækkede tænder
-
-Gear wheel with broken teeth
-Tandhjul med knækkede tænder
 
 Generator windings blackened by fire
 Generatorviklinger sværtet af brand
@@ -1965,7 +1929,7 @@ We travel to where the damage is. So far that has been Denmark, Greenland, the F
 Vi rejser derhen, hvor skaden er. Indtil nu har det været Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
 
 Contact a surveyor, 24-hour line | Nordic Marine
-Kontakt en surveyor, døgnvagt | Nordic Marine
+Kontakt en surveyor, døgntelefon | Nordic Marine
 
 # Toppen i én linje (28/12)
 
@@ -2023,12 +1987,6 @@ Skader, vi har besigtiget
 
 More photos from our work
 Flere fotos fra vores arbejde
-
-Weld at the base of a truck crane, sprayed white for crack testing
-Svejsning ved foden af en lastbilkran, sprøjtet hvid til revneprøvning
-
-Truck crane, sprayed for crack testing
-Lastbilkran, sprøjtet til revneprøvning
 
 # Forsiden: det mørke felt med fakta
 
@@ -2141,7 +2099,7 @@ Redningsbåd og udsætningsgrej
 # Kontakt: skriv først
 
 Write to info@nordic-marine.dk to instruct a surveyor. 24-hour line +45 20 27 70 63, office +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg, Denmark.
-Skriv til info@nordic-marine.dk for at bestille en surveyor. Døgnvagt +45 20 27 70 63, kontor +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg.
+Skriv til info@nordic-marine.dk for at bestille en surveyor. Døgntelefon +45 20 27 70 63, kontor +45 62 21 58 63. Jessens Mole 1, 5700 Svendborg.
 
 Any crane, shown here on a crawler crane
 Alle kraner, her vist på en bæltekran
@@ -2214,86 +2172,14 @@ Gaffeltrucks
 Cases and photos from our work at sea and on land. Clients are not named.
 Sager og billeder fra vores arbejde til søs og på land. Kunder nævnes ikke ved navn.
 
-More cases
-Flere sager
-
 Red and white passenger ship aground close to a rocky shore, listing heavily
 Rødt og hvidt passagerskib på grund tæt ved en klippekyst med kraftig slagside
 
-At sea · Grounding
-Til søs · Grundstødning
-
-Passenger ship aground
-Passagerskib på grund
-
-A passenger ship aground on a rocky coast, listing heavily.
-Et passagerskib står på grund ved en klippekyst med kraftig slagside.
-
 Covered floating dock lying capsized on its side at a quay
-Overdækket flydedok, der ligger væltet om på siden ved en kaj
+Overdækket flydedok, der ligger kæntret ved en kaj
 
 Inside the capsized dock hall, where a ship lies on its side in the water
-Inde i den væltede dokhal, hvor et skib ligger på siden i vandet
-
-At sea · Dock accident
-Til søs · Dokulykke
-
-Floating dock capsized with a ship inside
-Flydedok væltet med et skib inde
-
-A covered floating dock lies capsized at the quay. The ship that was docked in it lies on its side inside the hall.
-En overdækket flydedok ligger væltet ved kajen. Skibet, der stod i dokken, ligger på siden inde i hallen.
-
-At sea · Machinery damage
-Til søs · Maskinskade
-
-The main engine is torn open in the side between two cylinders.
-Hovedmotoren er revet op i siden mellem to cylindre.
-
-At sea · Fire
-Til søs · Brand
-
-Fire in a cargo hold
-Brand i et lastrum
-
-A hold with scrap after a fire. The bulkheads are blackened, and water stands in the bottom.
-Et lastrum med skrot efter en brand. Skotterne er sodede, og der står vand i bunden.
-
-On land · Cranes
-På land · Kraner
-
-Lattice boom crane overturned
-Gitterkran væltet
-
-A large lattice boom crane lies overturned on a site with turbine towers and other cranes.
-En stor gitterkran ligger væltet på en plads med mølletårne og andre kraner.
-
-On land · Wind turbines
-På land · Vindmøller
-
-Wind turbine with the rotor in the crane
-Vindmølle med rotoren i kranen
-
-A mobile crane holds the three-bladed rotor beside the turbine tower.
-En mobilkran holder rotoren med de tre vinger ved siden af mølletårnet.
-
-On land · Combined heat and power
-På land · Kraftvarmeværker
-
-Fire in a boiler room
-Brand i et kedelrum
-
-The boiler room of a plant, covered in soot after a fire.
-Kedelrummet på et værk, sodet til efter en brand.
-
-On land · Forestry and construction machinery
-På land · Skov- og entreprenørmaskiner
-
-Forestry machine burnt out
-Skovmaskine udbrændt
-
-A forestry machine stands burnt out in the forest.
-En skovmaskine står udbrændt i skoven.
+Inde i den kæntrede dokhal, hvor et skib ligger på siden i vandet
 
 More photos from our work at sea
 Flere billeder fra vores arbejde til søs
@@ -2317,3 +2203,65 @@ Baggrundsfilm
 
 The background film on this website is licensed from Adobe Stock.
 Baggrundsfilmen på hjemmesiden er licenseret fra Adobe Stock.
+
+# Efter den samlede gennemgang 28/12
+
+Green main engine in an engine room, with the crankcase torn open at one cylinder
+Grøn hovedmotor i et maskinrum med krumtaphuset revet op ud for én cylinder
+
+On board, at the yard, at the plant or on site. So far in Denmark, Greenland, the Faroe Islands, Iceland, Norway, Sweden, Poland, the Netherlands and Germany.
+Om bord, på værftet, på værket eller på stedet. Indtil nu i Danmark, Grønland, Færøerne, Island, Norge, Sverige, Polen, Holland og Tyskland.
+
+Hull and machinery damage is the largest single part of our work.
+Kasko- og maskinskader er den største enkelte del af vores arbejde.
+
+Shaft with stripped splines
+Aksel med afrevne noter
+
+Rotor with a broken blade, in the crane
+Rotor med en knækket vinge, i kranen
+
+From our cases
+Fra vores sager
+
+Passenger ship aground, listing heavily
+Passagerskib på grund med kraftig slagside
+
+Covered floating dock capsized with a ship inside
+Kæntret flydedok med et skib i dokken
+
+Fire in a hold with scrap
+Brand i et lastrum med skrot
+
+Turbine parts we survey
+Mølledele, vi besigtiger
+
+<b>Damage to something else?</b> The drawing shows examples. We survey other turbine parts too, and the crane beside it. Call or write.
+<b>Er skaden en anden?</b> Tegningen viser eksempler. Vi besigtiger også andre dele af en mølle, og kranen ved siden af. Ring eller skriv.
+
+We survey damage to wind turbines, including fire damage, and report in English or Danish.
+Vi besigtiger skader på vindmøller, også brandskader, og rapporterer på dansk eller engelsk.
+
+Forestry machine, burnt out in the forest
+Skovmaskine, udbrændt i skoven
+
+More damage we have surveyed
+Flere skader, vi har besigtiget
+
+The ship that was docked in it lies on its side inside the hall.
+Skibet, der stod i dokken, ligger på siden inde i hallen.
+
+Mobile crane holding a three-bladed rotor with one blade broken off, beside a turbine tower
+Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved siden af et mølletårn
+
+Weld at the base of a loader crane, sprayed white for crack testing
+Svejsning ved foden af en læssekran, sprøjtet hvid til revneprøvning
+
+Loader crane, weld sprayed for crack testing
+Læssekran, svejsning sprøjtet til revneprøvning
+
+Large gear wheel with damaged teeth
+Stort tandhjul med beskadigede tænder
+
+Gear wheel with damaged teeth
+Tandhjul med beskadigede tænder
