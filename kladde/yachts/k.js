@@ -6,10 +6,38 @@
       rolig=matchMedia('(prefers-reduced-motion: reduce)').matches||!!(navigator.connection&&navigator.connection.saveData),
       K=(window.KFILM||{})[size]||{}, F=(window.FILM&&window.FILM.pos&&window.FILM.pos[size])||{}, parts={},
       drej=nr==='1'||nr==='4', peg=nr==='2'||nr==='4',
-      bred=matchMedia('(min-width: 1024px)').matches;
+      bred=matchMedia('(min-width: 1024px)').matches, mus=matchMedia('(hover: hover)').matches,
+      /* 4 lets the films follow each other by themselves. So does 2 where there is no mouse to point with. */
+      selv=nr==='1'||nr==='4'||(nr==='2'&&!mus), mark=nr==='4'||(nr==='2'&&!mus);
+  if(mark)root.classList.add('ymark');
+
+  /* Another first film: ?skib=a to d lays a longer film of a whole ship over the bow film */
+  var skib=(/[?&]skib=([a-d])\b/.exec(location.search)||[])[1], bov=document.querySelector('video[data-film="bow"]');
+  if(skib&&bov){
+    root.setAttribute('data-skib',skib);
+    var ny=document.createElement('div');
+    ny.className='lag glid'+(nr==='3'||nr==='5'?' vis':'');
+    ny.dataset.k='skib';
+    /* Each ship is moved up clear of the text on wide screens, and kept in the picture on narrow ones */
+    if(nr!=='3')ny.style.setProperty('--op',{a:'12%',b:'18%',c:'8%',d:'14%'}[skib]);
+    if(!matchMedia('(min-width: 1024px)').matches)ny.style.setProperty('--shut',{a:'42% 50%',b:'50% 50%',c:'30% 50%',d:'40% 50%'}[skib]);
+    ny.innerHTML='<img alt="" width="1600" height="900"><video muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>';
+    bov.parentNode.insertBefore(ny,bov.nextSibling);
+    [].forEach.call(document.querySelectorAll('#p-sea li[data-k="bow"]'),function(li){li.dataset.k='skib';if(li.dataset.r)li.dataset.r='skib'});
+  }else skib='';
+  /* The line of drafts gets a second row for the first film, and every link keeps the choice */
+  var bar=document.querySelector('.kbar');
+  if(bar){
+    var r2=document.createElement('div'), her2=location.pathname.split('/').pop()||'1.html';
+    r2.innerHTML='<b>F\u00f8rste film</b>'+['','a','b','c','d'].map(function(x){
+      return '<a href="'+her2+(x?'?skib='+x:'')+'"'+(x===skib?' aria-current="true"':'')+'>'+(x?x.toUpperCase():'Nu')+'</a>';
+    }).join('');
+    bar.appendChild(r2);
+    if(skib)[].forEach.call(bar.firstElementChild.querySelectorAll('a'),function(a){a.href=a.getAttribute('href')+'?skib='+skib});
+  }
 
   /* Two films of the yacht: seen from above where the picture is wide, bow on where it is tall */
-  function navn(k){return k!=='yacht'?k:nr==='3'||nr==='5'||bred?'yacht':'yachtb'}
+  function navn(k){return k==='skib'?'skib-'+skib:k!=='yacht'?k:nr==='3'||nr==='5'||bred?'yacht':'yachtb'}
   function tid(k){return k==='yacht'?7000:8000}
 
   /* The draft films lie in the draft's own file, the site's films in the site's file */
@@ -59,7 +87,7 @@
     else l.v.pause();
   }
 
-  var scene=document.querySelector('.scene[data-side="sea"]'), liste=document.getElementById('p-sea');
+  var scene=document.querySelector('.scene[data-side="sea"]');
 
   /* 3 and 5: the films stand beside each other and play while they are in view */
   if(nr==='3'||nr==='5'){
@@ -73,63 +101,74 @@
     return;
   }
 
-  /* 1, 2 and 4: one film at a time, laid over the ship */
-  var nu='bow', ur, peger=false, raekke=['bow','yacht','marina'], par={yacht:'marina',marina:'yacht'};
-  function vis(n){
-    if(n!=='bow'&&!lag[n])return;
-    var skift=n!==nu;
-    nu=n;
-    Object.keys(lag).forEach(function(k){
-      var on=k===n, l=lag[k];
-      l.box.classList.toggle('vis',on);
-      if(on){
-        if(skift&&k==='yacht'&&l.v.getAttribute('src')){l.v.classList.remove('on');l.v.currentTime=0}
-        spil(k,true);
-      }else setTimeout(function(){if(nu!==k)spil(k,false)},1900);
-    });
-    if(nr==='4')[].forEach.call(liste.querySelectorAll('li'),function(li){
-      var on=(li.dataset.r||'').split(' ').indexOf(n)>-1;
-      if(on&&li.classList.contains('nu')&&peger)return;
-      li.classList.remove('nu');
-      if(on){li.style.setProperty('--tid',tid(n)+'ms');void li.offsetWidth;li.classList.add('nu')}
-    });
-  }
-  function efter(){return raekke[(raekke.indexOf(nu)+1)%raekke.length]}
-  /* While a row is pointed at, yacht and harbour take turns. Otherwise ship, yacht and harbour follow each other. */
-  function start(){
-    clearTimeout(ur);
-    if(rolig)return;
-    var n=peger?par[nu]:drej?efter():null;
-    if(!n)return;
-    /* The next film is fetched while this one plays */
-    setTimeout(function(){still(n);film(n)},2500);
-    ur=setTimeout(function(){
-      if(scene.classList.contains('paa')&&!document.hidden)vis(peger?par[nu]||nu:efter());
-      start();
-    },tid(nu));
-  }
-  /* The films wait while the other tab is shown */
-  new MutationObserver(function(){
-    var on=scene.classList.contains('paa');
-    if(lag[nu])spil(nu,on);
-  }).observe(scene,{attributes:true,attributeFilter:['class']});
+  /* 1, 2 and 4: one film at a time, laid over the film of the side */
+  function side(navn, base, raekke, par){
+    var scene=document.querySelector('.scene[data-side="'+navn+'"]'), liste=document.getElementById('p-'+navn),
+        mine=[].map.call(scene.querySelectorAll('.lag[data-k]'),function(el){return el.dataset.k}),
+        nu=base, ur, peger=false, glid=selv&&raekke.length>1, synlig=true;
+    function vis(n){
+      if(n!==base&&mine.indexOf(n)<0)return;
+      var skift=n!==nu;
+      nu=n;
+      mine.forEach(function(k){
+        var on=k===n, l=lag[k];
+        l.box.classList.toggle('vis',on);
+        if(on){
+          if(skift&&k==='yacht'&&l.v.getAttribute('src')){l.v.classList.remove('on');l.v.currentTime=0}
+          spil(k,scene.classList.contains('paa'));
+        }else setTimeout(function(){if(nu!==k)spil(k,false)},1900);
+      });
+      if(mark)[].forEach.call(liste.querySelectorAll('li'),function(li){
+        var on=(li.dataset.r||'').split(' ').indexOf(n)>-1&&(glid||peger);
+        if(on&&li.classList.contains('nu')&&peger)return;
+        li.classList.remove('nu');
+        if(on){li.style.setProperty('--tid',tid(n)+'ms');void li.offsetWidth;li.classList.add('nu')}
+      });
+    }
+    function efter(){return raekke[(raekke.indexOf(nu)+1)%raekke.length]}
+    /* While a row is pointed at, yacht and harbour take turns. Otherwise the films of the side follow each other. */
+    function start(){
+      clearTimeout(ur);
+      if(rolig)return;
+      var n=peger?par[nu]:glid?efter():null;
+      if(!n)return;
+      /* The next film is fetched while this one plays */
+      setTimeout(function(){still(n);film(n)},2500);
+      ur=setTimeout(function(){
+        if(scene.classList.contains('paa')&&!document.hidden&&synlig)vis(peger?par[nu]||nu:efter());
+        start();
+      },tid(nu));
+    }
+    /* The films wait while the other tab is shown */
+    new MutationObserver(function(){
+      if(lag[nu])spil(nu,scene.classList.contains('paa'));
+    }).observe(scene,{attributes:true,attributeFilter:['class']});
 
-  if(peg){
-    var klar=function(){[].forEach.call(liste.querySelectorAll('li[data-k]'),function(li){still(li.dataset.k)})};
-    liste.parentNode.addEventListener('pointerenter',klar);
-    var slip=function(){
-      peger=false;liste.classList.remove('peger');
-      if(!drej)vis('bow');else vis(nu);
-      start();
-    };
-    [].forEach.call(liste.querySelectorAll('li[data-k]'),function(li){
-      var gaa=function(){peger=true;liste.classList.add('peger');vis(li.dataset.k);start()};
-      if(matchMedia('(hover:hover)').matches)li.addEventListener('pointerenter',gaa);
-      li.addEventListener('focusin',gaa);
-    });
-    liste.addEventListener('pointerleave',slip);
-    liste.addEventListener('focusout',function(e){if(!liste.contains(e.relatedTarget))slip()});
+    /* The films stand still when the opening is scrolled out of view */
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){synlig=es[0].intersectionRatio>.3},{threshold:[0,.3,.6]}).observe(scene);
+
+    if(peg){
+      var rk=[].slice.call(liste.querySelectorAll('li[data-k]')),
+          klar=function(){rk.forEach(function(li){still(li.dataset.k)})},
+          slip=function(){
+            peger=false;liste.classList.remove('peger');
+            vis(glid?nu:base);
+            start();
+          };
+      liste.addEventListener('pointerenter',klar);
+      rk.forEach(function(li){
+        var gaa=function(){peger=true;liste.classList.add('peger');vis(li.dataset.k);start()};
+        if(mus)li.addEventListener('pointerenter',gaa);
+        li.addEventListener('focusin',gaa);
+      });
+      liste.addEventListener('pointerleave',slip);
+      liste.addEventListener('focusout',function(e){if(!liste.contains(e.relatedTarget))slip()});
+    }
+    vis(base);
+    start();
   }
-  vis('bow');
-  start();
+  var alle=nr!=='1';
+  var foerst=skib?'skib':'bow';
+  side('sea',foerst,alle?[foerst,'kutter','yacht','marina','offshore-vessels','cargo']:[foerst,'yacht','marina'],{yacht:'marina',marina:'yacht'});
+  if(alle)side('land','power',['power','crane','burnt-turbine','farm','digger'],{});
 })();
