@@ -1040,3 +1040,21 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (max-width:1000px){.leder{display:none}
 .tegnf li::before{content:"";position:absolute;left:12px;width:2.4px;top:26px;bottom:0;background:var(--red);transform:scaleY(0);transform-origin:50% 0;transition:transform .3s}.tegnf li.on::before{transform:none}}
 @media (prefers-reduced-motion:reduce){.tegnf li,.tegnf li::before,.tegnf b,.tegnf span,.leder.on path,.skib .op.on path{transition:none}}
+
+/* Fotos ved punkterne på en tegning: på pc hen over den stille del af tegningen, på telefon under teksten */
+.vink{margin-top:10px;font-size:17px;color:#4A5870}.vink .tryk{display:none}
+.tegnf figure{margin:0}.tegnf figure img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover}
+.tegnf figcaption{margin-top:9px;font-size:15px;line-height:1.35;color:var(--navy)}
+@media (min-width:1001px){
+  .medfoto .tegnf li{position:static}
+  .medfoto .tegnf figure{position:absolute;z-index:3;padding:0;background:#fff;box-shadow:0 0 0 14px #fff;pointer-events:none;opacity:0;clip-path:inset(-14px 100% -14px -14px);transition:opacity .15s}
+  .medfoto .tegnf figure.hoejre{right:var(--pad)}.medfoto .tegnf figure.venstre{left:var(--pad);clip-path:inset(-14px -14px -14px 100%)}
+  .medfoto .tegnf li.on figure{opacity:1;clip-path:inset(-14px);transition:opacity 0s .3s,clip-path .45s .3s var(--ud)}
+}
+@media (max-width:1000px){
+  .vink .mus{display:none}.vink .tryk{display:inline}.vink + .stryg{margin-top:2px}
+  .tegnf figure{display:none;grid-column:2;margin-top:12px}.tegnf li.aaben figure{display:block;animation:fotoind .3s both}
+  .tegn[data-on] .tegnf li.aaben{opacity:1}
+  @keyframes fotoind{from{opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){.medfoto .tegnf figure,.medfoto .tegnf li.on figure,.tegnf li.aaben figure{transition:none;animation:none}}
