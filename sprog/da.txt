@@ -602,12 +602,6 @@ Last
 Quays and installations
 Kajer og anlæg
 
-Liability and property damage.
-Ansvars- og tingsskader.
-
-After the survey: <a>Repair invoice review</a>.
-Efter besigtigelsen: <a>Gennemgang af reparationsregninger</a>.
-
 # Tegningerne på områdesiderne
 In dry dock
 I tørdok
@@ -668,9 +662,6 @@ Gearkasse
 
 Generator
 Generator
-
-After the repair: <a>Repair invoice review</a>.
-Efter reparationen: <a>Gennemgang af reparationsregninger</a>.
 
 Connecting rod
 Plejlstang
@@ -995,8 +986,8 @@ Havbrug og landbaserede anlæg.
 Excavators, loaders, forestry machines and production machinery.
 Gravemaskiner, læssemaskiner, skovmaskiner og produktionsmaskiner.
 
-<b>Not on the list?</b> The lists are examples. We survey almost any engine or machine, at sea and on land. <a>Call or write</a>
-<b>Står det ikke på listen?</b> Listerne er eksempler. Vi besigtiger næsten alle motorer og maskiner, til søs og på land. <a>Ring eller skriv</a>
+<b>Not on the list?</b> The lists are examples. We survey almost any engine or machine, at sea and on land. Call <a>+45 20 27 70 63</a> or write to <a>info@nordic-marine.dk</a>.
+<b>Står det ikke på listen?</b> Listerne er eksempler. Vi besigtiger næsten alle motorer og maskiner, til søs og på land. Ring på <a>+45 20 27 70 63</a>, eller skriv til <a>info@nordic-marine.dk</a>.
 
 P&I and liability claims
 P&I- og ansvarsskader
@@ -1928,3 +1919,16 @@ Det, der hører til skaden
 
 If the ship has not been repaired yet, start with the <a>hull and machinery damage survey</a>.
 Er skibet ikke repareret endnu, så start med en <a>besigtigelse af kasko- og maskinskaden</a>.
+
+On board, at the yard or on site. We know large parts of Europe, Greenland and the USA.
+Om bord, på værftet eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
+
+At the plant or on site. We know large parts of Europe, Greenland and the USA.
+På værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.
+
+After the repair: invoice review
+Efter reparationen: gennemgang af regningen
+
+On your instruction, we check the invoice against the damage and the work carried out.
+Når I beder om det, holder vi regningen op mod skaden og det udførte arbejde.
+
