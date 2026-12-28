@@ -964,19 +964,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .tegnf b{font-size:clamp(20px,1.6vw,27px)}.tegnf span,.tegnf a{font-size:clamp(17px,1vw,19px)}
 @media (min-width:1001px){.tegnf{row-gap:0}.tegnf li{grid-row:span 3;grid-template-rows:subgrid}}
 @media (max-width:1000px){.tegnf b{font-size:23px}}
-/* Telefon: skibet fylder bredden, resten af kajen fortsætter ud af skærmen */
-@media (max-width:679px){.skib{width:calc((100% + 2*var(--pad))*1.33);max-width:none;margin-left:calc(-1*var(--pad) - (100% + 2*var(--pad))*.07)}}
 .tegn + .luft{padding-top:0}
-
-/* Tegningerne på områdesiderne: på telefon kan de skubbes sidelæns, så alle bogstaver kan nås */
-.stryg{display:none}
-.rul:focus-visible{outline-offset:-3px}
-@media (max-width:679px){
-  .stryg{display:block;margin-top:8px;font-size:15px;color:#4A5870}
-  .rul{overflow-x:auto;overscroll-behavior-x:contain;margin:0 calc(-1*var(--pad));padding:0 var(--pad) 10px}
-  .rul .skib{width:200%;margin-left:0}
-  .rul .skib .mk{transform:scale(1.5)}.rul .skib .op path{stroke-width:3.4}
-}
 
 /* Under hver tegning: også andre skader end dem, bogstaverne viser */
 .andet{display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:center;margin-top:clamp(24px,3.6vh,36px);padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);font-size:18px;line-height:1.45}
@@ -1018,19 +1006,13 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .skrog.ens img{aspect-ratio:1}
 }
 
-/* Teksten under tegningen: rød streg over teksten og op til bogstavet, så tegnes delen op. De andre tekster træder tilbage */
+/* Teksten under tegningen tegner delen op. De andre tekster træder tilbage */
 .tegn .wrap{position:relative}
 .tegnf li{position:relative;transition:opacity .25s}.tegnf b,.tegnf span{transition:color .2s}
 .tegn[data-on] .tegnf li:not(.on){opacity:.3}
 .tegnf li.on b{color:var(--red)}.tegnf li.on span{color:var(--navy)}
-.leder{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
-.leder path{fill:none;stroke:var(--red);stroke-width:2.4;stroke-dasharray:1;stroke-dashoffset:1;opacity:0}
-.leder.on path{stroke-dashoffset:0;opacity:1;transition:stroke-dashoffset .3s linear}
 @media (min-width:1001px){.skib .op.on path{transition-delay:.25s}}
-/* Tekster i to spalter eller én: kort streg ved siden af teksten i stedet */
-@media (max-width:1000px){.leder{display:none}
-.tegnf li::before{content:"";position:absolute;left:12px;width:2.4px;top:26px;bottom:0;background:var(--red);transform:scaleY(0);transform-origin:50% 0;transition:transform .3s}.tegnf li.on::before{transform:none}}
-@media (prefers-reduced-motion:reduce){.tegnf li,.tegnf li::before,.tegnf b,.tegnf span,.leder.on path,.skib .op.on path{transition:none}}
+@media (prefers-reduced-motion:reduce){.tegnf li,.tegnf b,.tegnf span,.skib .op.on path{transition:none}}
 
 /* Fotos ved punkterne på en tegning: på pc hen over den stille del af tegningen, på telefon under teksten */
 .vink{margin-top:10px;font-size:17px;color:#4A5870}.vink .tryk{display:none}
@@ -1043,7 +1025,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .medfoto .tegnf li.on figure{opacity:1;clip-path:inset(-14px);transition:opacity 0s .3s,clip-path .45s .3s var(--ud)}
 }
 @media (max-width:1000px){
-  .vink .mus{display:none}.vink .tryk{display:inline}.vink + .stryg{margin-top:2px}
+  .vink .mus{display:none}.vink .tryk{display:inline}
   .tegnf figure{display:none;grid-column:2;margin-top:12px}.tegnf li.aaben figure{display:block;animation:fotoind .3s both}
   .tegn[data-on] .tegnf li.aaben{opacity:1}
   @keyframes fotoind{from{opacity:0}}
@@ -1218,7 +1200,7 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 @media (max-width:900px){.top.show nav{min-height:calc(100vh - var(--head));min-height:calc(100dvh - var(--head))}}
 
 /* The whole-ship drawing on Services: many short points, and a last line that draws up everything */
-.hele .leder,.hele .usynlig,.hele .tegnf li::before{display:none}
+.hele .usynlig{display:none}
 .hele .mk text{font-size:16px}
 .hele .tegnf{grid-auto-flow:column;grid-template-rows:repeat(5,auto);gap:9px clamp(20px,2.4vw,40px)}
 .hele .tegnf li{display:flex;gap:12px;align-items:center;grid-row:auto}
@@ -1233,7 +1215,7 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .tegn.hele{--under:272px}
 .hele .tegnf + .note{margin-top:16px}
 @media (max-width:1000px){.hele .tegnf{grid-auto-flow:row;grid-template-rows:none;gap:14px 16px}.hele .tegnf b{font-size:17px}.hele .tegnf .alt{grid-row:auto}.hele .alt b{font-size:18px}}
-@media (max-width:679px){.hele .tegnf{grid-template-columns:repeat(2,minmax(0,1fr))}.hele .rul .skib .mk{transform:scale(1.2)}}
+@media (max-width:679px){.hele .tegnf{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:1000px){.hele .tegnf{row-gap:4px}.hele .tegnf li{flex-wrap:wrap;min-height:44px}.hele .tegnf b{flex:1}.hele .tegnf li.aaben{grid-column:1/-1}.hele .tegnf figure{flex:0 0 100%}}
 
 /* Front page: three damages from the firm's own photos */
@@ -1368,3 +1350,42 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .cases .first.uden .tid{margin-top:0}
 .cases .first.uden .tid li:first-child{border-top:0;padding-top:0}
 @media (max-width:900px){.cases .first.uden .tid{margin-top:8px}.cases .first.uden .tid li:first-child{border-top:1px solid #C3CCD9;padding-top:13px}}
+
+/* Drawings with four parts: the list to the left, the drawing with the text and photo of the chosen part to the right (built in site.js) */
+.knapper button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:0;background:none;border:0;color:var(--navy);font:400 23px/1.2 Caslon,"Libre Caslon Text",Georgia,serif;text-align:left;cursor:pointer}
+.knapper i{flex:none;display:grid;place-items:center;width:28px;height:28px;background:var(--red);color:#fff;font:600 15px/1 Franklin,Arial,sans-serif}
+@media (hover:hover){.knapper button:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}}
+.knapper b{font-weight:400}.knapper .on{color:var(--red)}
+.delfelt>div:not(.on){display:none}
+.delfelt span{display:block;font-size:19px;line-height:1.45;color:var(--ink,#2C3950);text-wrap:pretty}
+.delfelt a{display:inline-block;margin-top:6px;padding:10px 0;font-weight:600;font-size:17px}
+.delfelt figure img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.delfelt figcaption{margin-top:9px;font-size:15px;line-height:1.35;color:var(--navy)}
+.deles[data-on] .grund{opacity:.45}.deles .skib .op.on path{transition-delay:0s}
+@media (min-width:1001px){
+  .deles .wrap{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);grid-template-rows:auto auto 1fr auto;gap:0 clamp(40px,6vw,110px)}
+  .deles h2,.deles .typer,.deles .andet{grid-column:1/-1}
+  .deles .knapper{grid-column:1;grid-row:2/4;align-self:start;margin-top:26px}
+  .deles .knapper button{min-height:64px;border-top:1px solid var(--rule);font-size:clamp(22px,1.7vw,28px)}.deles .knapper button:last-child{border-bottom:1px solid var(--rule)}
+  .deles .rul{grid-column:2;grid-row:2}.deles .rul .skib{margin-top:26px}.deles .skib .mk{transform:scale(1.35)}
+  .deles .delfelt{grid-column:2;grid-row:3/5;margin-top:24px}
+  .deles.medfoto .delfelt{min-height:236px}
+  .deles.medfoto .delfelt>.on{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:28px}
+  .deles .note,.deles .andet + .note{grid-column:1;grid-row:4;align-self:end;margin:22px 0 0;max-width:22em}
+}
+@media (max-width:1000px){
+  .knapper{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 16px;margin-top:18px}.knapper button{font-size:20px}
+  .delfelt{margin-top:14px}.delfelt span{font-size:18px}.delfelt figure{margin-top:14px;max-width:560px}
+}
+/* Phone: the whole drawing is in view, with letters large enough to read */
+@media (max-width:679px){
+  .tegn .rul{margin-inline:calc(8px - var(--pad));padding-bottom:14px}
+  .tegn .skib{width:100%;margin:22px 0 0}
+  .tegn .skib .mk{transform:translateY(18px) scale(2.6)}
+  .tegn .skib .o{stroke-width:.9}.tegn .skib .t{stroke-width:.45}.tegn .skib .op path{stroke-width:5.5}
+  .deles[data-on] .grund{opacity:.6}
+  /* twenty numbers do not fit on a phone: only the chosen one is shown on the ship */
+  .tegn.hele .skib .mk{transform:scale(2.9)}.tegn.hele .mark:not(.on){opacity:0}.hele[data-on=alt] .mark{opacity:0!important}
+}
+.deles .note a{display:inline;margin:0;padding:0}
+@media (max-width:359px){.knapper{grid-template-columns:minmax(0,1fr);gap:0}}

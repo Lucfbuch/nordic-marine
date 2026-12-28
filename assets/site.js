@@ -185,22 +185,43 @@
     o.observe(p);
   });
 
-  /* The drawings: the text under a drawing draws up its part in red, by pointer, keyboard or tap. The drawing itself does not react */
-  $$('.tegn').forEach(function(t){
-    var w=t.querySelector('.wrap'), dele=$$('[data-d]',t), ns='http://www.w3.org/2000/svg',
-        leder=document.createElementNS(ns,'svg'), streg=document.createElementNS(ns,'path');
-    leder.setAttribute('class','leder');leder.setAttribute('aria-hidden','true');streg.setAttribute('pathLength','1');
-    leder.appendChild(streg);w.appendChild(leder);
+  /* The drawings with four parts: a list of the parts, and the text and photo of the chosen one. The drawing itself does not react.
+     Built from the plain list in the page, which is what is shown without JavaScript */
+  $$('.tegn:not(.hele)').forEach(function(t,nr){
+    var ul=t.querySelector('.tegnf'), h=t.querySelector('h2'), kn=document.createElement('div'), fe=document.createElement('div'), knapper=[];
+    kn.className='knapper';kn.setAttribute('role','tablist');kn.setAttribute('aria-labelledby',h.id);fe.className='delfelt';
+    function vis(d){
+      t.setAttribute('data-on',d);
+      $$('[data-d]',t).forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)});
+      knapper.forEach(function(k){var on=k.getAttribute('data-d')===d;k.setAttribute('aria-selected',on);k.tabIndex=on?0:-1});
+    }
+    $$('li',ul).forEach(function(li){
+      var d=li.getAttribute('data-d'), k=document.createElement('button'), p=document.createElement('div'), tx=document.createElement('div'), id='del-'+nr+'-'+d;
+      k.type='button';k.id=id;k.setAttribute('role','tab');k.setAttribute('aria-controls',id+'-f');k.setAttribute('data-d',d);
+      k.appendChild(li.querySelector('i'));k.appendChild(li.querySelector('b'));
+      p.id=id+'-f';p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',id);p.setAttribute('data-d',d);
+      p.appendChild(tx);
+      [].slice.call(li.children).forEach(function(e){(e.tagName==='FIGURE'?p:tx).appendChild(e)});
+      k.addEventListener('click',function(){vis(d)});
+      kn.appendChild(k);fe.appendChild(p);knapper.push(k);
+    });
+    kn.addEventListener('keydown',function(e){
+      var n=/^Arrow(Right|Down)$/.test(e.key)?1:/^Arrow(Left|Up)$/.test(e.key)?-1:0, i=knapper.indexOf(document.activeElement);
+      if(!n||i<0)return;
+      e.preventDefault();var x=knapper[(i+n+knapper.length)%knapper.length];x.focus();x.click();
+    });
+    ul.parentNode.insertBefore(kn,ul);ul.parentNode.insertBefore(fe,ul);ul.remove();
+    t.classList.add('deles');vis('A');
+  });
+
+  /* The ship with twenty numbers on Services: the text under the drawing draws up its part in red, by pointer, keyboard or tap */
+  $$('.tegn.hele').forEach(function(t){
+    var w=t.querySelector('.wrap'), dele=$$('[data-d]',t);
     function vis(d){
       if(d)t.setAttribute('data-on',d);else t.removeAttribute('data-on');
       dele.forEach(function(e){e.classList.toggle('on',e.getAttribute('data-d')===d)});
-      leder.classList.remove('on');
       if(!d)return;
-      /* the line runs over the text and up to the letter in the drawing */
-      var o=w.getBoundingClientRect(), r=t.querySelector('.mark[data-d="'+d+'"] rect').getBoundingClientRect(),
-          c=t.querySelector('li[data-d="'+d+'"]').getBoundingClientRect(), x=r.left+r.width/2-o.left, y=c.top-o.top-13;
-      streg.setAttribute('d','M'+Math.min(c.left-o.left,x)+' '+y+'H'+Math.max(c.right-o.left,x)+'M'+x+' '+y+'V'+(r.bottom-o.top));
-      streg.getBoundingClientRect();leder.classList.add('on');
+      var o=w.getBoundingClientRect(), r=t.querySelector('.mark[data-d="'+d+'"] rect').getBoundingClientRect();
       /* a photo of the part lies over the quiet side of the drawing */
       var fo=t.querySelector('li[data-d="'+d+'"] figure');
       if(fo&&matchMedia('(min-width:1001px)').matches){var sk=t.querySelector('.skib').getBoundingClientRect();fo.style.top=(sk.top-o.top)+'px';var plads=r.top-sk.top,bw=Math.round((plads-54)*1.25);fo.style.width=bw+'px';
@@ -231,22 +252,9 @@
         var b=t.querySelector('.skib').getBoundingClientRect(), over=document.querySelector('.top').getBoundingClientRect().bottom+12, vent=!foto&&b.top<over;
         if(vent){fri();scrollBy({top:b.top-over,behavior:still.matches?'auto':'smooth'})}
         setTimeout(function(){tryk(d)},vent&&!still.matches?450:0);
-        /* phone: the text under a wide drawing brings its part into view */
-        var rul=t.querySelector('.rul'), m=t.querySelector('.mark[data-d="'+d+'"]');
-        if(rul&&m){var r=rul.getBoundingClientRect(), k=m.getBoundingClientRect();
-          rul.scrollTo({left:rul.scrollLeft+k.left+k.width/2-r.left-r.width/2,behavior:still.matches?'auto':'smooth'})}
       });
     });
   });
-
-  /* A drawing wider than the phone can be reached with Tab and moved with the arrow keys. Not on a computer, where it all fits */
-  var ruller=$$('.rul');
-  function naa(){ruller.forEach(function(r){
-    var bred=r.scrollWidth>r.clientWidth+1, h=r.closest('[aria-labelledby]');
-    if(!bred){r.removeAttribute('tabindex');r.removeAttribute('role');r.removeAttribute('aria-labelledby');return}
-    r.tabIndex=0;r.setAttribute('role','group');if(h)r.setAttribute('aria-labelledby',h.getAttribute('aria-labelledby'));
-  })}
-  naa();addEventListener('resize',naa);
 
   /* Front page: the header is see-through over the film and turns solid when the page is scrolled */
   if(document.documentElement.hasAttribute('data-start')){
@@ -286,7 +294,7 @@
   function tegnPlads(){
     var hd=document.querySelector('.top');
     $$('.tegn').forEach(function(t){
-      var s=t.querySelector('.rul .skib'),h=t.querySelector('h2'),f=t.querySelector('.tegnf');
+      var s=t.querySelector('.rul .skib'),h=t.querySelector('h2'),f=t.querySelector('.delfelt')||t.querySelector('.tegnf');
       if(!s||!h||!f)return;
       s.style.maxHeight='';
       if(innerWidth<1001)return;

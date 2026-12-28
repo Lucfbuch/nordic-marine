@@ -744,9 +744,6 @@ Schematic drawing, not to scale.
 Skematisk tegning, ikke i skala.
 
 # Tegningerne på områdesiderne
-Swipe the drawing sideways to see all of it.
-Skub tegningen til siden for at se det hele.
-
 In dry dock
 I tørdok
 
@@ -950,12 +947,6 @@ Skadebesigtigelse, tilsyn med reparation og besigtigelse før køb eller salg.
 Grounding, collision and engine damage, and inspection before a sale or purchase.
 Grundstødning, kollision og motorskade samt besigtigelse før køb eller salg.
 
-Point at a text to see a photo of the part.
-Hold musen over en tekst for at se et foto af delen.
-
-Tap a text to see a photo of the part.
-Tryk på en tekst for at se et foto af delen.
-
 Main shaft with bearing housing
 Hovedaksel med lejehus
 
@@ -1011,23 +1002,11 @@ Eltavle på palle
 Hold after a fire
 Lastrum efter brand
 
-Point at a text to see the part. B and C also show a photo.
-Hold musen over en tekst for at se delen. Ved B og C er der også et foto.
-
-Tap a text to see the part. B and C also show a photo.
-Tryk på en tekst for at se delen. Ved B og C er der også et foto.
-
 Boiler room after a fire
 Kedelrum efter brand
 
 Burnt electrical panel
 Udbrændt eltavle
-
-Point at a text to see the part. A and D also show a photo.
-Hold musen over en tekst for at se delen. Ved A og D er der også et foto.
-
-Tap a text to see the part. A and D also show a photo.
-Tryk på en tekst for at se delen. Ved A og D er der også et foto.
 
 Fuel feed
 Brændselsindfødning
@@ -1043,12 +1022,6 @@ Skematisk tegning, ikke i skala. Et mindre flisfyret værk, der leverer strøm o
 
 Wheel loader with the engine cover open
 Gummiged med åben motorhjelm
-
-Point at a text to see the part. C and D also show a photo.
-Hold musen over en tekst for at se delen. Ved C og D er der også et foto.
-
-Tap a text to see the part. C and D also show a photo.
-Tryk på en tekst for at se delen. Ved C og D er der også et foto.
 
 Lift arm and linkage
 Løftearm og led
@@ -1077,12 +1050,6 @@ Revneprøvning af en svejsning ved kranfoden
 Tracks and undercarriage of a toppled crane
 Bælter og undervogn på en væltet kran
 
-Point at a text to see the part. A, C and D also show a photo.
-Hold musen over en tekst for at se delen. Ved A, C og D er der også et foto.
-
-Tap a text to see the part. A, C and D also show a photo.
-Tryk på en tekst for at se delen. Ved A, C og D er der også et foto.
-
 Boom
 Udligger
 
@@ -1106,12 +1073,6 @@ Skematisk tegning, ikke i skala. Udliggeren er sænket og vist forkortet.
 
 Collars and pipes adrift in heavy sea
 Flyderinge og rør, der driver i hård sø
-
-Point at a text to see the part. B also shows a photo.
-Hold musen over en tekst for at se delen. Ved B er der også et foto.
-
-Tap a text to see the part. B also shows a photo.
-Tryk på en tekst for at se delen. Ved B er der også et foto.
 
 Mooring
 Fortøjning
@@ -1154,12 +1115,6 @@ Skadet krumtapaksel ved siden af motorblokken
 
 Scored piston
 Stempel med rivninger
-
-Point at a text to see the part. A, B and C also show a photo.
-Hold musen over en tekst for at se delen. Ved A, B og C er der også et foto.
-
-Tap a text to see the part. A, B and C also show a photo.
-Tryk på en tekst for at se delen. Ved A, B og C er der også et foto.
 
 Indentation marked up in dock
 Indtrykning tegnet op i dok
