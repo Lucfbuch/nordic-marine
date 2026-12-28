@@ -5,19 +5,20 @@
 .scene .glid.vis{opacity:1}
 @media (prefers-reduced-motion:reduce){.scene .glid{transition:none}}
 .lag video{transition:opacity .8s ease}
-/* Wide screens: the yacht is seen from above and sails across the top, clear of the text. The sea below it fades into the navy. */
+/* Wide screens: a film whose motif lies in the middle is moved up, clear of the text, and the picture below it fades into the navy.
+   The yacht is seen from above there and sails across the top. */
 @media (min-width:1024px){
-  .scene .glid[data-k="yacht"]{background:var(--navy)}
-  .scene .glid[data-k="yacht"] :is(img,video){inset:-21% 0 21%;-webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 98%);mask-image:linear-gradient(to bottom,#000 58%,transparent 98%)}
+  .scene .glid[style*="--op"]{background:var(--navy)}
+  .scene .glid[style*="--op"] :is(img,video){inset:calc(var(--op) * -1) 0 var(--op);-webkit-mask-image:linear-gradient(to bottom,#000 58%,transparent 98%);mask-image:linear-gradient(to bottom,#000 58%,transparent 98%)}
 }
 
 /* 4: the row whose film is showing gets a line that runs while the film plays */
-[data-yacht="4"] #p-sea li{position:relative}
-[data-yacht="4"] #p-sea li.nu::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:-1px;height:2px;background:#fff;transform-origin:0 50%;animation:ylinje var(--tid,8s) linear both}
-[data-yacht="4"] #p-sea.peger li.nu::before{animation:none}
-[data-yacht="4"] #p-sea li:last-child.nu::before{bottom:0}
+.ymark .hvor li{position:relative}
+.ymark .hvor li.nu::before{content:"";position:absolute;z-index:1;left:0;right:0;bottom:-1px;height:2px;background:#fff;transform-origin:0 50%;animation:ylinje var(--tid,8s) linear both}
+.ymark .hvor.peger li.nu::before{animation:none}
+.ymark .hvor li:last-child.nu::before{bottom:0}
 @keyframes ylinje{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@media (prefers-reduced-motion:reduce){[data-yacht="4"] #p-sea li.nu::before{animation:none}}
+@media (prefers-reduced-motion:reduce){.ymark .hvor li.nu::before{animation:none}}
 
 /* 3: split screen, the yacht in a band above, the ship below it under the text */
 .scene.delt{display:grid;grid-template-rows:minmax(0,40fr) minmax(0,60fr)}
@@ -47,18 +48,30 @@
   .ybaand .lag{height:clamp(300px,30vw,480px)}
 }
 
-/* The line that switches between the drafts */
-.kbar{position:fixed;z-index:90;left:50%;bottom:14px;transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:5px 6px 5px 16px;background:rgba(7,20,43,.94);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:999px;font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.28)}
-.kbar b{font-weight:500;color:#C9D3E3;margin-right:8px}
-.kbar a{display:flex;align-items:center;min-height:36px;padding:0 12px;border-radius:999px;color:#fff;text-decoration:none}
+/* The line that switches between the drafts, and under it the choice of first film */
+.kbar{position:fixed;z-index:90;left:50%;bottom:12px;transform:translateX(-50%);padding:4px 6px;background:rgba(7,20,43,.94);color:#fff;border:1px solid rgba(255,255,255,.28);border-radius:22px;font:500 14px/1 system-ui,-apple-system,"Segoe UI",sans-serif;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.28)}
+.kbar div{display:flex;align-items:center;gap:2px;padding-left:10px}
+.kbar div + div{border-top:1px solid rgba(255,255,255,.18)}
+.kbar b{font-weight:500;color:#C9D3E3;margin-right:auto;padding-right:10px}
+.kbar a{display:flex;align-items:center;min-height:34px;padding:0 12px;border-radius:999px;color:#fff;text-decoration:none}
 .kbar a:hover{background:rgba(255,255,255,.14)}
 .kbar a[aria-current]{background:#fff;color:#07142B}
 .kbar a i{font-style:normal;margin-left:7px}
 @media (max-width:860px){.kbar a i{display:none}.kbar a{padding:0 14px}}
 
+/* Another first film (?skib=): the bow film under it is not shown */
+[data-skib] .scene[data-side="sea"] > :is(img,video),[data-skib] .scene.delt .del:not(.lag) > :is(img,video){visibility:hidden}
+
 /* Narrow screens: the text lies over the whole film, so the films are held darker, and the draft line gets room under the list */
 @media (max-width:1023px){
   .scene .glid::after{content:"";position:absolute;inset:0;background:rgba(7,20,43,.22)}
   [data-start="3"] .tosidet .scene.delt::after{background:rgba(7,20,43,.74)}
-  [data-yacht] .start.tosidet{padding-bottom:76px}
+  [data-yacht] .start.tosidet{padding-bottom:106px}
+}
+
+/* Wide screens: the draft line is one low row, so that it does not cover the last row of the list */
+@media (min-width:861px){
+  .kbar{display:flex;bottom:5px;padding:2px 6px}
+  .kbar div + div{border-top:0;border-left:1px solid rgba(255,255,255,.22);margin-left:8px}
+  .kbar a{min-height:30px;padding:0 10px}
 }
