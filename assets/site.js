@@ -224,6 +224,12 @@
   })}
   naa();addEventListener('resize',naa);
 
+  /* Front page: the header is see-through over the film and turns solid when the page is scrolled */
+  if(document.documentElement.hasAttribute('data-start')){
+    var nede=function(){document.documentElement.classList.toggle('nede',scrollY>40)};
+    nede();addEventListener('scroll',nede,{passive:true});
+  }
+
   /* Phone menu */
   var top=document.querySelector('.top'), menu=document.querySelector('.menu');
   function show(on){top.classList.toggle('show',on);menu.setAttribute('aria-expanded',on);menu.textContent=on?ord.close:ord.menu}

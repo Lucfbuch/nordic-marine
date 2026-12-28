@@ -786,15 +786,6 @@ Døgnvagt
 Our office on Jessens Mole in Svendborg.
 Vores kontor på Jessens Mole i Svendborg.
 
-Urgent damage? Call 24/7 on <b>+45 20 27 70 63</b>
-Akut skade? Ring 24/7 på <b>+45 20 27 70 63</b>
-
-Urgent? <b>Call 24/7</b>
-Akut? <b>Ring 24/7</b>
-
-Language and 24-hour line
-Sprog og døgnvagt
-
 # ===== nye sætninger, 27-12-2026 =====
 
 Case: Umoe Ventus, burnt out off Bagenkop
@@ -2053,3 +2044,11 @@ Vi rejser derhen, hvor skaden er. Indtil nu har det været Danmark, Grønland, F
 
 Contact a surveyor, 24-hour line | Nordic Marine
 Kontakt en surveyor, døgnvagt | Nordic Marine
+
+# Toppen i én linje (28/12)
+
+Urgent? Call 24/7
+Akut? Ring 24/7
+
+Call 24/7
+Ring 24/7
