@@ -1026,7 +1026,7 @@ Shipyard risk assessment
 Risikovurdering af værfter
 
 Assessment of a yard under JH 143 for the builders’ risk insurer.
-Vurdering af et værft efter JH 143 for byggerisikoforsikringen.
+Vurdering af et værft efter JH&nbsp;143 for byggerisikoforsikringen.
 
 Surveys of fishing vessels
 Besigtigelse af fiskefartøjer
@@ -1974,8 +1974,5 @@ Til advokater om det tekniske i en sag
 We do not advise on cover or law.
 Vi rådgiver ikke om dækning og jura.
 
-Engine block and crankshaft taken apart on a workshop floor
-Motorblok og krumtapaksel skilt ad på et værkstedsgulv
-
-Engine block and crankshaft in the workshop
-Motorblok og krumtapaksel på værkstedet
+Motor yachts on supports ashore in front of a boatyard hall
+Motoryachter på land på støtter foran en værftshal
