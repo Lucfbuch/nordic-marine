@@ -1394,8 +1394,8 @@ Kraftvarmeværker
 
 # Forsiden: tre skader fra firmaets egne billeder
 
-Damage we have surveyed
-Skader, vi har besigtiget
+Examples of damage we have surveyed
+Eksempler på skader, vi har besigtiget
 
 # Forsiden: det mørke felt med fakta
 
