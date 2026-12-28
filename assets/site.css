@@ -1074,6 +1074,7 @@ main p,main dd,main figcaption{text-wrap:pretty}
   .und-p>div:nth-child(3){grid-column:auto;margin:0;border:0}
   .und-p>div:nth-child(3) ul{display:block}
 }
+@media (min-width:1360px){.und:not(.smal) .und-p{width:700px}}
 /* A short wait before a panel opens or closes, so the mouse can cross the next menu item on its way down */
 @media (min-width:901px) and (hover:hover){.und:hover .und-p{visibility:visible;opacity:1;z-index:31;transition:opacity .1s .14s,visibility 0s .14s}}
 @media (min-width:901px){.und-k.tekst{white-space:nowrap}}
