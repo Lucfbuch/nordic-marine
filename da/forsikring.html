@@ -34,6 +34,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordic Marine","item":"https://nordic-marine.dk/da/"},{"@type":"ListItem","position":2,"name":"For forsikring","item":"https://nordic-marine.dk/da/forsikring.html"}]},{"@type":"Service","name":"Besigtigelse af kasko-, maskin-, last- og ansvarsskader for forsikringsselskaber","serviceType":"Skibsbesigtigelse","url":"https://nordic-marine.dk/da/forsikring.html","description":"Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 3.000 sager siden 2001. Foreløbig melding inden for 48 timer.","provider":{"@type":"ProfessionalService","@id":"https://nordic-marine.dk/#firm","name":"Nordic Marine Consult A/S","url":"https://nordic-marine.dk/"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"For forsikring","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Kasko- og maskinskader"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Opfølgning på reparationen"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Gennemgang af reparationsregninger"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Lastskader"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Ansvars- og tingsskader"}}]}}]}
 </script>
+<link rel="stylesheet" href="../assets/3d/tre.css?v=1">
 </head>
 <body>
 <script>document.documentElement.classList.add('js')</script>
@@ -103,16 +104,20 @@
   </div>
 </section>
 
-<section class="fotos" id="how" aria-labelledby="h-t">
-  <div class="wrap">
-    <h2 id="h-t">Sådan foregår en besigtigelse</h2>
-    <ol class="trin tal" role="list">
-      <li><strong>Henvendelse</strong><span>På telefon eller mail.</span></li>
-      <li><strong>Besigtigelse</strong><span>Om bord, på værftet, på værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.</span></li>
-      <li><strong>Foreløbig melding</strong><span>På mail inden for 48 timer, når I beder om det.</span></li>
-      <li><strong>Opfølgning</strong><span>Vi holder jer orienteret og følger reparationen, hvis I beder om det.</span></li>
-      <li><strong>Rapport</strong><span>En skriftlig rapport med fotos om skadens art, årsag og omfang.</span></li>
+<section class="tre" id="how" aria-labelledby="h-how">
+  <script data-src="../assets/3d/trin.js?v=1">(function(j,s){var g,l;if(matchMedia('(prefers-reduced-motion:reduce)').matches||!window.IntersectionObserver)return;try{g=document.createElement('canvas').getContext('webgl2')}catch(e){}if(!g)return;l=g.getExtension('WEBGL_lose_context');l&&l.loseContext();s.classList.add('lev');new IntersectionObserver(function(e,o){if(!e[0].isIntersecting)return;o.disconnect();var n=document.createElement('script');n.src=j;n.onerror=function(){s.classList.remove('lev')};document.body.appendChild(n)},{rootMargin:'1500px'}).observe(s)})(document.currentScript.getAttribute('data-src'),document.currentScript.parentNode)</script>
+  <div class="tre-f">
+    <canvas aria-hidden="true"></canvas>
+    <svg class="tre-l" aria-hidden="true"><path pathLength="1"/><circle r="4.5"/></svg>
+    <h2 id="h-how">Sådan foregår en besigtigelse</h2>
+    <ol role="list">
+      <li class="paa"><img class="tre-s" src="../assets/3d/trin-1.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">1</i><strong>Henvendelse</strong><span>På telefon eller mail.</span></li>
+      <li><img class="tre-s" src="../assets/3d/trin-2.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">2</i><strong>Besigtigelse</strong><span>Om bord, på værftet, på værket eller på stedet. Vi har kendskab til store dele af Europa, Grønland og USA.</span></li>
+      <li><img class="tre-s" src="../assets/3d/trin-3.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">3</i><strong>Foreløbig melding</strong><span>På mail inden for 48 timer, når I beder om det.</span></li>
+      <li><img class="tre-s" src="../assets/3d/trin-4.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">4</i><strong>Opfølgning</strong><span>Vi holder jer orienteret og følger reparationen, hvis I beder om det.</span></li>
+      <li><img class="tre-s" src="../assets/3d/trin-5.webp" alt="" width="720" height="640" loading="lazy"><i aria-hidden="true">5</i><strong>Rapport</strong><span>En skriftlig rapport med fotos om skadens art, årsag og omfang.</span></li>
     </ol>
+    <div class="tre-t"><button type="button" aria-label="Gå til trin 1, Henvendelse"></button><button type="button" aria-label="Gå til trin 2, Besigtigelse"></button><button type="button" aria-label="Gå til trin 3, Foreløbig melding"></button><button type="button" aria-label="Gå til trin 4, Opfølgning"></button><button type="button" aria-label="Gå til trin 5, Rapport"></button></div>
   </div>
 </section>
 

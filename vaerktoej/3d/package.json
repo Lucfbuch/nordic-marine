@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "description": "Motoren under How a survey runs",
+  "scripts": {
+    "byg": "esbuild trin.js --bundle --minify --target=es2020 --define:STILL=false --outfile=../../assets/3d/trin.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
