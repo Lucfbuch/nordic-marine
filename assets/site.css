@@ -1131,11 +1131,19 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .top nav .und-p .und-alt a{display:inline;padding:0;font-size:inherit;text-decoration:underline;text-underline-offset:.2em}
 @media (min-width:901px){
   .und-p{position:absolute;top:100%;right:var(--edge);z-index:30;grid-template-columns:repeat(3,auto);gap:0 clamp(32px,4vw,64px);padding:28px 34px 24px;background:#fff;box-shadow:0 22px 44px -14px rgba(7,20,43,.3),0 0 0 1px var(--rule)}
-  .und.aaben .und-p{display:grid}
+  .und-p{display:grid;visibility:hidden;opacity:0;max-width:calc(100vw - 2*var(--edge));transition:opacity .1s .2s,visibility 0s .3s}
+  .und.aaben .und-p{visibility:visible;opacity:1;transition:none}
   .und.smal{position:relative}
   .und.smal .und-p{right:auto;left:-34px;grid-template-columns:auto;padding:20px 34px}
 }
-@media (min-width:901px) and (hover:hover){.und:hover .und-p{display:grid}}
+/* A short wait before a panel opens or closes, so the mouse can cross the next menu item on its way down */
+@media (min-width:901px) and (hover:hover){.und:hover .und-p{visibility:visible;opacity:1;z-index:31;transition:opacity .1s .14s,visibility 0s .14s}}
+@media (min-width:901px){.und-k.tekst{white-space:nowrap}}
+@media (min-width:901px) and (max-width:1100px){
+  .und:not(.smal) .und-p{left:var(--edge);grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;padding:24px 26px 22px}
+  .top nav .und-p a{white-space:normal}
+}
+@media (prefers-reduced-motion:reduce){.und-p,.und:hover .und-p{transition-duration:0s}}
 @media (max-width:900px){
   .top nav{align-items:stretch}
   .und{display:grid;grid-template-columns:minmax(0,1fr) 56px;align-items:stretch}
@@ -1204,7 +1212,7 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .hj .spr a:hover{text-decoration:underline;text-underline-offset:.22em}
 .nav-spr{display:none}
 @media (max-width:1240px){.hj .l{display:none}.hj .s{display:inline}.top{gap:22px}.top nav{gap:22px}}
-@media (min-width:901px) and (max-width:1040px){.hj .ring b{display:none}.hj .s{font-weight:600}.top{gap:18px}.top nav{gap:18px;font-size:15px}.hj{gap:16px}}
+@media (min-width:901px) and (max-width:1120px){.hj .ring b{display:none}.hj .s{font-weight:600}.top{gap:18px}.top nav{gap:18px;font-size:15px}.hj{gap:16px}}
 @media (max-width:900px){
   :root{--head:56px}
   .top{gap:6px}
@@ -1295,3 +1303,10 @@ nav.andre a{font-size:clamp(19px,1.45vw,23px)}
 .typer span{display:block;margin-top:8px;font-size:17px;line-height:1.35;color:var(--navy)}
 @media (max-width:1000px){.typer ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:679px){.typer ul{gap:18px 14px}.typer span{font-size:15px}}
+
+/* Browser test, 28 December */
+@media (max-width:1000px){.hele .tegnf b{flex:1 1 0;min-width:0;overflow-wrap:anywhere;-webkit-hyphens:auto;hyphens:auto}}
+@media (max-width:419px){.hele .tegnf{column-gap:8px}.hele .tegnf li{gap:8px}.hele .tegnf b{font-size:15.5px}}
+@media (max-width:359px){.acts .btn{padding-left:14px;padding-right:14px;font-size:15px}}
+@media (min-width:680px){.foot .kol li{padding:1px 0}.foot .kol li.nr{padding:5px 0 3px}.foot .kol a{display:inline-block;padding:5px 0}}
+@media (min-width:901px) and (max-width:960px){.top{gap:14px}.top nav{gap:14px}.hj{gap:12px}}

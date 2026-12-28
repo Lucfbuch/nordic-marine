@@ -191,7 +191,9 @@
       streg.getBoundingClientRect();leder.classList.add('on');
       /* a photo of the part lies over the quiet side of the drawing */
       var fo=t.querySelector('li[data-d="'+d+'"] figure');
-      if(fo&&matchMedia('(min-width:1001px)').matches){var sk=t.querySelector('.skib').getBoundingClientRect();fo.style.top=(sk.top-o.top)+'px';fo.style.width=Math.round((r.top-sk.top-54)*1.25)+'px'}else if(fo)fo.style.width='';
+      if(fo&&matchMedia('(min-width:1001px)').matches){var sk=t.querySelector('.skib').getBoundingClientRect();fo.style.top=(sk.top-o.top)+'px';var plads=r.top-sk.top,bw=Math.round((plads-54)*1.25);fo.style.width=bw+'px';
+        /* a caption on two lines must not reach down over the numbers */
+        for(var k=0;k<5&&bw>120&&fo.offsetHeight>plads-12;k++){bw=Math.round(bw*.92);fo.style.width=bw+'px'}}else if(fo)fo.style.width='';
     }
     $$('li[data-d]',t).forEach(function(e){
       var d=e.getAttribute('data-d'), finger=false, foto=e.querySelector('figure');
