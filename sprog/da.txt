@@ -2003,7 +2003,7 @@ The damage may be on a ship.
 Skaden kan være på et skib.
 
 In a power plant.
-I et kraftvarmeværk.
+På et kraftvarmeværk.
 
 On a crane.
 På en kran.
