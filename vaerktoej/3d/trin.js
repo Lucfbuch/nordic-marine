@@ -92,8 +92,8 @@ function start(root){
   // half a step each (G), and the first step is longer (A), because the call and the mail follow the scroll
   const G=.5,A=1.15,H=I?.4:0,J=I*G+H,N=4+A+J; // H: the harbour stays longer
   function read(){return cl(-root.getBoundingClientRect().top/(root.offsetHeight-fr.offsetHeight))*N}
-  function saet(){const l=(I-1)*G,y=I&&X>=l&&X<J;let x=y?(X-l)/(G+H)-1:X<l?X/G-I:Math.max(0,X-J-A);s1=cl((X-J)/A);const i=Math.min(3,Math.floor(x));u=i+(y?cl((x-i-.42)/.5):cl((x-i-.14)/.72))}
-  function tick(t){raf=0;const gap=t-last,dt=Math.min(.05,gap/1000||.016);last=t;w.size();XT=read();const e=1-Math.exp(-dt*9);X+=(XT-X)*e;if(Math.abs(XT-X)<.0006)X=XT;saet();drag+=(dragT-drag)*e;if(!held)dragT*=Math.exp(-dt*1.6);
+  function saet(){X=cl(X,0,N);const l=(I-1)*G,y=I&&X>=l&&X<J;let x=y?(X-l)/(G+H)-1:X<l?X/G-I:Math.max(0,X-J-A);s1=cl((X-J)/A);const i=Math.min(3,Math.floor(x));u=i+(y?cl((x-i-.42)/.5):cl((x-i-.14)/.72))}
+  function tick(t){raf=0;const gap=t-last,dt=cl(gap/1000,0,.05);last=t;w.size();XT=read();const e=1-Math.exp(-dt*9);X+=(XT-X)*e;if(Math.abs(XT-X)<.0006)X=XT;saet();drag+=(dragT-drag)*e;if(!held)dragT*=Math.exp(-dt*1.6);
     spin+=dt*1.5*(u>2.5?2:1);if(t1<0)ur=(ur-dt*V)%6.2832;fl=Math.max(0,fl-dt*3.2);
     const near=root.getBoundingClientRect().top<innerHeight*.45;if(near||t0>0)t0=Math.max(0,t0)+dt;
     if(t1>=0){t1+=dt;if(I&&u<-.7){t1=-1}}else if(I?u>-.3:near)t1=0;
