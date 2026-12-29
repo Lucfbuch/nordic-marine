@@ -4,9 +4,6 @@
 
 # ===== index.html =====
 
-Cargo damage
-Lastskader
-
 office
 kontor
 
@@ -15,9 +12,6 @@ Døgntelefon
 
 Hull and machinery damage surveys
 Besigtigelse af kasko- og maskinskader
-
-Cargo surveys
-Lastbesigtigelse
 
 Liability surveys
 Besigtigelse ved ansvarsskader
@@ -171,9 +165,6 @@ Kasko- og maskinskader
 Repair follow-up
 Opfølgning på reparationen
 
-Cargo claims
-Lastskader
-
 Liability and property damage
 Ansvars- og tingsskader
 
@@ -231,9 +222,6 @@ Dokning
 
 Newbuilding, conversion and repair
 Nybygning, ombygning og reparation
-
-Sale and purchase
-Køb og salg
 
 Ship and cargo surveys
 Besigtigelse af skibe og last
@@ -415,9 +403,6 @@ Opfølgning på værftet for forsikringsselskabet eller tilsyn for ejeren.
 
 Cargo survey
 Lastbesigtigelse
-
-Cargo damage surveys
-Besigtigelse af lastskader
 
 Survey instruction: cargo damage
 Bestilling af besigtigelse: lastskade
@@ -1059,7 +1044,7 @@ Machinery survey
 Maskinbesigtigelse
 
 Independent damage surveys of crawler, mobile and truck-mounted cranes for insurers, owners and lawyers. Overturns, structural damage and breakdowns.
-Uafhængig besigtigelse af skader på bæltekraner, mobilkraner og lastbilkraner for forsikringsselskaber, ejere og advokater. Væltning, skader på konstruktionen og havari.
+Uafhængig besigtigelse af skader på bæltekraner, mobilkraner og lastbilkraner for forsikring, ejere og advokater: væltning, havari og skader på konstruktionen.
 
 Overturn and collapse
 Væltning og kollaps
@@ -1295,8 +1280,8 @@ Kedelrum sodet til efter brand med kedel, silo og fødesnegle
 Burnt-out forwarder standing in a beech forest
 Udbrændt udkørselsmaskine i en bøgeskov
 
-Nordic Marine Consult A/S is a firm of independent surveyors in Svendborg, Denmark. Three qualified marine engineers with seagoing experience: Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
-Nordic Marine Consult A/S er et firma med uafhængige surveyors i Svendborg. Tre maskinmestre med søerfaring: Søren Meyer, Johnny L. Pedersen og Christian S. Meyer.
+Independent surveyors in Svendborg, Denmark. Three qualified marine engineers with seagoing experience: Søren Meyer, Johnny L. Pedersen and Christian S. Meyer.
+Uafhængige surveyors i Svendborg. Tre maskinmestre med søerfaring: Søren Meyer, Johnny L. Pedersen og Christian S. Meyer.
 
 Independent surveyors in Svendborg since 2001 | Nordic Marine
 Uafhængige surveyors i Svendborg siden 2001 | Nordic Marine
@@ -1386,8 +1371,8 @@ Teknisk besigtigelse for advokater
 Technical survey
 Teknisk besigtigelse
 
-Independent technical surveys for lawyers: nature, cause and extent of damage to ships and machinery, described by qualified marine engineers. Reports in Danish or English.
-Uafhængig teknisk besigtigelse for advokater: art, årsag og omfang af skader på skibe og maskiner, beskrevet af maskinmestre. Rapporter på dansk eller engelsk.
+Independent technical surveys for lawyers: nature, cause and extent of damage to ships and machinery. Written reports in Danish or English.
+Uafhængig teknisk besigtigelse for advokater: art, årsag og omfang af skader på skibe og maskiner. Skriftlige rapporter på dansk eller engelsk.
 
 Technical surveys for lawyers | Nordic Marine
 Teknisk besigtigelse for advokater | Nordic Marine
@@ -1694,8 +1679,8 @@ Hurtig og effektiv sagsgennemgang
 We aim to handle every case quickly and efficiently, with good dialogue between all parties.
 Vi bestræber os på en hurtig og effektiv sagsgennemgang med god dialog mellem alle parter.
 
-Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 3,000 cases since 2001. Preliminary report within 48 hours.
-Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 3.000 sager siden 2001. Foreløbig melding inden for 48 timer.
+Independent damage surveys for underwriters and claims handlers, on ships and on machinery on land. More than 3,000 cases since 2001.
+Uafhængig besigtigelse af skader for underwritere og skadebehandlere, på skibe og på maskiner på land. Over 3.000 sager siden 2001.
 
 Most of our instructions come from insurers. Since 2001 we have handled more than 3,000 cases, on ships and on machinery on land.
 De fleste af vores opgaver kommer fra forsikringsselskaber. Siden 2001 har vi haft over 3.000 sager, på skibe og på maskiner på land.
