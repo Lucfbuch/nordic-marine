@@ -54,7 +54,7 @@
 }
 /* small phones */
 @media (max-width:1000px) and (orientation:portrait) and (max-height:600px){.tre ol>li,.tre-h>li{top:64%}.tre .tre-f h2{top:68px;font-size:23px}.tre-h>li{font-size:24px}.tre-b{top:47.5%}}
-@media (max-width:350px) and (max-height:600px){.tre ol>li{top:63%}.tre li strong{font-size:18px}.tre li span{font-size:15.5px;line-height:1.36;margin-top:0}}
+@media (max-width:350px) and (max-height:600px){.tre-b{top:45.6%}.tre ol>li{top:63%}.tre li strong{font-size:18px}.tre li span{font-size:15.5px;line-height:1.36;margin-top:0}}
 /* a phone on its side: text on the left, picture on the right, as on a computer */
 @media (max-width:1000px) and (max-height:560px) and (orientation:landscape){
   .tre .tre-f h2{left:20px;top:calc(var(--head) + 14px);font-size:22px}
