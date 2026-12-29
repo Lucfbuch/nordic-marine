@@ -22,7 +22,7 @@ De engelske sider er ren HTML uden byggetrin. Den danske udgave laves af et lill
 - `assets/3d/`: motoren i 3D under "How a survey runs" på `insurers.html`. Modellen er tegnet i kode, viser ingen rigtig sag og hentes først, når man nærmer sig afsnittet. Teksten til de fem trin rettes i `insurers.html`. Vil man ikke have bevægelse, eller mangler browseren WebGL, vises de fem billeder `trin-1.webp` til `trin-5.webp`. Kilden ligger i `vaerktoej/3d/`: `npm install`, `npm run byg`, og sæt derefter `?v=` op i `insurers.html`.
 - `assets/logo/`, `assets/fonts/`: logo og skrifter (Libre Caslon og Libre Franklin, OFL). `overskrift.woff2` er Libre Caslon Display med kraftigere ring over å, så "på" ikke læses som "pa".
 - `sitemap.xml`, `robots.txt`: til Google og AI-søgning. `sitemap.xml` skrives af `sprog/byg.py`.
-- `.htaccess`: sender den gamle sides adresser videre til de nye. Virker kun på et webhotel med LiteSpeed eller Apache.
+- `lancering/`: bygger den pakke, der lægges på webhotellet, og prøver den bagefter. Her ligger også reglerne, der sender den gamle sides adresser videre.
 
 ## Sprog
 
@@ -37,8 +37,12 @@ De engelske sider i roden er kilden. Den danske udgave ligger i `da/` og laves a
 
 ## Ved lancering på nordic-marine.dk
 
-1. Fjern linjen `<meta name="robots" content="noindex">` på alle sider. Den holder siden ude af Google, så længe den er et udkast.
-2. Prøv de gamle adresser, fx `/insurance-claims/`, og se, at de fører til den rigtige nye side.
-3. Send `https://nordic-marine.dk/sitemap.xml` ind i Google Search Console og Bing Webmaster Tools.
+Ret ikke i siderne før lancering. Scriptet laver en færdig pakke og rører ikke repoet:
+
+1. `python3 lancering/byg.py ../pakke --test` laver en udgave til en midlertidig adresse, skjult for Google.
+2. `python3 lancering/byg.py ../pakke` laver den rigtige. Den fjerner `noindex`, laver 404-siden og kontrollerer links, billeder, film, viderestillinger, sitemap, canonical, hreflang og struktureret data. Er der en fejl, laves der ingen zip.
+3. Pak zip-filen ud i webhotellets webmappe. Filen `.htaccess` (kopi af `lancering/htaccess`) skal med. Den virker på Apache og LiteSpeed.
+4. `python3 lancering/tjek.py https://nordic-marine.dk` prøver alle sider, de gamle adresser, https, og at film kommer hele frem. Brug `--test` på den midlertidige adresse.
+5. Send `https://nordic-marine.dk/sitemap.xml` ind i Google Search Console og Bing Webmaster Tools.
 
 Canonical, delingsbillede og struktureret data peger allerede på nordic-marine.dk. Ændres telefon, adresse eller medarbejdere, så ret det også i `application/ld+json` øverst i `index.html`.
