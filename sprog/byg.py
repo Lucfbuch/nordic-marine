@@ -231,8 +231,7 @@ def vaelger(s, side, kode):
     a = f'<details class="sprogv"><summary aria-label="{SPROGORD[kode]}: {SPROG[kode]}"><i class="flag {kode}"></i><span>{SPROG[kode]}</span></summary>{liste}</details>'
     # Telefonens menu viser sprogene i en række uden liste
     s = felt(s, 'menu', f'<div class="sprogr" role="group" aria-label="{SPROGORD[kode]}">{liste}</div>')
-    s = felt(s, 'top', a)
-    return felt(s, 'fod', ''.join(f'<li><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a></li>' for k, h in links))
+    return felt(s, 'top', a)
 
 
 def videre(ny, kode):
@@ -262,7 +261,7 @@ def oversaet_ld(o, t, side, kode, noegle=''):
 
 def byg(side, kode, t):
     s = uden_kladde((ROD / side).read_text('utf-8'))
-    for f in ('head', 'top', 'menu', 'fod'):
+    for f in ('head', 'top', 'menu'):
         s = felt(s, f, '')
     s = s.replace('<html lang="en">', f'<html lang="{kode}">', 1)
     s = re.sub(r'<!doctype html>\n', f'<!doctype html>\n<!-- Lavet af sprog/byg.py ud fra {side}. Ret ikke her, men i sprog/{kode}.txt -->\n', s, count=1)
@@ -327,7 +326,7 @@ def main():
     tjek, filer, fejl = '--tjek' in sys.argv, {}, False
     for side in SIDER:
         s = (ROD / side).read_text('utf-8')
-        for f in ('head', 'top', 'menu', 'fod'):
+        for f in ('head', 'top', 'menu'):
             if f'<!-- sprog:{f} -->' not in s:
                 sys.exit(f'{side}: pladsen <!-- sprog:{f} --><!-- /sprog:{f} --> mangler')
         filer[side] = vaelger(s, side, 'en')
