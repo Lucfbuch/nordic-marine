@@ -449,9 +449,6 @@ Sejlyacht
 The office on Jessens Mole
 Kontoret på Jessens Mole
 
-Who calls us
-Hvem ringer til os
-
 # ===== contact.html =====
 
 Jessens Mole 1<br>5700 Svendborg, Denmark<br><a>Show on map</a>
@@ -584,9 +581,6 @@ Motor og aksel
 
 Whole vessel
 Hele fartøjet
-
-Condition survey for owners, buyers and sellers.
-Tilstandsbesigtigelse for ejere, købere og sælgere.
 
 Vessel and installation
 Fartøj og anlæg
@@ -1241,11 +1235,11 @@ Besigtigelse af projektlast
 Machines, components and other heavy items damaged in transport, surveyed for cargo insurers and owners.
 Maskiner, komponenter og andre tunge emner, der er skadet under transport, besigtiget for lastforsikringsselskaber og ejere.
 
-Before the item is moved
-Før emnet bliver flyttet
+Before or after the item is moved
+Før eller efter emnet bliver flyttet
 
-Instruct us while the item is still where the damage was found. Once it has been moved or repaired, the extent of the damage is hard to document.
-Kontakt os, mens emnet stadig står der, hvor skaden blev opdaget. Når det er flyttet eller repareret, er skadens omfang svært at dokumentere.
+It is easiest to record the damage while the item is still where the damage was found. If it has already been moved or repaired, call or write anyway.
+Det er lettest at registrere skaden, mens emnet stadig står der, hvor den blev opdaget. Er det allerede flyttet eller repareret, så ring eller skriv alligevel.
 
 Damaged in transport
 Skadet under transport
@@ -1551,8 +1545,8 @@ Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved sid
 
 # Udgave to efter gennemgangen: færre gentagelser, fakta
 
-Write what is damaged, where it is and your claim number. The rest can follow by phone.
-Skriv, hvad der er skadet, hvor det er, og jeres sagsnummer. Resten kan vi tage på telefon.
+Write what is damaged, where it is and your claim number, if you have one. The rest can follow by phone.
+Skriv, hvad der er skadet, hvor det er, og jeres sagsnummer, hvis I har et. Resten kan vi tage på telefon.
 
 When a case turns on what happened to a ship, an engine or a machine, we report the technical facts.
 Når en sag afhænger af, hvad der er sket med et skib, en motor eller en maskine, beskriver vi det tekniske og det faktuelle.
@@ -1602,11 +1596,11 @@ Tromle, wire og skiver, helt ud til krogblokken.
 Chain, rollers and drive.
 Bæltekæde, ruller og drev.
 
-Before the crane is moved
-Før kranen bliver flyttet
+Before or after the crane is moved
+Før eller efter kranen bliver flyttet
 
-We record the damage where the crane lies, before it is cut up or moved.
-Vi registrerer skaden, hvor kranen ligger, før den bliver skåret op eller flyttet.
+It is easiest to record the damage where the crane lies. If it has already been moved, call or write anyway.
+Det er lettest at registrere skaden, hvor kranen ligger. Er den allerede flyttet, så ring eller skriv alligevel.
 
 Silo, screws and feed hopper.
 Silo, snegle og fødetragt.
@@ -2049,3 +2043,6 @@ Prøvekørsel
 
 The wind farm service vessel burnt out off Bagenkop in December 2015. We represented her hull insurer while the wreck was removed.
 Vindmølleserviceskibet udbrændte ved Bagenkop i december 2015. Vi repræsenterede skibets kaskoforsikring, mens vraget blev fjernet.
+
+Condition and pre-purchase surveys for owners, buyers and sellers.
+Tilstandsbesigtigelse og besigtigelse før køb, for ejere, købere og sælgere.
