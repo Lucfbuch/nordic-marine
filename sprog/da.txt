@@ -227,7 +227,7 @@ Ship and cargo surveys
 Besigtigelse af skibe og last
 
 Damage, cargo and condition surveys for hull and cargo insurers, and for owners before docking, conversion or sale.
-Besigtigelse af skader, last og tilstand for kasko- og lastforsikring og for rederier før dokning, ombygning eller salg.
+Besigtigelse af skader, last og tilstand for kasko- og lastforsikringsselskaber og for rederier før dokning, ombygning eller salg.
 
 Survey instruction: ship or cargo
 Bestilling af besigtigelse: skib eller last
@@ -301,7 +301,7 @@ Damage survey of hull, rudder, shaft and machinery.
 Besigtigelse af skader på skrog, ror, aksel og maskineri.
 
 Cause and extent, and attendance during the repairs.
-Årsag og omfang og opfølgning under reparationen.
+Årsag og omfang samt opfølgning under reparationen.
 
 Survey of property damaged by the vessel, for the liability claim.
 Besigtigelse af det, fartøjet har beskadiget, til ansvarssagen.
@@ -811,7 +811,7 @@ Barge machinery
 Maskineri på foderflåden
 
 Rudder, propeller and nozzle in dock
-Ror, propel og dyse i dok
+Ror, skrue og dyse i dok
 
 Engine dismantled in the workshop
 Motor skilt ad på værkstedet
@@ -900,7 +900,7 @@ Machinery on land
 Maskiner på land
 
 Cranes, power plants, wind turbines, fish farms and construction machinery.
-Kraner, kraftværker, vindmøller, havbrug og dambrug og entreprenørmaskiner.
+Kraner, kraftvarmeværker, vindmøller, havbrug, dambrug og entreprenørmaskiner.
 
 Preliminary report
 Foreløbig melding
@@ -918,7 +918,7 @@ Damage surveys of ships and of machinery on land, repair follow-up and invoice r
 Besigtigelse af skader på skibe og på maskiner på land, opfølgning på reparationen og gennemgang af regningen.
 
 Hull, machinery and cargo damage, and condition surveys.
-Skader på skrog, maskineri og last og tilstandsbesigtigelse.
+Skader på skrog, maskineri og last samt tilstandsbesigtigelse.
 
 Trawlers, cutters and other fishing vessels.
 Trawlere, kuttere og andre fiskefartøjer.
@@ -966,7 +966,7 @@ Expert opinions and technical umpire
 Syn og skøn og teknisk opmand
 
 Technical opinions for lawyers and courts, and umpire work when the parties disagree.
-Tekniske vurderinger til advokater og retter og opmandsopgaver, når parterne er uenige.
+Tekniske vurderinger til advokater og retter samt opmandsopgaver, når parterne er uenige.
 
 Salvage
 Bjærgning
@@ -1029,7 +1029,7 @@ For insurers and owners
 For forsikring og ejere
 
 Damage to your own boat and to the other party’s.
-Skader på din egen båd og på modpartens.
+Skader på egen båd og på modpartens.
 
 Cause and extent of the damage.<span>Attendance during the repairs.</span>
 Skadens årsag og omfang.<span>Tilsyn under reparationen.</span>
@@ -1050,7 +1050,7 @@ Overturn and collapse
 Væltning og kollaps
 
 Boom and structure
-Bom og konstruktion
+Udligger og konstruktion
 
 Engine, gear and hydraulics
 Motor, gear og hydraulik
@@ -1068,10 +1068,10 @@ Survey instruction: crane
 Bestilling af besigtigelse: kran
 
 Green lattice boom of a crawler crane lying on the ground at a wind turbine site
-Grøn gitterbom fra en bæltekran ligger på jorden på en vindmølleplads
+Grøn gitterudligger fra en bæltekran ligger på jorden på en vindmølleplads
 
 Damage to boom, superstructure and undercarriage, recorded on site.
-Skader på bom, overvogn og undervogn, registreret på stedet.
+Skader på udligger, overvogn og undervogn, registreret på stedet.
 
 Deformation and cracks, and what the repair involves.
 Deformation og revner, og hvad reparationen indebærer.
@@ -1113,7 +1113,7 @@ Survey instruction: combined heat and power plant
 Bestilling af besigtigelse: kraftvarmeværk
 
 Cause and extent of the damage, and attendance during the repairs.
-Skadens årsag og omfang og opfølgning under reparationen.
+Skadens årsag og omfang samt opfølgning under reparationen.
 
 Damage survey after fire or breakdown.
 Skadebesigtigelse efter brand eller havari.
@@ -1239,7 +1239,7 @@ Project cargo surveys
 Besigtigelse af projektlast
 
 Machines, components and other heavy items damaged in transport, surveyed for cargo insurers and owners.
-Maskiner, komponenter og andre tunge emner, der er skadet under transport, besigtiget for lastforsikring og ejere.
+Maskiner, komponenter og andre tunge emner, der er skadet under transport, besigtiget for lastforsikringsselskaber og ejere.
 
 Before the item is moved
 Før emnet bliver flyttet
@@ -1393,7 +1393,7 @@ At sea and on land
 Til søs og på land
 
 Ships, cranes, power plants, wind turbines and almost any other engine or machine.
-Skibe, kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.
+Skibe, kraner, kraftvarmeværker, vindmøller og næsten alle andre motorer og maskiner.
 
 Written, with photos, in Danish or English.
 Skriftlig, med fotos, på dansk eller engelsk.
@@ -1488,8 +1488,8 @@ Gaffeltrucks
 
 # Cases: de otte sager
 
-Blue and white fishing vessel at a quay, with the wheelhouse torn open and crane chains around the hull
-Blåt og hvidt fiskefartøj ved kaj med opflænset styrehus og krankæder om skroget
+Blue and white fishing vessel at a quay, with the wheelhouse torn open and lifting chains around the hull
+Blåt og hvidt fiskefartøj ved kaj med opflænset styrehus og løftekæder om skroget
 
 Covered floating dock lying capsized on its side at a quay
 Overdækket flydedok, der ligger kæntret ved en kaj
@@ -1552,7 +1552,7 @@ Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved sid
 # Udgave to efter gennemgangen: færre gentagelser, fakta
 
 Write what is damaged, where it is and your claim number. The rest can follow by phone.
-Skriv, hvad der er skadet, hvor det står, og jeres sagsnummer. Resten kan vi tage på telefon.
+Skriv, hvad der er skadet, hvor det er, og jeres sagsnummer. Resten kan vi tage på telefon.
 
 When a case turns on what happened to a ship, an engine or a machine, we report the technical facts.
 Når en sag afhænger af, hvad der er sket med et skib, en motor eller en maskine, beskriver vi det tekniske og det faktuelle.
@@ -1671,7 +1671,7 @@ Emnets tilstand og skadens omfang.
 # Christians rettelser 28/12: 3.000 sager, dækker bredt, ingen landeliste
 
 Since 2001 Nordic Marine Consult has handled more than 3,000 cases for insurers, owners and lawyers. <span>We cover a broad field, at sea and on land: ships, cranes, power plants, wind turbines and almost any other engine or machine.</span>
-Siden 2001 har Nordic Marine Consult haft over 3.000 sager for forsikringsselskaber, ejere og advokater. <span>Vi dækker bredt, til søs og på land: skibe, kraner, kraftværker, vindmøller og næsten alle andre motorer og maskiner.</span>
+Siden 2001 har Nordic Marine Consult haft over 3.000 sager for forsikringsselskaber, ejere og advokater. <span>Vi dækker bredt, til søs og på land: skibe, kraner, kraftvarmeværker, vindmøller og næsten alle andre motorer og maskiner.</span>
 
 Quick, efficient case handling
 Hurtig og effektiv sagsgennemgang
@@ -1723,7 +1723,7 @@ Sprog
 Where
 Hvor
 
-We travel to where the damage is. We have experience from large parts of Europe, Greenland and the USA.
+We travel to where the damage is. We know large parts of Europe, Greenland and the USA.
 Vi rejser derhen, hvor skaden er. Vi har kendskab til store dele af Europa, Grønland og USA.
 
 See all cases
@@ -1822,7 +1822,7 @@ Independent surveys of hull and machinery damage for insurers and shipowners: na
 Uafhængig besigtigelse af kasko- og maskinskader for forsikringsselskaber og rederier: art, årsag og omfang samt opfølgning under reparationen.
 
 Damage to hull, engines and other machinery, surveyed for hull insurers and owners.
-Skader på skrog, motorer og andet maskineri, besigtiget for kaskoforsikringer og ejere.
+Skader på skrog, motorer og andet maskineri, besigtiget for kaskoforsikringsselskaber og ejere.
 
 Damage to pins, journals and bearings.
 Skader på tappe og lejer.
@@ -1849,7 +1849,7 @@ Condition and pre-purchase surveys
 Tilstandsbesigtigelse, også før køb og før forsikring
 
 The condition of a vessel, reported with photos: for the owner, before a purchase, or before an insurer takes it on.
-Skibets tilstand, beskrevet med fotos: for ejeren, før et køb, eller før et forsikringsselskab tager det ind.
+Skibets tilstand, beskrevet med fotos: for ejeren, før et køb, eller før et forsikringsselskab tegner forsikringen.
 
 Owner’s representative and newbuilding inspection
 Ejerens repræsentant og inspektion af nybygning
@@ -1924,11 +1924,11 @@ Siden af motoren er revet op ved cylinder 6, og inspektionslemmen er væk. Lemme
 The bulkheads are scorched and blackened. The scrap lies in water at the bottom of the hold.
 Skotterne er afsvedne og sodede. Skrottet ligger i vand i bunden af lastrummet.
 
-The wheelhouse is torn open and full of debris. The vessel lies at the quay with crane chains around the hull.
-Styrehuset er flænset op og fuldt af vragrester. Skibet ligger ved kaj med krankæder om skroget.
+The wheelhouse is torn open and full of debris. The vessel lies at the quay with lifting chains around the hull.
+Styrehuset er flænset op og fuldt af vragrester. Skibet ligger ved kaj med løftekæder om skroget.
 
 The boom lies along the ground, and the crawler tracks stand on end.
-Udliggeren ligger hen ad jorden, og larvebåndene står lodret i vejret.
+Udliggeren ligger hen ad jorden, og bælterne står lodret i vejret.
 
 One of the three blades has snapped, and the outer part is missing. The rotor hangs in a mobile crane beside the turbine tower.
 Den ene af de tre vinger er knækket, og den yderste del mangler. Rotoren hænger i en mobilkran ved siden af mølletårnet.
