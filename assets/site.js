@@ -382,6 +382,25 @@
   });
 
   /* The ship with twenty numbers on Services: the text under the drawing draws up its part in red, by pointer, keyboard or tap */
+  /* Services on a computer: the photo follows the area you point at. The other nine are fetched when the lists are reached */
+  $$('.skift').forEach(function(s){
+    var f=s.querySelector('img'),l=$$('.omraader a[data-foto]'),bil={},o=s.closest('.omraader');
+    bil[l[0].dataset.foto]=f;
+    function hent(){
+      if(!s.offsetWidth)return;
+      l.forEach(function(a){
+        var n=a.dataset.foto,i;if(bil[n])return;
+        i=new Image();i.alt='';i.src=f.src.replace(l[0].dataset.foto+'.jpg',n+'.jpg');bil[n]=i;s.appendChild(i);
+      });
+    }
+    function vis(e){
+      var a=e.target.closest('a[data-foto]'),i;if(!a)return;
+      hent();i=bil[a.dataset.foto];if(!i)return;s.dataset.nu=a.dataset.foto;
+      function klar(){if(s.dataset.nu===a.dataset.foto)Object.keys(bil).forEach(function(n){bil[n].classList.toggle('on',bil[n]===i)})}
+      if(i.complete||!i.decode)klar();else i.decode().then(klar,function(){});
+    }
+    o.addEventListener('pointerenter',hent);o.addEventListener('pointerover',vis);o.addEventListener('focusin',vis);
+  });
   $$('.tegn.hele').forEach(function(t){
     var w=t.querySelector('.wrap'), dele=$$('[data-d]',t);
     /* Phone and tablet: the drawing and a field with the chosen part stay in view, and the list under them never moves */
