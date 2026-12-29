@@ -13,7 +13,7 @@ export function mat(n){
   const d={
     paint:()=>s(0x6f8396,.42,.25), paintd:()=>s(0x4b5d70,.5,.25), steel:()=>s(0xcfd3d8,.27,1), forged:()=>s(0xb4b9c0,.46,.82),
     dark:()=>s(0x3a4048,.5,.9), brass:()=>s(0xc79a52,.32,1), soot:()=>s(0x2a2523,.85,.3), lag:()=>s(0xb9bdc2,.38,.85),
-    crack:()=>s(0xd9d6d0,.95,.35,{flatShading:true}), red:()=>s(RED,.5,.1), white:()=>s(0xe9ecef,.5,.05), hull:()=>s(0xffffff,.45,.1,{vertexColors:true,side:T.DoubleSide}),
+    crack:()=>s(0xd9d6d0,.95,.35,{flatShading:true}), red:()=>s(RED,.5,.1), skaar:()=>s(0x57402c,.8,.5), white:()=>s(0xe9ecef,.5,.05), hull:()=>s(0xffffff,.45,.1,{vertexColors:true,side:T.DoubleSide}),
     deck:()=>s(0x8a4a3c,.7,.05), glass:()=>s(0x16283f,.12,.6), conc:()=>s(0xa9adb0,.92,0), concd:()=>s(0x878d92,.95,0), yellow:()=>s(0xd9a21b,.5,.1),
     wood:()=>s(0x8d7355,.9,0), grass:()=>s(0x8b9a72,1,0), box1:()=>s(0x2f5d8a,.55,.1), box2:()=>s(0xb9483a,.55,.1), box3:()=>s(0xd8d5cb,.6,.05),
   }[n];
@@ -103,7 +103,7 @@ export function world(canvas,{fov=28,dpr=2,fog=true,env=1,sun=[5,9,7],shadow=9}=
     cam(k,safe=[0,0,1,1]){const sw=safe[2]-safe[0],sh=safe[3]-safe[1],t=Math.tan(k.fov*Math.PI/360),a=W/H;
       const d=Math.max(k.h/2/t/sh,k.w/2/(t*a)/sw);C.fov=k.fov;
       const ce=Math.cos(k.el);C.position.set(k.t[0]+Math.sin(k.az)*ce*d,k.t[1]+Math.sin(k.el)*d,k.t[2]+Math.cos(k.az)*ce*d);C.lookAt(...k.t);
-      C.near=Math.max(.3,d-40);C.far=d+90;const cx=(safe[0]+safe[2])/2-.5,cy=(safe[1]+safe[3])/2-.5;
+      const dy=Math.max(40,k.w*1.2);C.near=Math.max(.3,d-dy);C.far=d+dy*2.2;const cx=(safe[0]+safe[2])/2-.5,cy=(safe[1]+safe[3])/2-.5;
       C.setViewOffset(W,H,-cx*W,-cy*H,W,H);C.updateProjectionMatrix();return d},
     // wipe: {x,y,nx,ny} the drawing lies on the side the normal points to. full: only the drawing
     draw({wipe=null,full=false,plain=0}={}){R.clear();

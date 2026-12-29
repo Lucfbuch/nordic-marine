@@ -921,7 +921,7 @@ Preliminary report
 Foreløbig melding
 
 By email within 48 hours, when you ask for one.
-På mail inden for 48 timer, når I beder om det.
+På mail inden for 48&nbsp;timer, når I beder om det.
 
 Damage surveys of ships, fishing vessels, yachts, offshore vessels and project cargo, and of cranes, power plants, wind turbines, fish farms and machinery on land.
 Besigtigelse af skader på skibe, fiskefartøjer, lystbåde, offshoreskibe og projektlast og på kraner, kraftværker, vindmøller, havbrug og maskiner på land.
@@ -2010,6 +2010,57 @@ Rødt forsyningsskib ved en offshoreplatform
 
 Supply vessel at an offshore platform
 Forsyningsskib ved en offshoreplatform
+
+Scroll down
+Rul ned
+
+The damage may be on a ship.
+Skaden kan være på et skib.
+
+In a power plant.
+I et kraftvarmeværk.
+
+On a crane.
+På en kran.
+
+Whatever is damaged, and wherever it is, we survey it.
+Uanset hvad der er skadet, og hvor det er, besigtiger vi det.
+
+Ringing
+Ringer op
+
+New email
+Ny mail
+
+To
+Til
+
+Subject
+Emne
+
+Main engine damage
+Skade på hovedmotor
+
+The engine has stopped. Smoke from cylinder 2. Can you come and survey it?
+Motoren er stoppet. Røg fra cylinder 2. Kan I komme og besigtige den?
+
+Send
+Send
+
+Sent
+Sendt
+
+Broken connecting rod, cylinder 2
+Knækket plejlstang, cylinder 2
+
+Crankshaft checked
+Krumtapaksel kontrolleret
+
+New parts fitted
+Nye dele monteret
+
+Test run
+Prøvekørsel
 
 The wind farm service vessel burnt out off Bagenkop in December 2015. We represented her hull insurer while the wreck was removed.
 Vindmølleserviceskibet udbrændte ved Bagenkop i december 2015. Vi repræsenterede skibets kaskoforsikring, mens vraget blev fjernet.
