@@ -1229,7 +1229,6 @@ main p,main dd,main figcaption{text-wrap:pretty}
 .f-kon address{margin-top:12px;color:var(--pale)}
 .f-led{display:grid;grid-template-columns:repeat(2,max-content);gap:0 clamp(28px,4vw,64px)}
 .f-led li:first-child a{padding-top:0}
-@media (min-width:680px){.foot .f-bund li:last-child{margin-left:auto}}
 @media (max-width:1000px){.f-tre{grid-template-columns:repeat(2,minmax(0,1fr))}.f-om{grid-column:1/-1}}
 @media (max-width:679px){
   .f-tre{grid-template-columns:minmax(0,1fr);gap:30px}
