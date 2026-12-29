@@ -1,13 +1,13 @@
 /* The phone layout, chosen 28 December 2026 (version 1). Loaded with media="(max-width:679px)", so nothing here reaches a computer or a tablet.
    The text is the same as in the page. What a phone leaves out has display:none here, and is listed at the end of the file */
-:root{--tb:var(--topbla);--tb0:rgba(1,0,60,0);--p:20px}
+:root{--tb:var(--topbla);--tb0:rgba(11,31,63,0);--p:20px}
 main h1,.ro h2,main h2{text-wrap:balance}
 
 /* Header: solid from the start, with mail and menu. The number stands on the first screen of every page */
 .top .hj .ring{display:none}
 [data-start] .top,[data-start]:not(.nede) .top{background:var(--tb)}
 [data-start] .top::before{content:none}
-[data-start]:not(.nede) .hj .brev{background:var(--red);box-shadow:none}
+[data-start]:not(.nede) .hj .brev{background:none;box-shadow:none}
 .top .logo.gl img{width:auto;height:30px;object-fit:contain}
 
 /* Write and call, side by side */
@@ -18,16 +18,17 @@ main h1,.ro h2,main h2{text-wrap:balance}
 .acts:has(.ln) .btn+.go:not([href^="tel:"]),.acts:has(.ln) .go:not([href^="tel:"]){display:none}
 .start .acts a[href^="tel:"],.top-film .acts a[href^="tel:"],.lav .acts a[href^="tel:"],.kon .acts a[href^="tel:"],.baand .acts a[href^="tel:"]{border-color:#fff!important}
 
-/* The opening: headline on the navy, the picture comes up out of it with the whole ship in view, the buttons lie in its dark lower part */
+/* The opening, chosen by Lucas 29 December: the picture is clear, with a clean edge, and headline and buttons stand together on the navy under it */
 [data-start] .start.tosidet{display:flex;flex-direction:column;align-items:stretch;gap:0;min-height:0;padding:0;background:var(--tb)}
 .tosidet .ord{display:contents}
-.tosidet .ord h1{order:1;position:relative;z-index:2;padding:calc(var(--head) + 18px) var(--p) 0;font-size:clamp(33px,9.5vw,42px);line-height:1.07;animation:none}
-.tosidet .scene{order:2;position:relative;inset:auto;height:auto;aspect-ratio:1.18;margin:12px 0 -34px;background:var(--tb)}
+.tosidet .ord h1{order:2;position:relative;z-index:2;padding:24px var(--p) 22px;font-family:Caslon,"Libre Caslon Text",Georgia,serif;font-size:clamp(28px,8vw,36px);line-height:1.16;letter-spacing:-.012em;animation:none}
+.tosidet .scene{order:1;position:relative;inset:auto;height:min(78vw,440px);margin:var(--head) 0 0;background:var(--tb)}
 .tosidet .scene[data-side="land"],.tosidet .lag{display:none}
 .tosidet .scene.film>:is(img,video){object-position:46% 50%}
 .tosidet .ord .acts{order:3;position:relative;z-index:2;margin:0;padding:0 var(--p) 24px;animation:none}
 .tosidet .ord p{order:4;margin:0;padding:26px var(--p) 0;background:#fff;color:var(--navy)!important;font-size:20px;line-height:1.42;animation:none}
-[data-start="3"] .tosidet .scene::after,.top-film .bred::after{content:"";position:absolute;inset:-1px 0;background:linear-gradient(var(--tb),rgba(1,0,60,.72) 7%,rgba(1,0,60,.25) 17%,var(--tb0) 28%,var(--tb0) 62%,rgba(1,0,60,.5) 80%,var(--tb) 98%)}
+[data-start="3"] .tosidet .scene::after{content:none}
+.top-film .bred::after{content:"";position:absolute;inset:-1px 0;background:linear-gradient(var(--tb),rgba(11,31,63,.72) 7%,rgba(11,31,63,.25) 17%,var(--tb0) 28%,var(--tb0) 62%,rgba(11,31,63,.5) 80%,var(--tb) 98%)}
 
 .top-film{display:flex;flex-direction:column}
 .top-film>*{order:9}
