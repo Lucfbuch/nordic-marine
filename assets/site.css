@@ -165,22 +165,11 @@ figure img{width:100%;height:auto;background:var(--mist)}
 .two .ex{margin-bottom:14px}
 .cases{padding:clamp(88px,16vh,180px) 0}
 .cases h2{font-size:clamp(28px,2.5vw,42px)}
-.cases .first{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center;margin-top:38px}
 .cases img{width:100%;height:auto}
-.cases .first h3{font-size:clamp(24px,2.1vw,34px)}
-.cases .first p{margin:20px 0 28px;max-width:36em}
-.cases dl{border-bottom:1px solid #C3CCD9}
-.cases dl div{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:16px;border-top:1px solid #C3CCD9;padding:13px 0}
-.cases dl{min-width:0}
-.cases dd{min-width:0;overflow-wrap:anywhere}
-.cases dt{font-weight:600;color:var(--navy)}
-.cases .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,56px);margin-top:clamp(48px,8vh,80px)}
-.cases .own{font-size:clamp(23px,2vw,30px);margin:clamp(52px,8vh,84px) 0 22px}
 .shots{display:grid;gap:26px}
 .shots ul{display:flex;gap:18px}
 .shots li{flex:var(--r) 1 0;min-width:0}
 .shots img{aspect-ratio:var(--r)}
-.cases .two h3{font-size:25px;margin:22px 0 6px}
 
 /* how it works */
 .how{position:relative;background:var(--navy);color:#fff;overflow:hidden}
@@ -249,14 +238,12 @@ figure img{width:100%;height:auto;background:var(--mist)}
   .top nav a{min-height:54px;font-size:20px;border-bottom:1px solid var(--rule)}
   html:not(.js) .menu{display:none}
   .group{grid-template-columns:1fr}
-  .cases .first{grid-template-columns:minmax(0,1fr);gap:26px}
   .trust ul{grid-template-columns:repeat(2,minmax(0,1fr))}
   .shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 14px}
   .shots ul{display:contents}
   .shots ul:first-child li:first-child{grid-column:1/-1}
   .shots img{aspect-ratio:4/3;object-fit:cover}
   .shots ul:first-child li:first-child img{aspect-ratio:var(--r)}
-  .cases .first img{aspect-ratio:4/3;object-fit:cover;object-position:50% 45%;max-width:620px}
   .group + .group{border:0}
   .intro .wrap{grid-template-columns:minmax(0,1fr)}
   .panels{height:460px;gap:8px}
@@ -312,7 +299,6 @@ figure img{width:100%;height:auto;background:var(--mist)}
   .contact dl{grid-template-columns:1fr}
   .foot ul{flex-direction:column}
   .cases .first,.cases .two{grid-template-columns:minmax(0,1fr)}
-  .cases dl div{grid-template-columns:7.6rem minmax(0,1fr)}
   .trust ul{gap:22px 20px}
   .trust span{font-size:16px}
   .sub{margin-top:44px}
@@ -378,7 +364,6 @@ img[data-still]:not([src]){visibility:hidden}
 .kort span{left:28px;bottom:24px;font-size:clamp(23px,2vw,32px)}
 .kort small{display:block;margin-top:8px;font:400 17px/1.45 Franklin,"Libre Franklin",Arial,sans-serif;max-width:32em}
 .cases{padding-top:0}
-.cases .first{margin-top:0;align-items:start}
 .crew.side1{padding-top:0}
 .crew.side1 .faces{grid-column:1/-1}
 @media (max-width:900px){
@@ -417,7 +402,6 @@ h1,h2,.big,.ord-stor p{font-family:CaslonD,"Libre Caslon Display",Georgia,serif;
 .ord h1,.hoved h1{font-size:clamp(40px,4.3vw,74px);line-height:1.08;letter-spacing:0}
 .luft h2,.sag h2,.intro h2,.felter h2,.crew h2,.ins h2{font-size:clamp(32px,3.1vw,52px);line-height:1.12}
 .cases .first h2,.cases .own,.cases .two h2{font-size:clamp(28px,2.5vw,42px);line-height:1.15}
-.cases .two h2{font-size:28px;margin-bottom:6px}
 .andre h2{font-size:clamp(26px,2vw,34px)}
 .big{font-size:clamp(40px,4.8vw,80px)}
 .ord-stor p{font-size:clamp(29px,3.3vw,56px);line-height:1.26}
@@ -578,19 +562,15 @@ p.wrap.kladde{margin-bottom:40px}
 .trin.tal li::before{content:counter(trin);display:block;font:400 34px/1 CaslonD,"Libre Caslon Display",Georgia,serif;color:var(--navy);margin-bottom:14px}
 .trin.tal strong{display:block;margin-bottom:6px}
 /* cases */
-.cases .first{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
-.cases .first p{margin:18px 0 6px}
 .tid{margin:18px 0 26px}
 .tid li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:16px;padding:13px 0;border-top:1px solid #C3CCD9}
 .tid b{font-weight:600;color:var(--navy)}
-.cases .first dl{margin-top:0}
 /* about */
 .crew.side1 .faces{grid-template-columns:repeat(3,minmax(0,300px));gap:32px}
 .kort-l{display:inline-block;padding:8px 0}
 @media (max-width:900px){
   .baand .wrap,.sagkort .wrap{grid-template-columns:minmax(0,1fr)}
   .sagkort figure{max-width:300px}
-  .cases .first{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:679px){
   .top .logo img{width:165px}
@@ -1223,13 +1203,12 @@ main p,main dd,main figcaption{text-wrap:pretty}
 @media (min-width:901px) and (max-width:960px){.top{gap:14px}.top nav{gap:14px}.hj{gap:12px}}
 
 /* Cases: eight damages, each with a large photo and two sentences about what it shows. The photo changes side */
-.skader{margin-top:clamp(28px,3vw,44px)}
 .skader article{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:clamp(28px,4vw,72px);align-items:end;scroll-margin-top:calc(var(--head) + 24px)}
 .skader article + article{margin-top:clamp(44px,5vw,80px)}
 .skader article>img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--mist)}
 .skader div img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin-bottom:clamp(24px,3vw,48px)}
 .skader small{display:block;font-size:15px;line-height:1.3;color:#5B6880}
-.skader h3{margin:6px 0 0;font:400 clamp(26px,2.3vw,38px)/1.15 Caslon,"Libre Caslon Text",Georgia,serif;font-variant-ligatures:none;color:var(--navy);text-wrap:balance}
+.skader h2{margin:6px 0 0;font:400 clamp(26px,2.3vw,38px)/1.15 Caslon,"Libre Caslon Text",Georgia,serif;font-variant-ligatures:none;color:var(--navy);text-wrap:balance}
 .skader p{margin:14px 0 6px;max-width:30em;font-size:18px;line-height:1.55;text-wrap:pretty}
 .skader a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600;color:var(--navy);text-underline-offset:.22em;text-decoration-thickness:1px}
 .skader + .andet{margin-top:clamp(44px,5vw,80px)}
