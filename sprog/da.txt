@@ -957,7 +957,7 @@ Preliminary report
 Foreløbig melding
 
 By email within 48 hours, when you ask for one.
-På mail inden for 48 timer, når I beder om det.
+På mail inden for 48&nbsp;timer, når I beder om det.
 
 Damage surveys of ships, fishing vessels, yachts, offshore vessels and project cargo, and of cranes, power plants, wind turbines, fish farms and machinery on land.
 Besigtigelse af skader på skibe, fiskefartøjer, lystbåde, offshoreskibe og projektlast og på kraner, kraftværker, vindmøller, havbrug og maskiner på land.
@@ -2053,14 +2053,20 @@ Rødt forsyningsskib ved en offshoreplatform
 Supply vessel at an offshore platform
 Forsyningsskib ved en offshoreplatform
 
-The engine may be in a ship.
-Motoren kan sidde i et skib.
+Scroll down
+Rul ned
 
-Or in a power plant.
-Eller i et kraftvarmeværk.
+The damage may be on a ship.
+Skaden kan være på et skib.
 
-Or in a crane.
-Eller i en kran.
+In a power plant.
+I et kraftvarmeværk.
+
+On a crane.
+På en kran.
+
+Whatever is damaged, and wherever it is, we survey it.
+Uanset hvad der er skadet, og hvor det er, besigtiger vi det.
 
 Ringing
 Ringer op

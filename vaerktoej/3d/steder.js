@@ -68,11 +68,48 @@ function kran(){const a=tegner();
   for(const z of[-1.6,1.6]){a.l([-3.5,6.6,z],[3.8,12.6,z*.7],[5.2,6.6,z]).l([3.8,12.6,z*.7],[B[0],B[1],z*.3])}a.l([3.8,12.6,-1.12],[3.8,12.6,1.12]);
   a.c(B[0],B[1],.3,.75,'z',26).c(B[0],B[1],-.3,.75,'z',26).l([B[0]-.75,B[1],0],[B[0]-.75,9,0]).box(B[0]-1.3,7.6,-.4,B[0]-.2,9,.4);a.c(B[0]-.75,6.8,0,.55,'z',22,1.7,6.6);
   return a}
+// Everything at once: a harbour seen from above with the crane in the middle. Ship and plant are the same drawings as before
+const M_=[]; // where something is damaged
+function havn(){const a=tegner(),G=-6.9,V=-10.5,
+    ind=(b,dx,dy,dz,k=1,ry=0)=>{const c=Math.cos(ry),s=Math.sin(ry);for(let i=0;i<b.P.length;i+=3){const x=b.P[i]*k,y=b.P[i+1]*k,z=b.P[i+2]*k;a.P.push(x*c+z*s+dx,y+dy,-x*s+z*c+dz)}},
+    paa=(dx,dy,dz,k,ry,q)=>{const c=Math.cos(ry),s=Math.sin(ry),[x,y,z]=q.map(e=>e*k);M_.push([x*c+z*s+dx,y+dy,-x*s+z*c+dz])};
+  // quay with bollards and fenders
+  a.box(-42,V,-46,36,G,13);for(let k=0;k<12;k++){const x=-39+k*6.5;a.c(x,G+.9,11.8,.5,'y',12).l([x,G,11.8],[x,G+.9,11.8]).l([x,G,13],[x,V,13])}
+  // ship and plant, each with an engine inside
+  const mo=()=>{const b=tegner();b.box(-3.9,-1.5,-1.25,3.7,4.4,1.25);for(let k=1;k<4;k++)b.l([-3.9+k*1.9,-1.5,1.25],[-3.9+k*1.9,4.4,1.25]);b.c(4,0,0,1.3,'x',24);return b};
+  const S=[3,-12,29.5,1.12,0],K=[9,-4.6,-28,1,0];ind(skib(),...S);ind(mo(),...S);ind(vaerk(),...K);ind(mo(),...K);
+  paa(...S,[-19.5,2.6,3.4]);paa(...S,[10.6,0,0]);paa(...K,[7.5,1.2,0]);
+  // wind turbines
+  const vm=(x,z,h,r,v)=>{for(const [y,q] of[[0,1.5],[.33,1.3],[.66,1.1],[1,.85]])a.c(x,G+h*y,z,q,'y',24);for(let k=0;k<8;k++){const t=k/8*Math.PI*2;a.l([x+Math.cos(t)*1.5,G,z+Math.sin(t)*1.5],[x+Math.cos(t)*.85,G+h,z+Math.sin(t)*.85])}
+    a.box(x-1.3,G+h,z-3.4,x+1.3,G+h+2.4,z+2.6);const Y=G+h+1.2,Z=z+3.6;a.c(x,Y,Z,1.1,'z',24).c(x,Y,Z-1,1.1,'z',24);
+    for(let k=0;k<3;k++){const t=v+k*Math.PI*2/3,c=Math.cos(t),s=Math.sin(t),q=(d,w)=>[x+c*d-s*w,Y+s*d+c*w,Z+Math.abs(w)*.3];a.ring(q(1,.5),q(r*.2,1.5),q(r*.6,.85),q(r,.12),q(r,-.1),q(r*.2,-.55),q(1,-.5)).l(q(1,0),q(r,0));for(let i=2;i<8;i++)a.l(q(r*i/9,mix(1.45,.4,i/9)),q(r*i/9,-.45))}
+    return q=>[x+Math.cos(v)*r*q,Y+Math.sin(v)*r*q,Z]};
+  M_.push(vm(-33,-33,29,14.5,2.25)(.62));vm(-12,-41,29,14.5,.5);
+  // excavator
+  {const b=tegner();for(const s of[-1,1]){const q=[];for(let i=0;i<=10;i++){const t=Math.PI/2+i/10*Math.PI;q.push([-2.6+Math.cos(t)*.8,.8+Math.sin(t)*.8])}for(let i=0;i<=10;i++){const t=-Math.PI/2+i/10*Math.PI;q.push([2.6+Math.cos(t)*.8,.8+Math.sin(t)*.8])}b.pr(q,s*1.2,s*2.2,false);for(let k=0;k<5;k++)b.c(-2.6+k*1.3,.8,s*2.2,.5,'z',14)}
+    b.c(0,1.7,0,1.3,'y',24).box(-3.6,2,-1.9,2,3,1.9).box(-3.6,3,-1.9,-.6,4.4,1.9).pr([[-.4,3],[-.2,5.2],[1.5,5.2],[2,3]],.3,1.9);
+    b.pr([[1.6,2.6],[4.6,6.9],[7.4,7.2],[7.3,6.5],[5,6.1],[2.4,2.4]],-1,-.3).pr([[6.7,7.7],[7.5,7.4],[9,2.9],[8.4,2.8]],-.95,-.35).pr([[8.2,3],[9.2,3.1],[9.4,1.4],[8,.5],[7,1.1],[7.4,2.2]],-1.6,.3);b.l([2.6,3.2,-.65],[4.4,6,-.65]).l([4.8,7.2,-.65],[6.8,7.7,-.65]);
+    const E=[23,G,1,1.25,-.25];ind(b,...E);paa(...E,[8.4,5,-.6])}
+  // cargo on the quay: containers, one out of place
+  for(let i=0;i<3;i++)for(let j=0;j<2;j++)a.box(-37+i*3,G+j*2.7,-14,-34.4+i*3,G+j*2.7+2.6,-2);{const b=tegner();b.box(-1.3,0,-6,1.3,2.6,6);for(let k=-5;k<6;k++)b.l([1.3,0,k],[1.3,2.6,k]);ind(b,-24.5,G,-5,1,.35);M_.push([-23,G+2.6,-3])}
+  // sailing yacht
+  {const b=tegner(),L=t=>mix(-7,6,t),B=t=>2*Math.pow(Math.sin(Math.PI*cl(.12+t*.86)),.7);for(const [v,y] of[[1,1.5],[.86,.6],[.45,-.3]])for(const s of[-1,1])b.l(...Array.from({length:21},(_,i)=>[L(i/20)*(.9+.1*v),y+(1-i/20)*.4*v,B(i/20)*v*s]));
+    b.l(...Array.from({length:21},(_,i)=>[L(i/20)*.84,-.75+Math.pow(Math.abs(i/10-1),3)*.9,0]));b.pr([[-1.4,-.8],[1.6,-.8],[1.2,-3.4],[-.6,-3.4]],-.15,.15).pr([[-3,1.8],[-2.2,2.6],[2.2,2.6],[2.8,1.6]],-1.1,1.1);b.l([-1,2.6,0],[-1,17,0]).l([-1,3.6,0],[4.6,3.5,0]).l([-1,17,0],[-6.9,1.9,0]).l([-1,17,0],[6,1.5,0]).l([-1,16.6,0],[4.5,3.7,0]).l([-1.9,11,0],[-1,11,0]);for(const z of[-1.8,1.8])b.l([-1,16,0],[-.8,1.7,z]);
+    const Y=[32,V+.5,24,1.1,.5];ind(b,...Y);paa(...Y,[.3,-2.4,0])}
+  // fish farm
+  for(const [x,z] of[[-30,38],[-17,47]]){a.c(x,V+.5,z,5.6,'y',48).c(x,V+.5,z,5,'y',48).c(x,V+1.7,z,5.2,'y',48).c(x,V-4,z,4.4,'y',36);for(let k=0;k<20;k++){const t=k/20*Math.PI*2,c=Math.cos(t),s=Math.sin(t);a.l([x+c*4.4,V-4,z+s*4.4],[x+c*5,V+.5,z+s*5],[x+c*5.2,V+1.7,z+s*5.2])}}
+  M_.push([-17+3.6,V+1,47+3.6]);
+  return a}
+// red rings on the damage, always the same size on the screen
+function maerker(S){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d');x.strokeStyle='#ff4a55';x.lineWidth=6;x.beginPath();x.arc(32,32,25,0,7);x.stroke();x.fillStyle='#ff4a55';x.beginPath();x.arc(32,32,9,0,7);x.fill();
+  const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const g=new T.Group();S.add(g);
+  const q=M_.map(p=>{const s=new T.Sprite(new T.SpriteMaterial({map:t,sizeAttenuation:false,depthTest:false,transparent:true,fog:false,toneMapped:false}));s.position.set(...p);s.renderOrder=8;g.add(s);return s});
+  return{pose(k,al,C,h){g.visible=k>0&&al>.01;if(g.visible)q.forEach((s,i)=>{const e=cl(k*(q.length+2)-i,0,1.6),z=e<=0?0:e<1?mix(0,1.35,e):mix(1.35,1,cl((e-1)/.6));s.scale.setScalar(Math.max(1e-4,z*(C.aspect<1?16:22)/h*2*Math.tan(C.fov*Math.PI/360)));s.material.opacity=al})}}}
 export function steder(S){
-  return[skib,vaerk,kran].map((f,i)=>{const a=f(),g=new LineSegmentsGeometry();g.setPositions(a.P);
-    let x0=1e9,x1=-1e9;for(let k=0;k<a.P.length;k+=3){x0=Math.min(x0,a.P[k]);x1=Math.max(x1,a.P[k])}
-    const p0=new T.Plane(new T.Vector3(1,0,0),0),p1=new T.Plane(new T.Vector3(-1,0,0),0);
-    const m=new LineMaterial({color:0xdfe9f8,linewidth:1.25,transparent:true,opacity:.75,fog:true,toneMapped:false,clippingPlanes:[p0,p1],depthWrite:false});
+  const L=[skib,vaerk,kran,havn].map((f,i)=>{const a=f(),g=new LineSegmentsGeometry();g.setPositions(a.P);
+    let x0=1e9,x1=-1e9;const op=i===3?1:0;for(let k=op;k<a.P.length;k+=3){x0=Math.min(x0,a.P[k]);x1=Math.max(x1,a.P[k])}
+    const p0=new T.Plane(new T.Vector3(op?0:1,0,0),0),p1=new T.Plane(new T.Vector3(op?0:-1,op?-1:0,0),0);if(op)p0.constant=1;
+    const m=new LineMaterial({color:0xdfe9f8,linewidth:op?.95:1.25,transparent:true,opacity:.75,fog:true,toneMapped:false,clippingPlanes:[p0,p1],depthWrite:false});
     const o=new LineSegments2(g,m);o.userData.nog=true;o.frustumCulled=false;S.add(o);
     // ind: how much is drawn, ud: how much is wiped away again, both from +x to -x (the engine first)
-    return{o,m,x0,x1,pose(ind,ud,al=1){o.visible=ind>.001&&ud<.999&&al>.01;m.opacity=.75*al;p0.constant=-mix(x1,x0-.1,ind);p1.constant=mix(x1+.1,x0,ud)}}})}
+    return{o,m,x0,x1,pose(ind,ud,al=1){o.visible=ind>.001&&ud<.999&&al>.01;m.opacity=.75*al;if(op){p1.constant=mix(x0-.1,x1+.1,ind);return}p0.constant=-mix(x1,x0-.1,ind);p1.constant=mix(x1+.1,x0,ud)}}});L.mk=maerker(S);return L}

@@ -8,15 +8,15 @@ import {steder} from './steder.js';
 const root=document.querySelector('.tre');if(root)start(root);
 function start(root){
   const $=s=>[...root.querySelectorAll(s)],cv=root.querySelector('canvas'),li=$('ol>li'),hv=$('.tre-h>li'),tk=$('.tre-t button'),ln=root.querySelector('.tre-l'),fr=root.querySelector('.tre-f'),h2=root.querySelector('h2');
-  const I=hv.length; // how many places the engine is shown in first
-  const w=world(cv,{dpr:2});w.R.localClippingEnabled=true;w.size();const m=motor(w.S),tlf=()=>w.w<1001;
+  const I=hv.length; // how many lines come before the first step: three places, and one line with the engine alone
+  const w=world(cv,{dpr:2});w.R.localClippingEnabled=true;w.size();const m=motor(w.S),tlf=()=>w.w<1001&&(w.h>=500||w.h>w.w);
   const O=$('.tre-o>li').map(e=>e.textContent),ord={linje:O[0],ringer:O[1],ny:O[2],til:O[3],emneT:O[4],emne:O[5],brev:O[6],send:O[7],sendt:O[8],forel:O[9],fund:O[10],opf:O[11],skridt:O.slice(12,15)};
   const K0={t:[.1,2.3,0],az:.62,el:.17,w:8.8,h:9.6,fov:26},K1={t:[0,6.3,0],az:.6,el:.1,w:8,h:16.2,fov:26},K2={t:[.8,5.95,5.2],az:.12,el:.04,w:2.2,h:3.9,fov:26},K3={t:[-.1,1.75,0],az:.42,el:.13,w:8.6,h:8,fov:26},K4={t:[-.1,1.75,0],az:0,el:0,w:9.6,h:7.6,fov:4},K=[K0,K1,K2,K3,K4];
-  const KS=[{t:[-5.2,5.6,0],az:.5,el:.16,w:35,h:23,fov:26},{t:[5.1,8.4,0],az:.5,el:.16,w:35.5,h:26,fov:26},{t:[-6,8.6,0],az:.5,el:.12,w:29,h:35,fov:26}].slice(0,I);
+  const KS=[{t:[-5.2,5.6,0],az:.5,el:.16,w:35,h:23,fov:26},{t:[5.1,8.4,0],az:.5,el:.16,w:35.5,h:26,fov:26},{t:[-6,8.6,0],az:.5,el:.12,w:29,h:35,fov:26},{t:[-1,3.5,-3],az:.5,el:.36,w:97,h:78,fov:26}].slice(0,I);
   const V=7,TB=1.8; // running speed, and how long the engine takes to stop
   let u=-I,s1=0,X=0,XT=0,spin=0,last=0,drag=0,dragT=0,raf=0,seen=false,cur=-9,slow=0,ur=0,t0=-1,t1=-1,fl=0,flA=false;
   // the part of the canvas that is free: [x0,y0,x1,y1] of the whole picture. p: room is kept for the phone or the photos
-  const safe=(p,q=0)=>{if(STILL&&window.midt)return[.04,.06,mix(.96,.72,p),.95];const a=tlf()?[.03,.17,mix(mix(.97,.76,p),.97,q),mix(.68,.5,q)]:[.4,.12,mix(.97,.8,p),.95],o=cv.offsetTop,F=o+w.h;return[a[0],(a[1]*F-o)/(F-o),a[2],(a[3]*F-o)/(F-o)]};
+  const safe=(p,q=0)=>{if(STILL&&window.midt)return[.04,.06,mix(.96,.72,p),.95];const a=tlf()?[.03,.17,mix(mix(.97,.76,p),.97,q),mix(innerHeight<601?.635:.68,innerHeight<601?.45:.5,q)]:[.4,.12,mix(.97,.8,p),.95],o=cv.offsetTop,F=o+w.h;return[a[0],(a[1]*F-o)/(F-o),a[2],(a[3]*F-o)/(F-o)]};
   const v=new T.Vector3(),v2=new T.Vector3(),ask=()=>{if(!raf)raf=requestAnimationFrame(tick)};
   const env0=w.S.environmentIntensity,sol=w.L.intensity;
 
@@ -36,9 +36,10 @@ function start(root){
     const n0=u<0?-1:Math.min(3,Math.floor(u)),i=n0,f=u-(i<0?Math.floor(u):i),c=ss(.16,.92,f),s=tlf();
     // when the engine has failed: seconds since it began
     const P={br:ss(.2,.5,t1)};
-    let pl=0,q4=0,cam,dr={},fog=0,rog=0,tt=0,lk=0,sk=0,mk=0;const M=new T.Vector3();
-    if(i<0){const j=Math.floor(u)+I,b=KS[j+1]||K0;cam=camMix(KS[j],b,ss(.1,.9,f));pl=j===I-1?ss(.2,.9,f):0;
-      st.forEach((q,k)=>q.pose(k<j?0:k===0?ss(0,1.5,t0):k===j?1:k===j+1?ss(.34,.9,f):0,k===j?ss(.08,.6,f):0))}
+    let hk=0,ha=0,hb=0,pl=0,q4=0,cam,dr={},fog=0,rog=0,tt=0,lk=0,sk=0,mk=0;const M=new T.Vector3();
+    if(i<0){const j=Math.floor(u)+I,b=KS[j+1]||K0;cam=camMix(KS[j],b,ss(.1,.9,f));pl=j===3?ss(.5,1,f):0;
+      // the crane stays when the picture opens up to the whole harbour, and all of it fades on the way down to the engine
+      st.forEach((q,k)=>{const h=j===3&&k>1;q.pose(h?1:k<j?0:k===0?ss(0,1.5,t0):k===j?1:k===j+1?k===3?ss(.2,.95,f):ss(.34,.9,f):0,k===j&&k<2?ss(.08,.6,f):0,h?1-ss(.12,.6,f):1)});hk=j===2?cl((f-.62)/.38):j===3?1:0;ha=j===3?1-ss(.02,.25,f):1;hb=j===2?ss(.1,.9,f):j===3?1-ss(.3,1,f):0}
     else{st.forEach(q=>q.pose(0,0));cam=camMix(K[i],K[i+1],c);
       if(!s&&i<2){const b={...K1,h:17.4};cam=i?camMix(b,K2,c):camMix(K0,b,c)}}
     if(i===0){P.d=cl((f-.1)/.4);P.f=ss(.28,.72,f);P.e=cl((f-.42)/.5);P.gap=.16*ss(.6,1,f);pl=1-ss(.1,.6,f);rog=1-ss(.02,.4,f);tt=1-ss(.02,.2,f);
@@ -54,6 +55,7 @@ function start(root){
     const r=u<.5&&t1>0&&t1<TB?Math.sin(t1/TB*Math.PI)*.035:0;m.G.position.set(Math.sin(t1*71)*r,Math.abs(Math.sin(t1*57))*r,Math.sin(t1*63)*r);
     cam.az+=drag*(1-ss(3.05,3.4,u));m.pose(P);const sf=safe(pl,q4),d=w.d=w.cam(cam,sf);
     w.S.fog.near=i<0?mix(d+1,d+30,ss(.6,1,cl(u+1))):mix(d+30,d+.9,fog);w.S.fog.far=i<0?mix(d+24,d+80,ss(.6,1,cl(u+1))):mix(d+80,d+8.5,fog);
+    if(hb>0){w.S.fog.near+=45*hb;w.S.fog.far+=190*hb}
     // smoke
     ro.pose(Math.max(0,t1),u>-1&&u<1?ss(.1,1.6,t1)*(i<0?1:rog):0);
     // the phone rings, a mail is written as the page scrolls (s1), and later the report and the news come in on it
@@ -70,9 +72,9 @@ function start(root){
     w.S.environmentIntensity=env0*(1-.62*lk+fl*2.4);w.L.intensity=sol*(1-.72*lk+fl*2.2);
     // hoist: follows the new rod down, lets go and is pulled up again
     {const g=i===2?f:-1;ta.visible=g>.1&&g<.9;if(ta.visible){const up=ss(.47,.75,f);ta.position.set(CX[BAD],(1-ss(0,.62,P.neu))*9+7.3+2.4+.22+up*17,3.4)}}
-    w.draw(dr);
+    if(I)st.mk.pose(hk,ha,w.C,w.h);w.draw(dr);
     // texts
-    const n=Math.round(u),q5=i===3?ss(.42,.97,f):0,k=u>3.4&&q5<.8?-99:n;fr.classList.toggle('lys',q5>.58);bil.classList.toggle('paa',q5>.93);
+    const n=Math.round(u),q5=i===3?ss(.42,.97,f):0,k=u>3.4&&q5<.8?-99:n;fr.classList.toggle('lys',q5>.58);fr.classList.toggle('slut',u>3.1);bil.classList.toggle('paa',q5>.93);
     if(k!==cur){cur=k;li.forEach((e,j)=>e.classList.toggle('paa',j===k));hv.forEach((e,j)=>e.classList.toggle('paa',j-I===k));tk.forEach((e,j)=>e.toggleAttribute('aria-current',j===n))}
     fr.style.setProperty('--slor',u<3.05?1:0);
     // the heading changes color where the line passes (WebKit paints it all white if both stops are below 0)
@@ -88,9 +90,9 @@ function start(root){
     return on>0||u<.62||fl>0}
   // Every step rests for a while, so there is time to read. X counts steps from the top of the section: the places before the first step take
   // half a step each (G), and the first step is longer (A), because the call and the mail follow the scroll
-  const G=.5,A=1.15,N=4+A+I*G;
+  const G=.5,A=1.15,H=I?.4:0,J=I*G+H,N=4+A+J; // H: the harbour stays longer
   function read(){return cl(-root.getBoundingClientRect().top/(root.offsetHeight-fr.offsetHeight))*N}
-  function saet(){let x=X<I*G?X/G-I:Math.max(0,X-I*G-A);s1=cl((X-I*G)/A);const i=Math.min(3,Math.floor(x));u=i+cl((x-i-.14)/.72)}
+  function saet(){const l=(I-1)*G,y=I&&X>=l&&X<J;let x=y?(X-l)/(G+H)-1:X<l?X/G-I:Math.max(0,X-J-A);s1=cl((X-J)/A);const i=Math.min(3,Math.floor(x));u=i+(y?cl((x-i-.42)/.5):cl((x-i-.14)/.72))}
   function tick(t){raf=0;const gap=t-last,dt=Math.min(.05,gap/1000||.016);last=t;w.size();XT=read();const e=1-Math.exp(-dt*9);X+=(XT-X)*e;if(Math.abs(XT-X)<.0006)X=XT;saet();drag+=(dragT-drag)*e;if(!held)dragT*=Math.exp(-dt*1.6);
     spin+=dt*1.5*(u>2.5?2:1);if(t1<0)ur=(ur-dt*V)%6.2832;fl=Math.max(0,fl-dt*3.2);
     const near=root.getBoundingClientRect().top<innerHeight*.45;if(near||t0>0)t0=Math.max(0,t0)+dt;
@@ -100,7 +102,12 @@ function start(root){
     if(seen&&(live||X!==XT||Math.abs(drag-dragT)>.001||Math.abs(dragT)>.002))ask()}
   let held=false,x0=0,d0=0;cv.addEventListener('pointerdown',e=>{held=true;x0=e.clientX;d0=dragT;cv.setPointerCapture(e.pointerId)});
   cv.addEventListener('pointermove',e=>{if(held){dragT=cl(d0-(e.clientX-x0)/w.w*3,-1.6,1.6);ask()}});for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{held=false;ask()});
-  tk.forEach((b,j)=>b.addEventListener('click',()=>{const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(I*G+(j?A+j:A*.3))/N,behavior:'smooth'})}));
+  tk.forEach((b,j)=>b.addEventListener('click',()=>{const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(J+(j?A+j:A*.3))/N,behavior:'smooth'})}));
+  // the button says that the page must be scrolled, and it also takes the reader one stop further, slowly enough to see the film
+  const ned=root.querySelector('.tre-n'),stop=[];if(I){for(let j=0;j<I-1;j++)stop.push(j*G);stop.push((I-1)*G+.2*(G+H))}else stop.push(0);stop.push(J+A*.3,J+A*.97,J+A+1,J+A+2,J+A+3,N);
+  let rul=0;const holdt=()=>{cancelAnimationFrame(rul);rul=0};for(const n of['wheel','touchstart','keydown'])addEventListener(n,holdt,{passive:true});
+  ned.addEventListener('click',()=>{holdt();const h=(root.offsetHeight-fr.offsetHeight)/N,a=read(),q=stop.find(e=>e>a+.05)??N,top=scrollY+root.getBoundingClientRect().top,y0=scrollY,y1=top+h*q+1,ms=cl((q-a)*1900,900,2800);let t=0;
+    const f=n=>{t=t||n;const k=cl((n-t)/ms),e=k<.5?2*k*k:1-(2-2*k)**2/2;scrollTo({top:mix(y0,y1,e),behavior:'instant'});rul=k<1?requestAnimationFrame(f):0};rul=requestAnimationFrame(f)});
   cv.addEventListener('webglcontextlost',()=>root.classList.remove('lev'));
   if(STILL)window.still=(x,a=9,q=.3)=>{s1=q;w.size();t0=9;t1=x>-.3?a:-1;spin=x>2.98?3:0;if(x>2.98)spin=6.2832;u=x;fl=0;flA=true;frame()};
   else{new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen){last=performance.now();ask()}}).observe(root);addEventListener('scroll',()=>seen&&ask(),{passive:true});addEventListener('resize',()=>seen&&ask());

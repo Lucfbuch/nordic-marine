@@ -103,7 +103,7 @@ export function world(canvas,{fov=28,dpr=2,fog=true,env=1,sun=[5,9,7],shadow=9}=
     cam(k,safe=[0,0,1,1]){const sw=safe[2]-safe[0],sh=safe[3]-safe[1],t=Math.tan(k.fov*Math.PI/360),a=W/H;
       const d=Math.max(k.h/2/t/sh,k.w/2/(t*a)/sw);C.fov=k.fov;
       const ce=Math.cos(k.el);C.position.set(k.t[0]+Math.sin(k.az)*ce*d,k.t[1]+Math.sin(k.el)*d,k.t[2]+Math.cos(k.az)*ce*d);C.lookAt(...k.t);
-      C.near=Math.max(.3,d-40);C.far=d+90;const cx=(safe[0]+safe[2])/2-.5,cy=(safe[1]+safe[3])/2-.5;
+      const dy=Math.max(40,k.w*1.2);C.near=Math.max(.3,d-dy);C.far=d+dy*2.2;const cx=(safe[0]+safe[2])/2-.5,cy=(safe[1]+safe[3])/2-.5;
       C.setViewOffset(W,H,-cx*W,-cy*H,W,H);C.updateProjectionMatrix();return d},
     // wipe: {x,y,nx,ny} the drawing lies on the side the normal points to. full: only the drawing
     draw({wipe=null,full=false,plain=0}={}){R.clear();
