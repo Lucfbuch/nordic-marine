@@ -23,8 +23,8 @@
 .tre-t button:hover::after{opacity:.7}
 .tre-t button[aria-current]::after{opacity:1;background:#E23B45;height:3px}
 /* tells that the page must be scrolled. A click goes one stop further */
-.tre-n{position:absolute;z-index:3;left:calc(var(--edge) + 284px);bottom:clamp(20px,5vh,44px);min-height:44px;padding:0 16px;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--navy);border-radius:3px;font:500 17px/1 inherit;font-family:inherit;transition:opacity .25s,visibility .25s,background-color .2s}
-@media (hover:hover){.tre-n:hover{background:#dfe8f4}}.tre-n:active{transform:translateY(1px)}
+.tre-n{position:absolute;z-index:3;left:calc(var(--edge) + 268px);bottom:clamp(20px,5vh,44px);min-height:44px;padding:0 8px;display:inline-flex;align-items:center;gap:7px;color:#fff;font:inherit;font-size:16px;line-height:1;transition:opacity .25s,visibility .25s}
+@media (hover:hover){.tre-n:hover{text-decoration:underline;text-underline-offset:5px}}
 .tre-n svg{animation:tre-n 1.8s cubic-bezier(.45,0,.4,1) infinite}
 @keyframes tre-n{0%,55%,100%{transform:translateY(-2px)}25%{transform:translateY(4px)}}
 .slut .tre-n{opacity:0;visibility:hidden}
@@ -48,8 +48,8 @@
   .tre li strong{font-size:20px}.tre li span{font-size:17px;line-height:1.45;margin-top:2px;grid-column:2}
   .tre-h>li{left:20px;right:20px;width:auto;top:70%;font-size:clamp(25px,7vw,34px)}
   .tre-b{left:24px;right:24px;top:52.5%;width:auto;grid-template-columns:1fr 1fr;max-width:min(420px,42svh);margin:auto}
-  .tre-n{left:auto;right:20px;bottom:12px;padding:0 14px}
-  .tre-t{left:20px;right:182px;bottom:12px;gap:6px}.tre-t button{flex:1}
+  .tre-n{left:auto;right:16px;bottom:12px;padding:0 4px}
+  .tre-t{left:20px;right:150px;bottom:12px;gap:6px}.tre-t button{flex:1}
 }
 /* small phones */
 @media (max-width:1000px) and (orientation:portrait) and (max-height:600px){.tre ol>li,.tre-h>li{top:64%}.tre .tre-f h2{top:68px;font-size:23px}.tre-h>li{font-size:24px}.tre-b{top:47.5%}}
@@ -58,7 +58,7 @@
   .tre .tre-f h2{left:20px;top:calc(var(--head) + 14px);font-size:22px}
   .tre ol>li,.tre-h>li{left:20px;top:calc(var(--head) + 58px);width:36%}
   .tre li i{font-size:34px;margin-bottom:4px}.tre li strong{font-size:18px}.tre li span{font-size:15px;line-height:1.4;margin-top:2px}.tre-h>li{font-size:25px}
-  .tre-t{left:20px;bottom:10px;gap:5px}.tre-t button{width:26px}.tre-n{left:188px;bottom:10px;font-size:16px}
+  .tre-t{left:20px;bottom:10px;gap:5px}.tre-t button{width:26px}.tre-n{left:178px;bottom:10px}
   .tre-b{top:calc(var(--head) + 24px);gap:14px;width:13%}
 }
 /* No motion wanted, no script or no WebGL: five pictures and the same text. The pictures are not fetched otherwise */
