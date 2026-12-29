@@ -103,7 +103,7 @@ function start(root){
     if(seen&&(live||X!==XT||Math.abs(drag-dragT)>.001||Math.abs(dragT)>.002))ask()}
   let held=false,x0=0,d0=0;cv.addEventListener('pointerdown',e=>{held=true;x0=e.clientX;d0=dragT;cv.setPointerCapture(e.pointerId)});
   cv.addEventListener('pointermove',e=>{if(held){dragT=cl(d0-(e.clientX-x0)/w.w*3,-1.6,1.6);ask()}});for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{held=false;ask()});
-  tk.forEach((b,j)=>b.addEventListener('click',()=>{folde(false);const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(J+(j?A+j:A*.3))/N,behavior:'smooth'})}));
+  tk.forEach((b,j)=>b.addEventListener('click',()=>{folde(false);set=false;fri=performance.now()+2500;const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(J+(j?A+j:A*.3))/N,behavior:'smooth'})}));
   // the button says that the page must be scrolled, and it also takes the reader one stop further, slowly enough to see the film
   const ned=root.querySelector('.tre-n'),stop=[];if(I){for(let j=0;j<I-1;j++)stop.push(j*G);stop.push((I-1)*G+.2*(G+H))}else stop.push(0);stop.push(J+A*.3,J+A*.97,J+A+1,J+A+2,J+A+3,N);
   let rul=0;const holdt=()=>{cancelAnimationFrame(rul);rul=0};for(const n of['wheel','touchstart','keydown'])addEventListener(n,holdt,{passive:true});
@@ -111,13 +111,18 @@ function start(root){
     const f=n=>{t=t||n;const k=cl((n-t)/ms),e=k<.5?2*k*k:1-(2-2*k)**2/2;scrollTo({top:mix(y0,y1,e),behavior:'instant'});rul=k<1?requestAnimationFrame(f):0};rul=requestAnimationFrame(f)});
   // Once the reader is past the film, the section is folded to one screen with the report, so the way up again is short.
   // When it is out of sight below, it is unfolded and starts over. The page is moved by the same amount, so nothing jumps
-  const html=document.documentElement;let pause=0,roer=false;
-  function folde(k){if(k===kort||!root.classList.contains('lev'))return;holdt();const y=scrollY,h=root.offsetHeight,over=root.getBoundingClientRect().top<innerHeight;html.style.overflowAnchor='none';kort=k;root.classList.toggle('foldet',k);
-    if(over)scrollTo({top:y+root.offsetHeight-h,behavior:'instant'});else{X=XT=0;saet();t0=t1=-1;spin=0;frame()}
+  const html=document.documentElement;let pause=0,roer=false,set=false,fri=0;
+  function folde(k){if(k===kort||!root.classList.contains('lev'))return;holdt();clearTimeout(pause);const y=scrollY,h=root.offsetHeight,r=root.getBoundingClientRect(),over=r.top<innerHeight;html.style.overflowAnchor='none';kort=k;set=false;root.classList.toggle('foldet',k);
+    if(over){ // back in the film already: its picture stays where it is. Otherwise what is below stays where it is
+      const mod=k&&r.bottom>fr.offsetHeight?y+r.top:y+root.offsetHeight-h;let n=0;const f=()=>{if(Math.abs(scrollY-mod)>400||!n)scrollTo({top:mod,behavior:'instant'});if(n++<3)requestAnimationFrame(f)};f()}
+    else{X=XT=0;saet();t0=t1=-1;spin=0;frame()}
     try{history.replaceState({...history.state,foldet:k},'')}catch(e){}setTimeout(()=>html.style.overflowAnchor='',200)}
-  const forbi=()=>!kort&&root.getBoundingClientRect().bottom<fr.offsetHeight*.6,hvil=()=>{clearTimeout(pause);if(forbi())pause=setTimeout(()=>{if(!roer&&forbi())folde(true)},160)};
+  // forbi: the end of the film has left the bottom of the screen. set: it has been so, and the reader is on the way up
+  const forbi=()=>{if(kort||performance.now()<fri)return false;const b=root.getBoundingClientRect().bottom;if(b<fr.offsetHeight*.88)return set=true;return set&&b>0&&root.getBoundingClientRect().top<innerHeight*.5};
+  const hvil=()=>{clearTimeout(pause);if(forbi())pause=setTimeout(()=>{if(!roer&&forbi())folde(true)},160)};
   if(!STILL){addEventListener('scroll',()=>{if(kort){if(root.getBoundingClientRect().top>innerHeight+20)folde(false)}else hvil()},{passive:true});
-    addEventListener('touchstart',()=>{roer=true},{passive:true});for(const n of['touchend','touchcancel'])addEventListener(n,()=>{roer=false;hvil()},{passive:true});
+    // a finger on the glass stops the momentum, so this is the moment to fold when the reader turns quickly
+    addEventListener('touchstart',()=>{if(forbi())folde(true);roer=true},{passive:true});for(const n of['touchend','touchcancel'])addEventListener(n,()=>{roer=false;hvil()},{passive:true});
     addEventListener('wheel',e=>{if(e.deltaY<0&&forbi())folde(true)},{passive:true});hvil()}
   cv.addEventListener('webglcontextlost',()=>root.classList.remove('lev'));
   if(STILL)window.still=(x,a=9,q=.3)=>{s1=q;w.size();t0=9;t1=x>-.3?a:-1;spin=x>2.98?3:0;if(x>2.98)spin=6.2832;u=x;fl=0;flA=true;frame()};
