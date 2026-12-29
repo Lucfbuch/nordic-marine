@@ -91,7 +91,8 @@ function start(root){
   // Every step rests for a while, so there is time to read. X counts steps from the top of the section: the places before the first step take
   // half a step each (G), and the first step is longer (A), because the call and the mail follow the scroll
   const G=.5,A=1.15,H=I?.4:0,J=I*G+H,N=4+A+J; // H: the harbour stays longer
-  function read(){return cl(-root.getBoundingClientRect().top/(root.offsetHeight-fr.offsetHeight))*N}
+  let kort=root.classList.contains('foldet'); // see folde() below
+  function read(){const h=root.offsetHeight-fr.offsetHeight;return kort||h<=0?N:cl(-root.getBoundingClientRect().top/h)*N}
   function saet(){X=cl(X,0,N);const l=(I-1)*G,y=I&&X>=l&&X<J;let x=y?(X-l)/(G+H)-1:X<l?X/G-I:Math.max(0,X-J-A);s1=cl((X-J)/A);const i=Math.min(3,Math.floor(x));u=i+(y?cl((x-i-.42)/.5):cl((x-i-.14)/.72))}
   function tick(t){raf=0;const gap=t-last,dt=cl(gap/1000,0,.05);last=t;w.size();XT=read();const e=1-Math.exp(-dt*9);X+=(XT-X)*e;if(Math.abs(XT-X)<.0006)X=XT;saet();drag+=(dragT-drag)*e;if(!held)dragT*=Math.exp(-dt*1.6);
     spin+=dt*1.5*(u>2.5?2:1);if(t1<0)ur=(ur-dt*V)%6.2832;fl=Math.max(0,fl-dt*3.2);
@@ -102,12 +103,22 @@ function start(root){
     if(seen&&(live||X!==XT||Math.abs(drag-dragT)>.001||Math.abs(dragT)>.002))ask()}
   let held=false,x0=0,d0=0;cv.addEventListener('pointerdown',e=>{held=true;x0=e.clientX;d0=dragT;cv.setPointerCapture(e.pointerId)});
   cv.addEventListener('pointermove',e=>{if(held){dragT=cl(d0-(e.clientX-x0)/w.w*3,-1.6,1.6);ask()}});for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>{held=false;ask()});
-  tk.forEach((b,j)=>b.addEventListener('click',()=>{const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(J+(j?A+j:A*.3))/N,behavior:'smooth'})}));
+  tk.forEach((b,j)=>b.addEventListener('click',()=>{folde(false);const h=root.offsetHeight-fr.offsetHeight;scrollTo({top:scrollY+root.getBoundingClientRect().top+h*(J+(j?A+j:A*.3))/N,behavior:'smooth'})}));
   // the button says that the page must be scrolled, and it also takes the reader one stop further, slowly enough to see the film
   const ned=root.querySelector('.tre-n'),stop=[];if(I){for(let j=0;j<I-1;j++)stop.push(j*G);stop.push((I-1)*G+.2*(G+H))}else stop.push(0);stop.push(J+A*.3,J+A*.97,J+A+1,J+A+2,J+A+3,N);
   let rul=0;const holdt=()=>{cancelAnimationFrame(rul);rul=0};for(const n of['wheel','touchstart','keydown'])addEventListener(n,holdt,{passive:true});
   ned.addEventListener('click',()=>{holdt();const h=(root.offsetHeight-fr.offsetHeight)/N,a=read(),q=stop.find(e=>e>a+.05)??N,top=scrollY+root.getBoundingClientRect().top,y0=scrollY,y1=top+h*q+1,ms=cl((q-a)*1900,900,2800);let t=0;
     const f=n=>{t=t||n;const k=cl((n-t)/ms),e=k<.5?2*k*k:1-(2-2*k)**2/2;scrollTo({top:mix(y0,y1,e),behavior:'instant'});rul=k<1?requestAnimationFrame(f):0};rul=requestAnimationFrame(f)});
+  // Once the reader is past the film, the section is folded to one screen with the report, so the way up again is short.
+  // When it is out of sight below, it is unfolded and starts over. The page is moved by the same amount, so nothing jumps
+  const html=document.documentElement;let pause=0,roer=false;
+  function folde(k){if(k===kort||!root.classList.contains('lev'))return;holdt();const y=scrollY,h=root.offsetHeight,over=root.getBoundingClientRect().top<innerHeight;html.style.overflowAnchor='none';kort=k;root.classList.toggle('foldet',k);
+    if(over)scrollTo({top:y+root.offsetHeight-h,behavior:'instant'});else{X=XT=0;saet();t0=t1=-1;spin=0;frame()}
+    try{history.replaceState({...history.state,foldet:k},'')}catch(e){}setTimeout(()=>html.style.overflowAnchor='',200)}
+  const forbi=()=>!kort&&root.getBoundingClientRect().bottom<fr.offsetHeight*.6,hvil=()=>{clearTimeout(pause);if(forbi())pause=setTimeout(()=>{if(!roer&&forbi())folde(true)},160)};
+  if(!STILL){addEventListener('scroll',()=>{if(kort){if(root.getBoundingClientRect().top>innerHeight+20)folde(false)}else hvil()},{passive:true});
+    addEventListener('touchstart',()=>{roer=true},{passive:true});for(const n of['touchend','touchcancel'])addEventListener(n,()=>{roer=false;hvil()},{passive:true});
+    addEventListener('wheel',e=>{if(e.deltaY<0&&forbi())folde(true)},{passive:true});hvil()}
   cv.addEventListener('webglcontextlost',()=>root.classList.remove('lev'));
   if(STILL)window.still=(x,a=9,q=.3)=>{s1=q;w.size();t0=9;t1=x>-.3?a:-1;spin=x>2.98?3:0;if(x>2.98)spin=6.2832;u=x;fl=0;flA=true;frame()};
   else{new IntersectionObserver(e=>{seen=e[0].isIntersecting;if(seen){last=performance.now();ask()}}).observe(root);addEventListener('scroll',()=>seen&&ask(),{passive:true});addEventListener('resize',()=>seen&&ask());

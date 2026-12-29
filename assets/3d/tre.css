@@ -1,6 +1,7 @@
 /* How a survey runs, in 3D. Only on insurers.html. .lev = the browser can show it, and motion is allowed */
 .tre{position:relative;--trin:72svh;height:calc(100svh + 5.15*var(--trin));background:#0B1F3F;color:#fff}
 .tre:has(.tre-h){height:calc(100svh + 7.55*var(--trin))}
+.tre.lev.foldet{height:100vh;height:100svh}.foldet .tre-f{background:#fff}
 .tre-f{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 60% 38%,#17335c 0,#0B1F3F 48%,#050f22 100%)}
 .tre-f>canvas{position:absolute;left:0;top:var(--head);width:100%;height:calc(100% - var(--head));opacity:0;transition:opacity .6s;touch-action:pan-y;cursor:grab}
 .tre-f>canvas:active{cursor:grabbing}
@@ -27,7 +28,7 @@
 @media (hover:hover){.tre-n:hover{text-decoration:underline;text-underline-offset:5px}}
 .tre-n svg{animation:tre-n 1.8s cubic-bezier(.45,0,.4,1) infinite}
 @keyframes tre-n{0%,55%,100%{transform:translateY(-2px)}25%{transform:translateY(4px)}}
-.slut .tre-n{opacity:0;visibility:hidden}
+.slut .tre-n,.foldet .tre-n{opacity:0;visibility:hidden}
 .tre.lev .tre-f h2{color:transparent;background:linear-gradient(to right,#fff var(--hx,300vw),var(--navy) var(--hx,300vw));-webkit-background-clip:text;background-clip:text}
 .tre .lys li,.tre .lys .tre-t{color:var(--navy)}.tre .lys li span{color:var(--ink)}
 .tre-s{display:none}
