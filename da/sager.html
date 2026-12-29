@@ -4,14 +4,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sager om skader til søs | Nordic Marine</title>
-<meta name="description" content="Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på vindmølleserviceskibet Umoe Ventus og fjernelsen af vraget.">
+<title>Sager fra skadebesigtigelser til søs og på land | Nordic Marine</title>
+<meta name="description" content="Sager og fotos fra Nordic Marines skadebesigtigelser til søs og på land, blandt andet brand og vragfjernelse på vindmølleserviceskibet Umoe Ventus.">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="../assets/logo/favicon.svg?v=4" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=24">
+<link rel="icon" href="../assets/logo/favicon.ico?v=7" sizes="32x32">
+<link rel="icon" href="../assets/logo/ikon.svg?v=7" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/logo/ikon-180.png?v=7">
+<link rel="preload" href="../assets/fonts/overskrift.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=93">
+<link rel="stylesheet" href="../assets/telefon.css?v=10" media="(max-width:679px)">
 <link rel="canonical" href="https://nordic-marine.dk/da/sager.html">
 <!-- sprog:head -->
 <link rel="alternate" hreflang="en" href="https://nordic-marine.dk/cases.html">
@@ -22,10 +25,10 @@
 <!-- /sprog:head -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nordic Marine">
-<meta property="og:title" content="Sager om skader til søs | Nordic Marine">
-<meta property="og:description" content="Sager og fotos fra Nordic Marines besigtigelser, blandt andet branden på vindmølleserviceskibet Umoe Ventus og fjernelsen af vraget.">
-<meta property="og:image" content="https://nordic-marine.dk/assets/photo/ship-in-dock.jpg">
-<meta property="og:image:alt" content="Agterenden af et stort skib i dok, set fra dokkanten">
+<meta property="og:title" content="Sager fra skadebesigtigelser til søs og på land | Nordic Marine">
+<meta property="og:description" content="Sager og fotos fra Nordic Marines skadebesigtigelser til søs og på land, blandt andet brand og vragfjernelse på vindmølleserviceskibet Umoe Ventus.">
+<meta property="og:image" content="https://nordic-marine.dk/assets/photo/crane-down.jpg">
+<meta property="og:image:alt" content="Grøn gittermastkran ligger væltet på en byggeplads med et mølletårn bagved">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordic Marine","item":"https://nordic-marine.dk/da/"},{"@type":"ListItem","position":2,"name":"Sager","item":"https://nordic-marine.dk/da/sager.html"}]}]}
@@ -36,59 +39,55 @@
 <a class="skip" href="#main">Gå til indhold</a>
 
 <header class="top">
-  <a class="logo" href="index.html" aria-label="Nordic Marine, forside"><picture class="lys"><source media="(min-width:1240px)" srcset="../assets/logo/logo-farve.svg?v=4" width="550" height="86"><img src="../assets/logo/logo-kort-farve.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture><picture class="moerk"><source media="(min-width:1240px)" srcset="../assets/logo/logo-negativ.svg?v=4" width="550" height="86"><img loading="lazy" src="../assets/logo/logo-kort-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture></a>
+  <a class="logo gl" href="index.html" aria-label="Nordic Marine, forside"><img src="../assets/logo/nordic-marine-consult-linje-negativ.svg?v=1" alt="Nordic Marine Consult" width="365" height="85"></a>
   <nav id="nav" aria-label="Hovedmenu">
-    <a href="forsikring.html">For forsikring</a>
-    <a href="ydelser.html">Ydelser</a>
+    <div class="und smal">
+      <button class="und-k tekst" type="button" aria-expanded="false" aria-controls="und-h"><b>Hvem vi arbejder for</b></button>
+      <div class="und-p" id="und-h">
+        <div><ul role="list"><li><a href="forsikring.html">Forsikringsselskaber</a></li><li><a href="advokater.html">Advokater</a></li><li><a href="ejere.html">Ejere</a></li></ul></div>
+      </div>
+    </div>
+    <div class="und">
+      <a href="ydelser.html">Ydelser</a><button class="und-k" type="button" aria-expanded="false" aria-controls="und-s"><span>Vis siderne under Ydelser</span></button>
+      <div class="und-p" id="und-s">
+        <div><p>Til søs</p><ul role="list"><li><a href="skibe-og-last.html">Skibe</a></li><li><a href="fiskefartoejer.html">Fiskefartøjer</a></li><li><a href="lystbaade-og-mindre-fartoejer.html">Lystbåde og mindre fartøjer</a></li><li><a href="offshore.html">Offshorefartøjer</a></li><li><a href="lastskader.html">Projektlast</a></li></ul></div>
+        <div><p>På land</p><ul role="list"><li><a href="kraftvarmevaerker.html">Kraftvarmeværker</a></li><li><a href="kraner.html">Kraner</a></li><li><a href="vindmoeller.html">Vindmøller</a></li><li><a href="havbrug-og-dambrug.html">Havbrug og dambrug</a></li><li><a href="entreprenoer-og-industrimaskiner.html">Entreprenør- og industrimaskiner</a></li></ul></div>
+        <div><p>Det gør vi</p><ul role="list"><li><a href="kasko-og-maskinskader.html">Kasko- og maskinskader</a></li><li><a href="regningsgennemgang.html">Gennemgang af reparationsregninger</a></li><li><a href="ydelser.html">Alle ydelser</a></li></ul></div>
+        <p class="und-alt">Noget andet? Vi besigtiger næsten alle motorer og maskiner. <a href="kontakt.html">Ring eller skriv</a></p>
+      </div>
+    </div>
     <a href="sager.html" aria-current="page">Sager</a>
     <a href="om.html">Om os</a>
     <a href="kontakt.html">Kontakt</a>
-    <!-- sprog:top --><a class="sprog" href="../cases.html" hreflang="en" lang="en">English</a><!-- /sprog:top -->
+    <div class="nav-spr"><!-- sprog:menu --><div class="sprogr" role="group" aria-label="Sprog"><ul role="list"><li><a href="../cases.html" hreflang="en" lang="en"><i class="flag en"></i><span>English</span></a></li><li><b aria-current="true"><i class="flag da"></i><span>Dansk</span></b></li></ul></div><!-- /sprog:menu --></div>
+    <div class="acts nav-kon kun-tlf"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse">Bestil en besigtigelse</a><a class="nb go" href="tel:+4520277063"><span class="ln">Døgntelefon:&nbsp;</span>+45 20 27 70 63</a></div>
   </nav>
-  <a class="tel" href="tel:+4520277063" aria-label="Ring +45 20 27 70 63, døgnvagt"><span class="l"><small>Døgnvagt</small>+45 20 27 70 63</span><span class="s">Døgnvagt</span></a>
+  <div class="hj"><a class="brev" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse" aria-label="Bestil en besigtigelse på mail"></a><a class="ring" href="tel:+4520277063"><span class="l">Akut? Ring 24/7</span><span class="s">Ring 24/7</span><b>+45 20 27 70 63</b></a><!-- sprog:top --><details class="sprogv"><summary aria-label="Sprog: Dansk"><i class="flag da"></i><span>Dansk</span></summary><ul role="list"><li><a href="../cases.html" hreflang="en" lang="en"><i class="flag en"></i><span>English</span></a></li><li><b aria-current="true"><i class="flag da"></i><span>Dansk</span></b></li></ul></details><!-- /sprog:top --></div>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
 <main id="main">
-<section class="hoved">
+<section class="sagtop">
   <div class="wrap">
     <h1>Sager</h1>
-    <p>Én sag i detaljer og fotos fra andre opgaver.</p>
+    <p>Sager og billeder fra vores arbejde til søs og på land.</p>
+    <p class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse">Bestil en besigtigelse</a><a class="nb go kun-tlf" href="tel:+4520277063"><span class="ln">Døgntelefon:&nbsp;</span>+45 20 27 70 63</a></p>
   </div>
 </section>
 <section class="cases" id="cases" aria-label="Sager">
   <div class="wrap">
-    <article class="first">
-      <img src="../assets/photo/crane-wreck.jpg" alt="Flydekran løfter et udbrændt vrag op af stille vand inden for en flydespærring" width="600" height="800" loading="lazy">
-      <div>
-        <h2>Umoe Ventus: brand og vragfjernelse</h2>
-        <p>Umoe Ventus var under et år gammelt og chartret til at sejle serviceteknikere til havvindmølleparken Borkum Riffgrund 1, da skibet udbrændte ved Bagenkop på Langeland. Vi repræsenterede skibets kaskoforsikring. J.A. Rederiet fjernede vraget på vegne af et andet forsikringsselskab.</p>
-        <ol class="tid" role="list">
-          <li><b>23. december 2015</b><span>Brand om bord. Lokale fiskere hjælper besætningen i land.</span></li>
-          <li><b>Januar 2016</b><span>Vraget ligger tæt på kysten, mens dårligt vejr forsinker bjærgningen.</span></li>
-          <li><b>12. februar 2016</b><span>Vraget er skrøbeligt og fyldt med sand, og stropperne skal placeres helt præcist, for at tyngdepunktet ligger rigtigt. Flydekranen Sanna A løfter det med sin hovedkran og to parallelle kraner på hver 125 ton.</span></li>
-        </ol>
-        <dl>
-          <div><dt>Opdragsgiver</dt><dd>Skibets kaskoforsikring</dd></div>
-          <div><dt>Vores opgave</dt><dd>Repræsenterede kaskoforsikringen, mens vraget blev fjernet</dd></div>
-          <div><dt>Presse</dt><dd><a href="https://www.tv2fyn.dk/langeland/udbraendt-vrag-bjaerges-tidligst-naeste-uge">TV 2 Fyn</a>, <a href="https://www.maritimedanmark.dk/svaer-bjaergning-af-umoe-ventus">Maritime Danmark</a></dd></div>
-        </dl>
-      </div>
-    </article>
-    <h2 class="own">Fotos fra vores arbejde</h2>
-    <div class="shots">
-      <ul role="list">
-        <li style="--r:1.968"><figure><img src="../assets/photo/burnt-cargo.jpg" alt="Udbrændt last og forvredet stål på det åbne dæk af et skib med udbrændt aptering" width="1240" height="630" loading="lazy"><figcaption>Udbrændt last på dæk</figcaption></figure></li>
-        <li class="hoej" style="--r:0.750"><figure><img src="../assets/photo/dented-bow.jpg" alt="Stævnen af et skib i dok med en dyb, lodret bule i pladerne" width="600" height="800" loading="lazy"><figcaption>Indtrykket stævn, i dok</figcaption></figure></li>
-        <li class="hoej" style="--r:0.750"><figure><img src="../assets/photo/broken-rod.jpg" alt="Bøjet og knækket plejlstang på grønne dørkplader" width="600" height="800" loading="lazy"><figcaption>Plejlstang, knækket ved krumtappen</figcaption></figure></li>
-      </ul>
-      <ul role="list">
-        <li style="--r:1.968"><figure><img src="../assets/photo/engine-block.jpg" alt="Stor blå motorblok på stålbukke" width="1240" height="630" loading="lazy"><figcaption>Motorblok</figcaption></figure></li>
-        <li style="--r:1.968"><figure><img src="../assets/photo/ship-in-dock.jpg" alt="Agterenden af et stort skib i dok, set fra dokkanten" width="1240" height="630" loading="lazy"><figcaption>Skib i dok</figcaption></figure></li>
-        <li style="--r:1.496"><figure><img src="../assets/photo/turbine-base.jpg" alt="Arbejdere i refleksjakker ved en stor, rund stålkonstruktion på en blokvogn med mange hjul" width="600" height="401" loading="lazy"><figcaption>Tung komponent under transport</figcaption></figure></li>
-        <li class="hoej" style="--r:0.750"><figure><img src="../assets/photo/sailing-yacht.jpg" alt="Stor sejlyacht med mørkerødt skrog ved en kaj" width="600" height="800" loading="lazy"><figcaption>Sejlyacht</figcaption></figure></li>
-      </ul>
+    <div class="skader">
+      <article id="umoe-ventus"><img src="../assets/photo/crane-wreck.jpg" alt="Flydekran løfter et udbrændt vrag op af stille vand inden for en flydespærring" width="600" height="800" style="object-position:50% 75%"><div><small>Til søs</small><h2>Umoe Ventus: brand og vragfjernelse</h2><p>Vindmølleserviceskibet udbrændte ved Bagenkop i december 2015. Vi repræsenterede skibets kaskoforsikring, mens vraget blev fjernet.</p><a href="offshore.html">Offshorefartøjer</a></div></article>
+      <article id="case-2"><img srcset="../assets/photo/dock-capsized-240.jpg 240w, ../assets/photo/dock-capsized-480.jpg 480w, ../assets/photo/dock-capsized.jpg 873w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/dock-capsized.jpg" alt="Overdækket flydedok, der ligger kæntret ved en kaj" width="873" height="655" loading="lazy"><div><img srcset="../assets/photo/dock-capsized-inside-240.jpg 240w, ../assets/photo/dock-capsized-inside-480.jpg 480w, ../assets/photo/dock-capsized-inside.jpg 882w" sizes="(max-width:900px) 100vw, 31vw" src="../assets/photo/dock-capsized-inside.jpg" alt="Inde i den kæntrede dokhal, hvor et skib ligger på siden i vandet" width="882" height="666" loading="lazy"><small>Til søs</small><h2>Kæntret flydedok med et skib i dokken</h2><p>Den overdækkede dok er væltet om på siden ved kajen. Skibet, der stod i den, ligger på siden i vandet inde i hallen.</p><a href="skibe-og-last.html">Skibe</a></div></article>
+      <article id="case-3"><img srcset="../assets/photo/engine-crankcase-240.jpg 240w, ../assets/photo/engine-crankcase-480.jpg 480w, ../assets/photo/engine-crankcase-800.jpg 800w, ../assets/photo/engine-crankcase-1100.jpg 1100w, ../assets/photo/engine-crankcase.jpg 1500w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/engine-crankcase.jpg" alt="Grøn hovedmotor i et maskinrum med krumtaphuset revet op ud for én cylinder" width="1500" height="845" loading="lazy"><div><small>Til søs</small><h2>Hovedmotor med krumtaphuset revet op</h2><p>Siden af motoren er revet op ved cylinder 6, og inspektionslemmen er væk. Lemmene ved cylinder 5 og 7 sidder der stadig.</p><a href="kasko-og-maskinskader.html">Kasko- og maskinskader</a></div></article>
+      <article id="case-4"><img srcset="../assets/photo/hold-fire-240.jpg 240w, ../assets/photo/hold-fire-480.jpg 480w, ../assets/photo/hold-fire-800.jpg 800w, ../assets/photo/hold-fire.jpg 1271w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/hold-fire.jpg" alt="Lastrum efter brand med skrot i vand og sodede skotter" width="1271" height="953" loading="lazy"><div><small>Til søs</small><h2>Brand i et lastrum med skrot</h2><p>Skotterne er afsvedne og sodede. Skrottet ligger i vand i bunden af lastrummet.</p><a href="skibe-og-last.html">Skibe</a></div></article>
+      <article id="case-1"><img srcset="../assets/photo/part-fishing-d-240.jpg 240w, ../assets/photo/part-fishing-d-480.jpg 480w, ../assets/photo/part-fishing-d.jpg 900w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/part-fishing-d.jpg" alt="Blåt og hvidt fiskefartøj ved kaj med opflænset styrehus og krankæder om skroget" width="900" height="720" loading="lazy"><div><small>Til søs</small><h2>Fiskefartøj med knust styrehus</h2><p>Styrehuset er flænset op og fuldt af vragrester. Skibet ligger ved kaj med krankæder om skroget.</p><a href="fiskefartoejer.html">Fiskefartøjer</a></div></article>
+      <article id="case-5"><img srcset="../assets/photo/crane-down-240.jpg 240w, ../assets/photo/crane-down-480.jpg 480w, ../assets/photo/crane-down-800.jpg 800w, ../assets/photo/crane-down-1100.jpg 1100w, ../assets/photo/crane-down.jpg 1600w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/crane-down.jpg" alt="Grøn gittermastkran ligger væltet på en byggeplads med et mølletårn bagved" width="1600" height="901" loading="lazy"><div><small>På land</small><h2>Gittermastkran, væltet på en vindmølleplads</h2><p>Udliggeren ligger hen ad jorden, og larvebåndene står lodret i vejret.</p><a href="kraner.html">Kraner</a></div></article>
+      <article id="case-6"><img srcset="../assets/photo/turbine-a-240.jpg 240w, ../assets/photo/turbine-a-480.jpg 480w, ../assets/photo/turbine-a.jpg 900w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/turbine-a.jpg" alt="Mobilkran holder en rotor med tre vinger, hvoraf den ene er knækket af, ved siden af et mølletårn" width="900" height="720" loading="lazy" style="object-position:50% 0"><div><small>På land</small><h2>Rotor med en knækket vinge, i kranen</h2><p>Den ene af de tre vinger er knækket, og den yderste del mangler. Rotoren hænger i en mobilkran ved siden af mølletårnet.</p><a href="vindmoeller.html">Vindmøller</a></div></article>
+      <article id="case-7"><img srcset="../assets/photo/boiler-room-240.jpg 240w, ../assets/photo/boiler-room-480.jpg 480w, ../assets/photo/boiler-room-800.jpg 800w, ../assets/photo/boiler-room-1100.jpg 1100w, ../assets/photo/boiler-room.jpg 1600w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/boiler-room.jpg" alt="Kedelrum sodet til efter brand med kedel, silo og fødesnegle" width="1600" height="901" loading="lazy"><div><small>På land</small><h2>Kedelrum efter brand</h2><p>Der ligger sod på kedel, silo og fødesnegle og hen over gulvet.</p><a href="kraftvarmevaerker.html">Kraftvarmeværker</a></div></article>
+      <article id="case-8"><img srcset="../assets/photo/forwarder-240.jpg 240w, ../assets/photo/forwarder-480.jpg 480w, ../assets/photo/forwarder-800.jpg 800w, ../assets/photo/forwarder-1100.jpg 1100w, ../assets/photo/forwarder.jpg 1523w" sizes="(max-width:900px) 100vw, 64vw" src="../assets/photo/forwarder.jpg" alt="Udbrændt udkørselsmaskine i en bøgeskov" width="1523" height="953" loading="lazy"><div><small>På land</small><h2>Skovmaskine, udbrændt i skoven</h2><p>Kun rammen af førerhuset er tilbage, og resten af maskinen er sort efter branden.</p><a href="entreprenoer-og-industrimaskiner.html">Entreprenør- og industrimaskiner</a></div></article>
     </div>
+    <div class="andet"><p><b>Er skaden en anden?</b> Det her er eksempler. Ring eller skriv, uanset hvad der er skadet.</p><p class="veje"><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></p></div>
   </div>
 </section>
 
@@ -96,14 +95,14 @@
   <div class="wrap">
     <div class="b1">
       <h2 id="h-send">Bestil en surveyor</h2>
-      <p>Send os oplysninger om skib, last eller anlæg, position, skadens dato og art og jeres skadenummer. Resten kan vi tage på telefon.</p>
-      <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse&amp;body=Skib%2C%20last%20eller%20anl%C3%A6g%3A%20%0D%0APosition%2C%20havn%20eller%20v%C3%A6rft%3A%20%0D%0ASkadens%20dato%20og%20art%3A%20%0D%0AKontaktperson%20om%20bord%20eller%20p%C3%A5%20v%C3%A6rftet%3A%20%0D%0AJeres%20skadenummer%3A%20%0D%0ADit%20navn%20og%20telefonnummer%3A%20">Bestil en besigtigelse</a><a class="nb go" href="tel:+4520277063">Døgnvagt: +45 20 27 70 63</a></div>
-      <p class="alt"><span>Eller skriv til <a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></span><button class="kopi" type="button">Kopiér mailadresse og tjekliste</button><span class="kopi-ok" role="status" aria-live="polite"></span></p>
+      <p>Skriv, hvad der er skadet, hvor det står, og jeres sagsnummer. Resten kan vi tage på telefon.</p>
+      <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse">Bestil en besigtigelse</a><a class="nb go" href="tel:+4520277063"><span class="ln">Døgntelefon:&nbsp;</span>+45 20 27 70 63</a></div>
+      <p class="alt"><span>Eller skriv til <a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></span><button class="kopi" type="button">Kopiér mailadressen</button><span class="kopi-ok" role="status" aria-live="polite"></span></p>
     </div>
     <ul class="folk" role="list" aria-label="Direkte numre">
-      <li><img src="../assets/photo/soeren.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Søren Meyer</b><span>Direktør, senior marine engineering surveyor</span><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></div></li>
-      <li><img src="../assets/photo/johnny.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Johnny L. Pedersen</b><span>Senior marine engineering surveyor</span><a class="nb" href="tel:+4524267828">+45 24 26 78 28</a></div></li>
-      <li><img src="../assets/photo/christian.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Christian S. Meyer</b><span>Marine engineering surveyor</span><a class="nb" href="tel:+4520637811">+45 20 63 78 11</a></div></li>
+      <li><img srcset="../assets/photo/soeren-240.jpg 240w, ../assets/photo/soeren.jpg?v=2 600w" sizes="(max-width:679px) 53px, 72px" src="../assets/photo/soeren.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Søren Meyer</b><span>Direktør, senior marine engineering surveyor</span><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></div></li>
+      <li><img srcset="../assets/photo/johnny-240.jpg 240w, ../assets/photo/johnny.jpg?v=2 600w" sizes="(max-width:679px) 53px, 72px" src="../assets/photo/johnny.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Johnny L. Pedersen</b><span>Senior marine engineering surveyor</span><a class="nb" href="tel:+4524267828">+45 24 26 78 28</a></div></li>
+      <li><img srcset="../assets/photo/christian-rund-240.jpg 240w, ../assets/photo/christian-rund.jpg?v=1 480w" sizes="(max-width:679px) 67px, 72px" src="../assets/photo/christian-rund.jpg?v=1" alt="" width="480" height="480" loading="lazy"><div><b>Christian S. Meyer</b><span>Marine engineering surveyor</span><a class="nb" href="tel:+4520637811">+45 20 63 78 11</a></div></li>
     </ul>
   </div>
 </section>
@@ -111,53 +110,38 @@
 
 <footer class="foot dark">
   <div class="wrap">
-    <div class="f-top">
+    <div class="f-tre">
       <div class="f-om">
-        <img src="../assets/logo/logo-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="550" height="86" loading="lazy">
-        <p>Uafhængige surveyors med kontor i Svendborg og opgaver i hele verden. Besigtigelse til søs og på land for forsikringsselskaber og ejere.</p>
+        <img class="gl" src="../assets/logo/nordic-marine-consult-paa-hvid.svg?v=1" alt="Nordic Marine Consult" width="232" height="201" loading="lazy">
+        <p class="f-slogan">Independent surveyors, a strong link since 2001</p>
       </div>
-      <div class="kol">
-        <h2>Kontakt</h2>
+      <div class="f-kon">
+        <p class="f-mail"><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></p>
+        <dl>
+          <div><dt>Døgntelefon</dt><dd><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></dd></div>
+          <div><dt>Kontor</dt><dd><a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></dd></div>
+        </dl>
+        <address>Jessens Mole 1, 5700 Svendborg</address>
+      </div>
+      <nav class="f-led" aria-label="Sidefod">
         <ul role="list">
-          <li class="nr"><span>Døgnvagt</span> <a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></li>
-          <li class="nr"><span>Kontor</span> <a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></li>
-          <li><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></li>
-          <li><a href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse&amp;body=Skib%2C%20last%20eller%20anl%C3%A6g%3A%20%0D%0APosition%2C%20havn%20eller%20v%C3%A6rft%3A%20%0D%0ASkadens%20dato%20og%20art%3A%20%0D%0AKontaktperson%20om%20bord%20eller%20p%C3%A5%20v%C3%A6rftet%3A%20%0D%0AJeres%20skadenummer%3A%20%0D%0ADit%20navn%20og%20telefonnummer%3A%20">Bestil en besigtigelse</a></li>
+          <li><a href="ydelser.html">Ydelser</a></li>
+          <li><a href="sager.html">Sager</a></li>
+          <li><a href="om.html">Om os</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>Kontor</h2>
-        <address>Nordic Marine Consult A/S<br>Jessens Mole 1<br>5700 Svendborg<br>Danmark</address>
-        <ul role="list">
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jessens+Mole+1%2C+5700+Svendborg" rel="noopener">Vis på kort</a></li>
-        </ul>
-      </div>
-      <div class="kol">
-        <h2>Ydelser</h2>
         <ul role="list">
           <li><a href="forsikring.html">For forsikring</a></li>
-          <li><a href="skibe-og-last.html">Skibe og last</a></li>
-          <li><a href="fiskeri-og-mindre-fartoejer.html">Fiskeri og mindre fartøjer</a></li>
-          <li><a href="offshore.html">Offshore</a></li>
-          <li><a href="vind-og-energi.html">Vind og energi</a></li>
+          <li><a href="advokater.html">For advokater</a></li>
+          <li><a href="ejere.html">For ejere</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>Firmaet</h2>
-        <ul role="list">
-          <li><a href="om.html">Om os</a></li>
-          <li><a href="sager.html">Sager</a></li>
-          <li><a href="kontakt.html">Kontakt</a></li>
-          <li><a href="privatliv.html">Privatliv og cookies</a></li>
-          <!-- sprog:fod --><li><a href="../cases.html" hreflang="en" lang="en">English</a></li><!-- /sprog:fod -->
-        </ul>
-      </div>
+      </nav>
     </div>
-    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>Hjemmesiden sætter ingen cookies. <a href="privatliv.html">Læs mere</a></li><li>Baggrundsfilm: Adobe Stock</li></ul>
+    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>Hjemmesiden sætter ingen cookies. <a href="privatliv.html">Privatliv og cookies</a></li><!-- sprog:fod --><li><a href="../cases.html" hreflang="en" lang="en">English</a></li><!-- /sprog:fod --></ul>
   </div>
 </footer>
 
-<script src="../assets/film/film.js?v=2"></script>
-<script src="../assets/site.js?v=13"></script>
+<script src="../assets/film/film.js?v=632f4200"></script>
+<script src="../assets/site.js?v=49"></script>
 </body>
 </html>

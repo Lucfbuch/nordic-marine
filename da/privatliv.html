@@ -9,9 +9,12 @@
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="../assets/logo/favicon.svg?v=4" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css?v=24">
+<link rel="icon" href="../assets/logo/favicon.ico?v=7" sizes="32x32">
+<link rel="icon" href="../assets/logo/ikon.svg?v=7" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/logo/ikon-180.png?v=7">
+<link rel="preload" href="../assets/fonts/overskrift.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=93">
+<link rel="stylesheet" href="../assets/telefon.css?v=10" media="(max-width:679px)">
 <link rel="canonical" href="https://nordic-marine.dk/da/privatliv.html">
 <!-- sprog:head -->
 <link rel="alternate" hreflang="en" href="https://nordic-marine.dk/privacy.html">
@@ -36,16 +39,30 @@
 <a class="skip" href="#main">Gå til indhold</a>
 
 <header class="top">
-  <a class="logo" href="index.html" aria-label="Nordic Marine, forside"><picture class="lys"><source media="(min-width:1240px)" srcset="../assets/logo/logo-farve.svg?v=4" width="550" height="86"><img src="../assets/logo/logo-kort-farve.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture><picture class="moerk"><source media="(min-width:1240px)" srcset="../assets/logo/logo-negativ.svg?v=4" width="550" height="86"><img loading="lazy" src="../assets/logo/logo-kort-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture></a>
+  <a class="logo gl" href="index.html" aria-label="Nordic Marine, forside"><img src="../assets/logo/nordic-marine-consult-linje-negativ.svg?v=1" alt="Nordic Marine Consult" width="365" height="85"></a>
   <nav id="nav" aria-label="Hovedmenu">
-    <a href="forsikring.html">For forsikring</a>
-    <a href="ydelser.html">Ydelser</a>
+    <div class="und smal">
+      <button class="und-k tekst" type="button" aria-expanded="false" aria-controls="und-h"><b>Hvem vi arbejder for</b></button>
+      <div class="und-p" id="und-h">
+        <div><ul role="list"><li><a href="forsikring.html">Forsikringsselskaber</a></li><li><a href="advokater.html">Advokater</a></li><li><a href="ejere.html">Ejere</a></li></ul></div>
+      </div>
+    </div>
+    <div class="und">
+      <a href="ydelser.html">Ydelser</a><button class="und-k" type="button" aria-expanded="false" aria-controls="und-s"><span>Vis siderne under Ydelser</span></button>
+      <div class="und-p" id="und-s">
+        <div><p>Til søs</p><ul role="list"><li><a href="skibe-og-last.html">Skibe</a></li><li><a href="fiskefartoejer.html">Fiskefartøjer</a></li><li><a href="lystbaade-og-mindre-fartoejer.html">Lystbåde og mindre fartøjer</a></li><li><a href="offshore.html">Offshorefartøjer</a></li><li><a href="lastskader.html">Projektlast</a></li></ul></div>
+        <div><p>På land</p><ul role="list"><li><a href="kraftvarmevaerker.html">Kraftvarmeværker</a></li><li><a href="kraner.html">Kraner</a></li><li><a href="vindmoeller.html">Vindmøller</a></li><li><a href="havbrug-og-dambrug.html">Havbrug og dambrug</a></li><li><a href="entreprenoer-og-industrimaskiner.html">Entreprenør- og industrimaskiner</a></li></ul></div>
+        <div><p>Det gør vi</p><ul role="list"><li><a href="kasko-og-maskinskader.html">Kasko- og maskinskader</a></li><li><a href="regningsgennemgang.html">Gennemgang af reparationsregninger</a></li><li><a href="ydelser.html">Alle ydelser</a></li></ul></div>
+        <p class="und-alt">Noget andet? Vi besigtiger næsten alle motorer og maskiner. <a href="kontakt.html">Ring eller skriv</a></p>
+      </div>
+    </div>
     <a href="sager.html">Sager</a>
     <a href="om.html">Om os</a>
     <a href="kontakt.html">Kontakt</a>
-    <!-- sprog:top --><a class="sprog" href="../privacy.html" hreflang="en" lang="en">English</a><!-- /sprog:top -->
+    <div class="nav-spr"><!-- sprog:menu --><div class="sprogr" role="group" aria-label="Sprog"><ul role="list"><li><a href="../privacy.html" hreflang="en" lang="en"><i class="flag en"></i><span>English</span></a></li><li><b aria-current="true"><i class="flag da"></i><span>Dansk</span></b></li></ul></div><!-- /sprog:menu --></div>
+    <div class="acts nav-kon kun-tlf"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse">Bestil en besigtigelse</a><a class="nb go" href="tel:+4520277063"><span class="ln">Døgntelefon:&nbsp;</span>+45 20 27 70 63</a></div>
   </nav>
-  <a class="tel" href="tel:+4520277063" aria-label="Ring +45 20 27 70 63, døgnvagt"><span class="l"><small>Døgnvagt</small>+45 20 27 70 63</span><span class="s">Døgnvagt</span></a>
+  <div class="hj"><a class="brev" href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse" aria-label="Bestil en besigtigelse på mail"></a><a class="ring" href="tel:+4520277063"><span class="l">Akut? Ring 24/7</span><span class="s">Ring 24/7</span><b>+45 20 27 70 63</b></a><!-- sprog:top --><details class="sprogv"><summary aria-label="Sprog: Dansk"><i class="flag da"></i><span>Dansk</span></summary><ul role="list"><li><a href="../privacy.html" hreflang="en" lang="en"><i class="flag en"></i><span>English</span></a></li><li><b aria-current="true"><i class="flag da"></i><span>Dansk</span></b></li></ul></details><!-- /sprog:top --></div>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
@@ -67,6 +84,7 @@
         <div><dt>Cookies</dt><dd>Ingen. Derfor bliver du ikke bedt om samtykke.</dd></div>
         <div><dt>Statistik og annoncer</dt><dd>Vi bruger ingen besøgsstatistik, ingen annoncer og ingen moduler fra sociale medier.</dd></div>
         <div><dt>Skrifter og film</dt><dd>Hentes fra vores egen hjemmeside. Intet hentes fra Google Fonts eller fra videotjenester.</dd></div>
+        <div><dt>Baggrundsfilm</dt><dd>Baggrundsfilmen på hjemmesiden er licenseret fra Adobe Stock.</dd></div>
         <div><dt>Serverlog</dt><dd>Vores webhotel registrerer IP-adresse og tidspunkt for hvert besøg i sin serverlog af hensyn til drift og sikkerhed.</dd></div>
         <div><dt>Link til kort</dt><dd>Linket “Vis på kort” åbner Google Maps, som har sine egne vilkår for privatliv.</dd></div>
       </dl>
@@ -94,53 +112,38 @@
 
 <footer class="foot dark">
   <div class="wrap">
-    <div class="f-top">
+    <div class="f-tre">
       <div class="f-om">
-        <img src="../assets/logo/logo-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="550" height="86" loading="lazy">
-        <p>Uafhængige surveyors med kontor i Svendborg og opgaver i hele verden. Besigtigelse til søs og på land for forsikringsselskaber og ejere.</p>
+        <img class="gl" src="../assets/logo/nordic-marine-consult-paa-hvid.svg?v=1" alt="Nordic Marine Consult" width="232" height="201" loading="lazy">
+        <p class="f-slogan">Independent surveyors, a strong link since 2001</p>
       </div>
-      <div class="kol">
-        <h2>Kontakt</h2>
+      <div class="f-kon">
+        <p class="f-mail"><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></p>
+        <dl>
+          <div><dt>Døgntelefon</dt><dd><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></dd></div>
+          <div><dt>Kontor</dt><dd><a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></dd></div>
+        </dl>
+        <address>Jessens Mole 1, 5700 Svendborg</address>
+      </div>
+      <nav class="f-led" aria-label="Sidefod">
         <ul role="list">
-          <li class="nr"><span>Døgnvagt</span> <a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></li>
-          <li class="nr"><span>Kontor</span> <a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></li>
-          <li><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></li>
-          <li><a href="mailto:info@nordic-marine.dk?subject=Bestilling%20af%20besigtigelse&amp;body=Skib%2C%20last%20eller%20anl%C3%A6g%3A%20%0D%0APosition%2C%20havn%20eller%20v%C3%A6rft%3A%20%0D%0ASkadens%20dato%20og%20art%3A%20%0D%0AKontaktperson%20om%20bord%20eller%20p%C3%A5%20v%C3%A6rftet%3A%20%0D%0AJeres%20skadenummer%3A%20%0D%0ADit%20navn%20og%20telefonnummer%3A%20">Bestil en besigtigelse</a></li>
+          <li><a href="ydelser.html">Ydelser</a></li>
+          <li><a href="sager.html">Sager</a></li>
+          <li><a href="om.html">Om os</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>Kontor</h2>
-        <address>Nordic Marine Consult A/S<br>Jessens Mole 1<br>5700 Svendborg<br>Danmark</address>
-        <ul role="list">
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jessens+Mole+1%2C+5700+Svendborg" rel="noopener">Vis på kort</a></li>
-        </ul>
-      </div>
-      <div class="kol">
-        <h2>Ydelser</h2>
         <ul role="list">
           <li><a href="forsikring.html">For forsikring</a></li>
-          <li><a href="skibe-og-last.html">Skibe og last</a></li>
-          <li><a href="fiskeri-og-mindre-fartoejer.html">Fiskeri og mindre fartøjer</a></li>
-          <li><a href="offshore.html">Offshore</a></li>
-          <li><a href="vind-og-energi.html">Vind og energi</a></li>
+          <li><a href="advokater.html">For advokater</a></li>
+          <li><a href="ejere.html">For ejere</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>Firmaet</h2>
-        <ul role="list">
-          <li><a href="om.html">Om os</a></li>
-          <li><a href="sager.html">Sager</a></li>
-          <li><a href="kontakt.html">Kontakt</a></li>
-          <li><a href="privatliv.html">Privatliv og cookies</a></li>
-          <!-- sprog:fod --><li><a href="../privacy.html" hreflang="en" lang="en">English</a></li><!-- /sprog:fod -->
-        </ul>
-      </div>
+      </nav>
     </div>
-    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>Hjemmesiden sætter ingen cookies. <a href="privatliv.html">Læs mere</a></li><li>Baggrundsfilm: Adobe Stock</li></ul>
+    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>Hjemmesiden sætter ingen cookies. <a href="privatliv.html">Privatliv og cookies</a></li><!-- sprog:fod --><li><a href="../privacy.html" hreflang="en" lang="en">English</a></li><!-- /sprog:fod --></ul>
   </div>
 </footer>
 
-<script src="../assets/film/film.js?v=2"></script>
-<script src="../assets/site.js?v=13"></script>
+<script src="../assets/film/film.js?v=632f4200"></script>
+<script src="../assets/site.js?v=49"></script>
 </body>
 </html>

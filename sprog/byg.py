@@ -14,35 +14,53 @@ from urllib.parse import quote, unquote
 ROD = pathlib.Path(__file__).resolve().parent.parent
 SITE = 'https://nordic-marine.dk/'
 
-# Side -> adresse på hvert sprog. En ny side skal ind her. machinery-damage.html er kun en kladde og er ikke med.
+# Side -> adresse på hvert sprog. En ny side skal ind her.
 SIDER = {
     'index.html':                   {'da': 'index.html'},
     'insurers.html':                {'da': 'forsikring.html'},
+    'lawyers.html':                 {'da': 'advokater.html'},
+    'owners.html':                  {'da': 'ejere.html'},
     'services.html':                {'da': 'ydelser.html'},
     'ships-and-cargo.html':         {'da': 'skibe-og-last.html'},
-    'fishing-and-small-craft.html': {'da': 'fiskeri-og-mindre-fartoejer.html'},
+    'fishing-vessels.html':         {'da': 'fiskefartoejer.html'},
+    'yachts-and-small-craft.html':  {'da': 'lystbaade-og-mindre-fartoejer.html'},
     'offshore.html':                {'da': 'offshore.html'},
-    'wind-and-power.html':          {'da': 'vind-og-energi.html'},
+    'cranes.html':                  {'da': 'kraner.html'},
+    'combined-heat-and-power.html': {'da': 'kraftvarmevaerker.html'},
+    'wind-turbines.html':           {'da': 'vindmoeller.html'},
+    'fish-farms.html':              {'da': 'havbrug-og-dambrug.html'},
+    'construction-and-industrial-machinery.html': {'da': 'entreprenoer-og-industrimaskiner.html'},
+    'hull-and-machinery-damage.html': {'da': 'kasko-og-maskinskader.html'},
+    'cargo-damage.html':            {'da': 'lastskader.html'},
+    'repair-invoice-review.html':   {'da': 'regningsgennemgang.html'},
     'cases.html':                   {'da': 'sager.html'},
     'about.html':                   {'da': 'om.html'},
     'contact.html':                 {'da': 'kontakt.html'},
     'privacy.html':                 {'da': 'privatliv.html'},
 }
+# Gamle adresser, der sender videre: gammel engelsk adresse -> (den nye side, den gamle adresse på hvert sprog)
+VIDERE = {
+    'fishing-and-small-craft.html': ('fishing-vessels.html', {'da': 'fiskeri-og-mindre-fartoejer.html'}),
+    'wind-and-power.html':          ('wind-turbines.html', {'da': 'vind-og-energi.html'}),
+}
+FLYTTET = {'en': 'This page has moved.', 'da': 'Siden er flyttet.'}
 # Kode -> sprogets eget navn. Et nyt sprog skal ind her, i SIDER, i sprog/<kode>.txt og i TEKST øverst i assets/site.js.
 SPROG = {'en': 'English', 'da': 'Dansk'}
+# Ordet foran sproget for skærmlæsere. Et nyt sprog skal også have et flag i assets/site.css (.flag.<kode>)
+SPROGORD = {'en': 'Language', 'da': 'Sprog'}
 LOCALE = {'en': 'en_GB', 'da': 'da_DK'}
 # Links ud af huset, der har en udgave på sproget
 LINKS = {'da': {'https://www.datatilsynet.dk/english': 'https://www.datatilsynet.dk/'}}
 ANDRE = [k for k in SPROG if k != 'en']
 
 INLINE = {'a', 'b', 'strong', 'em', 'small', 'br', 'span', 'i'}
-TOMME = {'meta', 'link', 'img', 'br', 'source', 'input', 'hr', 'path', 'circle'}
+TOMME = {'meta', 'link', 'img', 'br', 'source', 'input', 'hr', 'path', 'circle', 'ellipse', 'rect'}
 ATTR = re.compile(r'(\b(?:alt|aria-label|data-l)=")([^"]*)(")')
 TAG = re.compile(r'<!--.*?-->|<[^>]+>', re.S)
 LD_FELTER = {'name', 'description', 'jobTitle', 'serviceType', 'contactType', 'knowsAbout'}
 # Navne, numre og adresser, der er ens på alle sprog
-ENS = re.compile(r'^(?:[\W\d]*|\+45[\d ]+|info@nordic-marine\.dk|Nordic Marine(?: Consult A/S)?|CVR \d+|© Nordic Marine Consult A/S'
-                 r'|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
+ENS = re.compile(r'^(?:[\W\d]*|\+45[\d ]+|[a-z]+@nordic-marine\.dk|Nordic Marine(?: Consult A/S)?|CVR \d+|© Nordic Marine Consult A/S'
+                 r'|[A-D]|LPP|T|Søren Meyer|Johnny L\. Pedersen|Christian S\. Meyer|Sanna Meyer|datatilsynet\.dk|TV 2 Fyn|Maritime Danmark)$')
 
 
 def navn(tag):
@@ -204,9 +222,25 @@ def vaelger(s, side, kode):
     head += f'\n<meta property="og:locale" content="{LOCALE[kode]}">'
     head += ''.join(f'\n<meta property="og:locale:alternate" content="{LOCALE[k]}">' for k in SPROG if k != kode) + '\n'
     s = felt(s, 'head', head)
-    a = ''.join(f'<a class="sprog" href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a>' for k, h in links)
+    adr = dict(links)
+
+    def punkt(k):
+        ind = f'<i class="flag {k}"></i><span>{SPROG[k]}</span>'
+        return f'<li><b aria-current="true">{ind}</b></li>' if k == kode else f'<li><a href="{adr[k]}" hreflang="{k}" lang="{k}">{ind}</a></li>'
+    liste = '<ul role="list">' + ''.join(punkt(k) for k in SPROG) + '</ul>'
+    a = f'<details class="sprogv"><summary aria-label="{SPROGORD[kode]}: {SPROG[kode]}"><i class="flag {kode}"></i><span>{SPROG[kode]}</span></summary>{liste}</details>'
+    # Telefonens menu viser sprogene i en række uden liste
+    s = felt(s, 'menu', f'<div class="sprogr" role="group" aria-label="{SPROGORD[kode]}">{liste}</div>')
     s = felt(s, 'top', a)
     return felt(s, 'fod', ''.join(f'<li><a href="{h}" hreflang="{k}" lang="{k}">{SPROG[k]}</a></li>' for k, h in links))
+
+
+def videre(ny, kode):
+    """En lille side på en gammel adresse, der sender videre til den nye"""
+    return (f'<!doctype html>\n<!-- Lavet af sprog/byg.py: gammel adresse, der sender videre. Ret i VIDERE i sprog/byg.py -->\n'
+            f'<html lang="{kode}">\n<head>\n<meta charset="utf-8">\n<title>Nordic Marine</title>\n<meta name="robots" content="noindex">\n'
+            f'<link rel="canonical" href="{adresse(ny, kode)}">\n<meta http-equiv="refresh" content="0; url={fil(ny, kode).split("/")[-1]}">\n</head>\n'
+            f'<body>\n<p><a href="{fil(ny, kode).split("/")[-1]}">{FLYTTET[kode]}</a></p>\n</body>\n</html>\n')
 
 
 def oversaet_ld(o, t, side, kode, noegle=''):
@@ -228,7 +262,7 @@ def oversaet_ld(o, t, side, kode, noegle=''):
 
 def byg(side, kode, t):
     s = uden_kladde((ROD / side).read_text('utf-8'))
-    for f in ('head', 'top', 'fod'):
+    for f in ('head', 'top', 'menu', 'fod'):
         s = felt(s, f, '')
     s = s.replace('<html lang="en">', f'<html lang="{kode}">', 1)
     s = re.sub(r'<!doctype html>\n', f'<!doctype html>\n<!-- Lavet af sprog/byg.py ud fra {side}. Ret ikke her, men i sprog/{kode}.txt -->\n', s, count=1)
@@ -273,7 +307,8 @@ def byg(side, kode, t):
         tag = ATTR.sub(lambda a: a.group(1) + html.escape(t(a.group(2), side)) + a.group(3) if a.group(2) else a.group(0), tag)
         tag = re.sub(r'(href=")(mailto:[^"]*)', lambda a: a.group(1) + oversaet_mail(a.group(2), t, side), tag)
         tag = re.sub(r'(href=")([\w-]+\.html)', lambda a: a.group(1) + (SIDER[a.group(2)][kode] if a.group(2) in SIDER else '../' + a.group(2)), tag)
-        tag = re.sub(r'((?:href|src|srcset)=")(assets/)', r'\1../\2', tag)
+        tag = re.sub(r'((?:href|src)=")(assets/)', r'\1../\2', tag)
+        tag = re.sub(r'(srcset=")([^"]*)', lambda a: a.group(1) + re.sub(r'(^|,\s*)(assets/)', r'\1../\2', a.group(2)), tag)
         for fra, til in LINKS.get(kode, {}).items():
             tag = tag.replace(f'"{fra}"', f'"{til}"')
         if navn(tag) in INLINE:
@@ -292,7 +327,7 @@ def main():
     tjek, filer, fejl = '--tjek' in sys.argv, {}, False
     for side in SIDER:
         s = (ROD / side).read_text('utf-8')
-        for f in ('head', 'top', 'fod'):
+        for f in ('head', 'top', 'menu', 'fod'):
             if f'<!-- sprog:{f} -->' not in s:
                 sys.exit(f'{side}: pladsen <!-- sprog:{f} --><!-- /sprog:{f} --> mangler')
         filer[side] = vaelger(s, side, 'en')
@@ -317,6 +352,10 @@ def main():
                 f'<xhtml:link rel="alternate" hreflang="{k}" href="{adresse(side, k)}"/>' for k in SPROG) + \
                 f'<xhtml:link rel="alternate" hreflang="x-default" href="{adresse(side, "en")}"/></url>\n'
     filer['sitemap.xml'] = kort + '</urlset>\n'
+    for gl, (ny, andre) in VIDERE.items():
+        filer[gl] = videre(ny, 'en')
+        for kode in ANDRE:
+            filer[f'{kode}/{andre[kode]}'] = videre(ny, kode)
     if fejl:
         sys.exit('\nIntet er skrevet, før de manglende sætninger er oversat.')
     aendret = [f for f, s in filer.items() if not (ROD / f).exists() or (ROD / f).read_text('utf-8') != s]

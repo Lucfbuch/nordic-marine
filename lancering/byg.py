@@ -40,7 +40,7 @@ def side_404(test):
     s = s.replace('da/privatliv.html', 'da/')
     if NOINDEX not in s:
         s = s.replace('<title>', NOINDEX + '<title>', 1)
-    return re.sub(r'((?:href|src|srcset)=")(?![a-z]+:|/|#)(?:\./)?', r'\1/', s)
+    return re.sub(r'((?:href|src|srcset)="|(?<=w), )(?=(?:\./|da/|assets/|[\w-]+\.html))(?:\./)?', r'\1/', s)
 
 
 def kontrol(ud, test):
@@ -60,7 +60,9 @@ def kontrol(ud, test):
         if ('noindex' in s) != (test or f == '404.html'):
             fejl.append(f'{f}: noindex er forkert')
         her = SITE + f
-        for m in re.findall(r'\b(?:href|src|srcset|content)="([^"]+)"', s):
+        links = re.findall(r'\b(?:href|src|content)="([^"]+)"', s)
+        links += [d.split()[0] for m in re.findall(r'srcset="([^"]+)"', s) for d in m.split(',')]
+        for m in links:
             u = urljoin(her, m)
             if u.startswith(SITE) and re.match(r'https?:|[./\w-]+(\.\w+|/)(\?|#|$)', m) and not paa_disk(u):
                 fejl.append(f'{f}: {m} findes ikke')
@@ -75,6 +77,11 @@ def kontrol(ud, test):
             for k in SPROG:
                 if f'hreflang="{k}" href="{adresse(side, k)}"' not in s:
                     fejl.append(f'{f}: hreflang {k} er forkert')
+        for film in set(re.findall(r'data-film="([^"]+)"', s)):
+            fejl += [f'{f}: filmen {film}-{d}.bin mangler' for d in ('l1', 'l2', 'm1', 'm2') if f'assets/film/{film}-{d}.bin' not in findes]
+    for m in re.findall(r'^RewriteRule \S+ (/\S*) \[R=301', (ud / '.htaccess').read_text('utf-8'), re.M):
+        if not paa_disk(m):
+            fejl.append(f'.htaccess: sender videre til {m}, som ikke findes i pakken')
     kort = set(re.findall(r'<loc>([^<]+)', (ud / 'sitemap.xml').read_text('utf-8')))
     if kort != {adresse(s, k) for s in SIDER for k in SPROG}:
         fejl.append('sitemap.xml passer ikke med siderne')
@@ -106,7 +113,7 @@ def main():
             til.write_text(ret_side((ROD / fil(side, kode)).read_text('utf-8'), test), 'utf-8')
     (ud / '404.html').write_text(side_404(test), 'utf-8')
     shutil.copytree(ROD / 'assets', ud / 'assets')
-    for f in ('robots.txt', 'sitemap.xml'):
+    for f in ('robots.txt', 'sitemap.xml', 'favicon.ico'):
         shutil.copy(ROD / f, ud / f)
     regler = (ROD / 'lancering/htaccess').read_text('utf-8')
     if test:
@@ -124,8 +131,6 @@ def main():
     print(f'Færdig: {ud}.zip')
     if pladser:
         print(f'{pladser} tomme pladser til firmaets indhold er taget ud af pakken (søg efter data-draft).')
-    if 'VALG:' in (ROD / 'assets/site.js').read_text('utf-8'):
-        print('Husk: site.js har stadig valgmulighederne ?top= og ?start= fra udkastet.')
 
 
 if __name__ == '__main__':

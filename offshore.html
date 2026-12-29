@@ -3,14 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script data-src="assets/film/offshore-vessels">(function(s){var c=navigator.connection||{},k=matchMedia('(max-width: 760px)').matches||4>c.downlink?'m':'l',u=s.getAttribute('data-src');window.FILM0={k:k,n:u.split('/').pop(),t:performance.now(),r:fetch(u+'-'+k+'1.bin?v=dfc60609')};window.FILM0.r.catch(function(){})})(document.currentScript)</script>
 <title>Offshore vessel damage surveys | Nordic Marine</title>
-<meta name="description" content="Damage surveys, scope of work for dry-docking and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.">
+<meta name="description" content="Damage surveys, docking surveys and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.">
 <meta name="robots" content="noindex">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="icon" href="assets/logo/favicon.svg?v=4" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/caslon-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=24">
+<link rel="icon" href="assets/logo/favicon.ico?v=7" sizes="32x32">
+<link rel="icon" href="assets/logo/ikon.svg?v=7" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logo/ikon-180.png?v=7">
+<link rel="preload" href="assets/fonts/overskrift.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=93">
+<link rel="stylesheet" href="assets/telefon.css?v=10" media="(max-width:679px)">
 <link rel="canonical" href="https://nordic-marine.dk/offshore.html">
 <!-- sprog:head -->
 <link rel="alternate" hreflang="en" href="https://nordic-marine.dk/offshore.html">
@@ -22,12 +26,12 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Nordic Marine">
 <meta property="og:title" content="Offshore vessel damage surveys | Nordic Marine">
-<meta property="og:description" content="Damage surveys, scope of work for dry-docking and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.">
+<meta property="og:description" content="Damage surveys, docking surveys and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.">
 <meta property="og:image" content="https://nordic-marine.dk/assets/photo/ship-in-dock.jpg">
 <meta property="og:image:alt" content="Stern of a large ship in dock, seen from the dock side">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordic Marine","item":"https://nordic-marine.dk/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://nordic-marine.dk/services.html"},{"@type":"ListItem","position":3,"name":"Offshore","item":"https://nordic-marine.dk/offshore.html"}]},{"@type":"Service","name":"Offshore vessel damage surveys and repair supervision","serviceType":"Marine survey","url":"https://nordic-marine.dk/offshore.html","description":"Damage surveys, scope of work for dry-docking and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.","provider":{"@type":"ProfessionalService","@id":"https://nordic-marine.dk/#firm","name":"Nordic Marine Consult A/S","url":"https://nordic-marine.dk/"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Offshore","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Damage surveys"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repair and conversion"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Dry-docking"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Liability and property damage"}}]}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Nordic Marine","item":"https://nordic-marine.dk/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://nordic-marine.dk/services.html"},{"@type":"ListItem","position":3,"name":"Offshore","item":"https://nordic-marine.dk/offshore.html"}]},{"@type":"Service","name":"Offshore vessel damage surveys and repair supervision","serviceType":"Marine survey","url":"https://nordic-marine.dk/offshore.html","description":"Damage surveys, docking surveys and on-site repair supervision for offshore vessels and their machinery, for insurers and owners.","provider":{"@type":"ProfessionalService","@id":"https://nordic-marine.dk/#firm","name":"Nordic Marine Consult A/S","url":"https://nordic-marine.dk/"},"hasOfferCatalog":{"@type":"OfferCatalog","name":"Offshore","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Damage surveys"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Repair and conversion"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Dry-docking"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Liability and property damage"}}]}}]}
 </script>
 </head>
 <body>
@@ -35,16 +39,30 @@
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top">
-  <a class="logo" href="index.html" aria-label="Nordic Marine, front page"><picture class="lys"><source media="(min-width:1240px)" srcset="assets/logo/logo-farve.svg?v=4" width="550" height="86"><img src="assets/logo/logo-kort-farve.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture><picture class="moerk"><source media="(min-width:1240px)" srcset="assets/logo/logo-negativ.svg?v=4" width="550" height="86"><img loading="lazy" src="assets/logo/logo-kort-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="533" height="69"></picture></a>
+  <a class="logo gl" href="index.html" aria-label="Nordic Marine, front page"><img src="assets/logo/nordic-marine-consult-linje-negativ.svg?v=1" alt="Nordic Marine Consult" width="365" height="85"><span class="sidenavn" aria-hidden="true">Offshore</span></a>
   <nav id="nav" aria-label="Main">
-    <a href="insurers.html">For insurers</a>
-    <a href="services.html" aria-current="page">Services</a>
+    <div class="und smal">
+      <button class="und-k tekst" type="button" aria-expanded="false" aria-controls="und-h"><b>Who we work for</b></button>
+      <div class="und-p" id="und-h">
+        <div><ul role="list"><li><a href="insurers.html">Insurers</a></li><li><a href="lawyers.html">Lawyers</a></li><li><a href="owners.html">Owners</a></li></ul></div>
+      </div>
+    </div>
+    <div class="und">
+      <a href="services.html" aria-current="true">Services</a><button class="und-k" type="button" aria-expanded="false" aria-controls="und-s"><span>Show the pages under Services</span></button>
+      <div class="und-p" id="und-s">
+        <div><p>At sea</p><ul role="list"><li><a href="ships-and-cargo.html">Ships</a></li><li><a href="fishing-vessels.html">Fishing vessels</a></li><li><a href="yachts-and-small-craft.html">Yachts and small craft</a></li><li><a href="offshore.html" aria-current="page">Offshore vessels</a></li><li><a href="cargo-damage.html">Project cargo</a></li></ul></div>
+        <div><p>On land</p><ul role="list"><li><a href="combined-heat-and-power.html">Combined heat and power plants</a></li><li><a href="cranes.html">Cranes</a></li><li><a href="wind-turbines.html">Wind turbines</a></li><li><a href="fish-farms.html">Fish farms</a></li><li><a href="construction-and-industrial-machinery.html">Construction and industrial machinery</a></li></ul></div>
+        <div><p>What we do</p><ul role="list"><li><a href="hull-and-machinery-damage.html">Hull and machinery damage</a></li><li><a href="repair-invoice-review.html">Repair invoice review</a></li><li><a href="services.html">All services</a></li></ul></div>
+        <p class="und-alt">Something else? We survey almost any engine or machine. <a href="contact.html">Call or write</a></p>
+      </div>
+    </div>
     <a href="cases.html">Cases</a>
     <a href="about.html">About</a>
     <a href="contact.html">Contact</a>
-    <!-- sprog:top --><a class="sprog" href="da/offshore.html" hreflang="da" lang="da">Dansk</a><!-- /sprog:top -->
+    <div class="nav-spr"><!-- sprog:menu --><div class="sprogr" role="group" aria-label="Language"><ul role="list"><li><b aria-current="true"><i class="flag en"></i><span>English</span></b></li><li><a href="da/offshore.html" hreflang="da" lang="da"><i class="flag da"></i><span>Dansk</span></a></li></ul></div><!-- /sprog:menu --></div>
+    <div class="acts nav-kon kun-tlf"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction">Send an instruction</a><a class="nb go" href="tel:+4520277063"><span class="ln">24-hour line:&nbsp;</span>+45 20 27 70 63</a></div>
   </nav>
-  <a class="tel" href="tel:+4520277063" aria-label="Call +45 20 27 70 63, answered 24 hours"><span class="l"><small>24-hour line</small>+45 20 27 70 63</span><span class="s">Call 24h</span></a>
+  <div class="hj"><a class="brev" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction" aria-label="Send an instruction by email"></a><a class="ring" href="tel:+4520277063"><span class="l">Urgent? Call 24/7</span><span class="s">Call 24/7</span><b>+45 20 27 70 63</b></a><!-- sprog:top --><details class="sprogv"><summary aria-label="Language: English"><i class="flag en"></i><span>English</span></summary><ul role="list"><li><b aria-current="true"><i class="flag en"></i><span>English</span></b></li><li><a href="da/offshore.html" hreflang="da" lang="da"><i class="flag da"></i><span>Dansk</span></a></li></ul></details><!-- /sprog:top --></div>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
 </header>
 
@@ -53,65 +71,57 @@
   <div class="wrap">
     <h1>Offshore damage surveys</h1>
     <p>Surveys for insurers and owners of vessels and machinery working offshore.</p>
-    <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction%3A%20offshore&amp;body=Vessel%20or%20installation%3A%20%0D%0APosition%20or%20port%3A%20%0D%0ADate%20and%20nature%20of%20the%20damage%3A%20%0D%0AContact%20on%20board%20or%20on%20site%3A%20%0D%0AYour%20claim%20reference%3A%20%0D%0AYour%20name%20and%20phone%20number%3A%20">Send an instruction</a><a class="nb go" href="tel:+4520277063">24-hour line: +45 20 27 70 63</a><a class="go" href="#scope">What we survey</a></div>
+    <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction%3A%20offshore">Send an instruction</a><a class="nb go" href="tel:+4520277063"><span class="ln">24-hour line:&nbsp;</span>+45 20 27 70 63</a><a class="go" href="#scope">What we survey</a></div>
   </div>
 </section>
-<div class="bred film" style="--shut:18% 100%">
-  <img data-still="offshore-field" alt="" width="1600" height="900">
-  <video data-film="offshore-field" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+<div class="bred film" style="--shut:50% 90%">
+  <img data-still="offshore-vessels" alt="" width="1600" height="900">
+  <video data-film="offshore-vessels" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
   <button class="pause" type="button"><i aria-hidden="true"></i><span>Pause film</span></button>
 </div>
 
-<section class="luft" id="scope" aria-labelledby="h-scope">
+<section class="tegn" id="tegn-offshore" aria-labelledby="h-offshore">
+  <div class="wrap">
+    <h2 id="h-offshore">Vessel and installation</h2>
+    <div class="rul"><svg class="skib" viewBox="40 62 1352 480" aria-hidden="true" focusable="false"><defs><pattern id="skr-offshore" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V9" class="t"/></pattern></defs><g class="grund"><path class="t p" d="M1226.2 372V350.9H1237.8V372"/><path class="t p" d="M1227 350.9L1228.9 198.7H1235.1L1237 350.9Z"/><path class="t" d="M1221.5 350.9H1242.5"/><path class="t p" d="M1226.2 192.8h11.7v11.7h-11.7z"/><path class="t p" d="M1229.7 194.7C1229.7 193.6 1229.7 190.5 1229.7 188C1229.7 185.6 1229.7 182.9 1229.7 180.1C1229.6 177.2 1229.6 174.3 1229.7 170.8C1229.7 167.2 1229.7 164.1 1229.8 158.8C1229.9 153.5 1230 146.6 1230.1 138.9C1230.3 131.1 1230.5 121.2 1230.6 112.3C1230.8 103.5 1230.9 92.8 1231.1 85.7C1231.3 78.7 1231.4 73.1 1231.6 69.8C1231.7 66.5 1231.9 66.5 1232 65.8L1232 65.8C1232.1 66.5 1232.3 66.5 1232.6 69.8C1232.8 73.1 1233.1 78.7 1233.5 85.7C1233.8 92.8 1234.1 103.5 1234.4 112.3C1234.8 121.2 1235.2 131.1 1235.6 138.9C1235.9 146.6 1236.4 153.5 1236.6 158.8C1236.8 164.1 1236.9 167.2 1236.7 170.8C1236.5 174.3 1235.9 177.2 1235.6 180.1C1235.2 182.9 1234.6 185.6 1234.4 188C1234.2 190.5 1234.3 193.6 1234.3 194.7Z"/><path class="t p" d="M1229.7 202.6C1228.7 203.2 1226 204.7 1223.9 205.9C1221.8 207.2 1219.6 208.5 1217.1 210C1214.6 211.4 1212.1 212.9 1209 214.6C1205.9 216.4 1203.2 217.9 1198.6 220.5C1193.9 223.1 1187.9 226.4 1181.2 230.2C1174.4 233.9 1165.7 238.7 1157.9 243C1150.2 247.3 1140.9 252.5 1134.7 255.9C1128.4 259.3 1123.6 261.9 1120.6 263.4C1117.7 265 1117.6 264.8 1117 265.1L1117 265.1C1117.5 264.7 1117.4 264.5 1120.1 262.6C1122.9 260.7 1127.5 257.7 1133.5 253.9C1139.5 250 1148.5 244.5 1156 239.7C1163.5 235 1171.9 229.7 1178.4 225.5C1185 221.3 1190.7 217.4 1195.2 214.6C1199.7 211.8 1202.3 210.2 1205.5 208.5C1208.6 206.9 1211.4 206 1214.1 204.9C1216.8 203.8 1219.4 202.9 1221.6 201.9C1223.8 200.8 1226.4 199.2 1227.4 198.7Z"/><path class="t p" d="M1236.6 198.7C1237.5 199.2 1240.2 200.8 1242.3 202C1244.5 203.2 1246.8 204.5 1249.3 205.9C1251.8 207.4 1254.3 208.8 1257.3 210.6C1260.4 212.4 1263 214 1267.6 216.7C1272.2 219.4 1278.1 222.9 1284.7 226.9C1291.3 230.9 1299.9 236.1 1307.5 240.6C1315.1 245.2 1324.2 250.7 1330.2 254.3C1336.3 258 1341 260.9 1343.8 262.7C1346.6 264.5 1346.5 264.7 1347 265.1L1347 265.1C1346.4 264.8 1346.3 265 1343.3 263.6C1340.3 262.1 1335.3 259.7 1329.1 256.4C1322.8 253.1 1313.4 248.1 1305.6 243.9C1297.7 239.8 1288.9 235.2 1282 231.6C1275.1 228.1 1268.9 225.1 1264.2 222.6C1259.5 220.1 1256.8 218.6 1253.8 216.7C1250.8 214.8 1248.6 212.8 1246.3 211C1244 209.3 1242 207.5 1240 206.1C1238 204.7 1235.3 203.2 1234.3 202.6Z"/><circle class="t p" cx="1232" cy="198.7" r="3.7"/><path class="t p" d="M118.6 372V359.6H125.4V372"/><path class="t p" d="M119.1 359.6L120.2 270.4H123.8L124.9 359.6Z"/><path class="t" d="M115.8 359.6H128.2"/><path class="t p" d="M118.6 266.9h6.8v6.8h-6.8z"/><path class="t p" d="M121.7 267.7C121.9 267.1 122.7 265.4 123.2 264.1C123.8 262.8 124.3 261.3 125 259.8C125.6 258.2 126.3 256.7 127.1 254.8C128 252.8 128.7 251.2 130 248.3C131.2 245.5 132.8 241.8 134.7 237.7C136.5 233.5 138.9 228.2 141 223.4C143.2 218.7 145.7 213 147.4 209.2C149.1 205.4 150.5 202.5 151.3 200.7C152.1 198.9 152.2 199 152.4 198.6L152.4 198.6C152.3 199 152.5 199.1 151.8 200.9C151.2 202.8 150.1 205.8 148.7 209.7C147.2 213.6 144.9 219.4 143.1 224.3C141.3 229.2 139.2 234.6 137.6 238.9C136 243.2 134.7 247 133.6 249.9C132.5 252.8 131.8 254.5 130.9 256.4C130 258.2 129 259.7 128.2 261.1C127.3 262.6 126.4 263.9 125.7 265.2C125.1 266.4 124.4 268.1 124.1 268.7Z"/><path class="t p" d="M119.8 272C119.2 272 117.4 272.2 116 272.4C114.6 272.6 113 272.8 111.3 273C109.7 273.3 108 273.5 105.9 273.7C103.9 273.9 102.1 274.1 99 274.5C95.9 274.8 91.9 275.2 87.3 275.7C82.8 276.2 77 276.8 71.8 277.3C66.7 277.9 60.5 278.5 56.3 278.9C52.2 279.4 49 279.6 47 279.8C45.1 279.9 45.1 279.8 44.7 279.8L44.7 279.8C45.1 279.7 45 279.6 47 279.2C48.9 278.9 52.1 278.3 56.2 277.6C60.3 276.9 66.4 275.9 71.6 275.1C76.7 274.3 82.5 273.3 87 272.5C91.4 271.8 95.4 271 98.5 270.5C101.6 270 103.4 269.8 105.4 269.6C107.5 269.5 109.2 269.6 110.9 269.6C112.6 269.6 114.2 269.7 115.6 269.7C117.1 269.6 118.9 269.4 119.5 269.3Z"/><path class="t p" d="M124.5 271.4C124.9 271.9 125.9 273.4 126.8 274.5C127.7 275.7 128.6 276.9 129.7 278.2C130.7 279.6 131.7 280.9 132.9 282.6C134.2 284.3 135.3 285.7 137.1 288.2C138.9 290.8 141.3 294 144 297.7C146.6 301.4 150.1 306.1 153.1 310.3C156.2 314.5 159.8 319.5 162.3 322.9C164.7 326.3 166.6 328.9 167.7 330.6C168.8 332.2 168.7 332.2 168.9 332.6L168.9 332.6C168.6 332.3 168.5 332.4 167.2 330.9C165.9 329.4 163.8 327 161.2 323.7C158.5 320.5 154.6 315.7 151.3 311.6C148 307.6 144.3 303.1 141.4 299.6C138.5 296.1 135.9 293.1 133.9 290.6C131.9 288.2 130.8 286.8 129.6 285.1C128.5 283.4 127.7 281.8 126.9 280.3C126.1 278.8 125.4 277.4 124.6 276.2C123.9 275 122.7 273.5 122.3 273Z"/><circle class="t p" cx="122" cy="270.4" r="2.2"/><path class="v" d="M721.7 372H1392"/><path class="t" d="M40 496H1392"/><path class="t p" d="M566 496L582 491H1222L1238 496Z"/><path class="o" d="M826 427.0V440M962 427.0V440"/><path class="t" d="M814 440L885 440L891 432L897 448L903 440L974 440"/><path class="t" d="M814 451L885 451L891 443L897 459L903 451L974 451"/><path class="o" d="M826 451V496M962 451V496"/><path class="s" d="M826 496V510M962 496V510"/><path class="t p" d="M638.4 487.3L636 483.7L627.7 483.1L622.7 486.9L625.8 490.5L633.9 491.5Z"/><path class="t p" d="M655.8 486.8L653.4 483.7L644.6 483L639.6 487.6L643.8 491.1L650.1 491Z"/><path class="t p" d="M672.8 486.7L668.4 483.2L659.2 483.6L656.1 487.2L661.1 491.5L667.4 491.4Z"/><path class="t p" d="M689.8 487.6L685.4 482.9L676.4 483.4L673 487.2L678.1 491.2L685.8 490.9Z"/><path class="t p" d="M707.7 486.7L703.2 483.2L695.8 483L690.9 486.2L693.5 490.4L703.4 490.5Z"/><path class="t p" d="M724.5 486.9L718.4 482.9L711.5 482.6L707.7 486.4L710.5 490.7L718.7 491Z"/><path class="t p" d="M741 487.3L736.1 482.8L728.2 483L723.6 487.6L728.1 490.5L736.7 490.4Z"/><path class="t p" d="M757.3 487.5L754.5 483.8L746.6 483.2L741 487.7L744.7 490.5L752.7 491.6Z"/><path class="t p" d="M774.9 487.1L771.7 483.7L761.6 483.8L758.2 487.8L762.8 491L772.4 490.5Z"/><path class="t p" d="M791.7 487.4L786.9 482.6L780 482.7L774.7 488L780.2 490.9L787.6 490.5Z"/><path class="t p" d="M808.4 487.8L804.4 483L794.6 483.3L792.5 486.8L795.7 490.7L806.2 490.5Z"/><path class="t p" d="M826.4 486.7L821.5 482.7L812.6 483.6L809.4 487.6L814.9 491.2L823.2 490.2Z"/><path class="t p" d="M649.3 479.8L644.9 474.6L636.6 475.7L634.6 479.1L639.4 483.3L647.1 482.7Z"/><path class="t p" d="M665.4 478.4L662.3 475.2L654.8 475.2L650.4 479.8L654 482.9L663.1 482.5Z"/><path class="t p" d="M681.2 479L678.4 475.2L671 474.6L666.3 479.1L670 482.6L677.9 482.7Z"/><path class="t p" d="M697.9 478.5L693.4 474.9L685.7 475.2L682.2 479.4L685.7 483L695.4 482.3Z"/><path class="t p" d="M714.6 478.9L710.6 475.5L703.5 475.1L697.7 479.3L700.9 482.6L709.1 483.6Z"/><path class="t p" d="M730.5 479.5L726.4 474.9L719.1 474.8L714.5 478.7L719 483.1L725.5 482.8Z"/><path class="t p" d="M745.9 478.8L740.6 474.3L735.3 475.2L730.5 479.5L733.5 483.1L741 483.4Z"/><path class="t p" d="M762.2 478.9L759.3 475.6L751.1 474.7L746.7 479.6L748.5 482.4L757.5 483.4Z"/><path class="t p" d="M777.4 479.4L774.4 475.6L767.5 474.9L761.7 478.6L766.3 482.8L772.4 482.9Z"/><path class="t p" d="M794 478.6L790.4 475.4L781.2 475.4L778.3 479.6L782.3 482.9L791.1 482.6Z"/><path class="t p" d="M809.7 479.2L806.6 475.3L799 475.2L793.6 479.7L797.6 482.5L805.6 482.9Z"/><path class="t p" d="M826.5 479.5L821.6 474.7L814.7 475.3L810.1 478.8L813.2 482.2L821 483Z"/><path class="t p" d="M978 487.8L975.6 483.4L965.4 483.2L962.4 487.7L968 491.5L974.8 491Z"/><path class="t p" d="M996 486.2L990.5 482.8L983 482.9L979 487.7L983.7 490.8L990 491.1Z"/><path class="t p" d="M1013.3 487.7L1008.4 482.8L1000.7 482.9L996.1 487.5L1001.1 491.2L1007.7 490.9Z"/><path class="t p" d="M1029.4 486.5L1024.2 482.8L1017.2 482.9L1012.9 487.2L1016.5 490.7L1025.1 490.7Z"/><path class="t p" d="M1046.4 487.9L1042.2 483.1L1034.3 483.1L1029.6 486.3L1035.6 490.9L1042.8 491.3Z"/><path class="t p" d="M1063.6 487.1L1058.1 482.7L1052.4 482.4L1046.7 486.3L1052.4 491L1060.8 490.1Z"/><path class="t p" d="M1080.7 487.9L1077 483.4L1068.6 483.3L1063.6 487.4L1069.5 491.6L1076 491Z"/><path class="t p" d="M1097.9 486.1L1093.7 483.5L1086.4 483L1081.6 487.8L1085.6 490.8L1095.4 490.6Z"/><path class="t p" d="M1115.5 486.7L1110.7 483.4L1101.6 483.2L1098.4 487.2L1103.8 491.2L1110.1 491.2Z"/><path class="t p" d="M1131.4 486.1L1128.4 483.4L1120.5 483.1L1115.2 487.7L1120.3 491.2L1126.4 490.8Z"/><path class="t p" d="M1148.3 487.3L1145.5 483.1L1135.6 483.4L1132.3 487L1135.3 490.7L1143.5 491.3Z"/><path class="t p" d="M1165.4 486.3L1162.4 483.4L1151.6 483.3L1150 486.1L1154.6 491.3L1160 491.6Z"/><path class="t p" d="M978.4 478.3L974.3 475.6L965.8 474.8L961.9 479.4L965.9 482.5L974.5 482.9Z"/><path class="t p" d="M993.6 478.7L990.8 475.2L983.4 474.8L978.2 479.1L982.7 482.8L990.2 483Z"/><path class="t p" d="M1009.8 478.3L1007.1 475.2L998.9 474.9L994.2 479.3L998.3 482.8L1004.5 483.2Z"/><path class="t p" d="M1025.5 478.6L1021.3 475.1L1013 475.4L1010.5 478.5L1013.1 482.7L1020.9 483.1Z"/><path class="t p" d="M1042.5 478.7L1038 474.8L1031.3 475.2L1025.5 478.8L1030.4 483.5L1037.3 483.4Z"/><path class="t p" d="M1057.2 478.5L1054.2 475.3L1047.3 475L1041.4 478.7L1047.6 483.1L1055.1 482.5Z"/><path class="t p" d="M1073.7 479.8L1068.5 474.9L1061.4 475.6L1057.8 479.5L1061.2 482.7L1069.4 483.4Z"/><path class="t p" d="M1089.6 479.3L1085.5 474.8L1078.7 475.3L1073.5 479.5L1079.6 483L1086.2 483.3Z"/><path class="t p" d="M1105.6 479.2L1102.3 475.4L1093 475.2L1090 479.5L1093.6 482.9L1100.5 483.4Z"/><path class="t p" d="M1121.3 479.4L1117.7 474.7L1108.5 475.7L1106.8 478.2L1110.7 482.9L1117.8 483.1Z"/><path class="t p" d="M1138.4 478.5L1135.3 475.7L1125.9 475L1122.5 478.5L1124.7 482.6L1133.4 483.4Z"/><path class="t p" d="M1153.5 479L1149.8 475.3L1141.9 474.8L1138.9 479.7L1141.3 482.8L1150.5 482.7Z"/><path class="o p" d="M962 458.5L969.3 460.2L975.5 461.7L981.4 463L987.1 464.1L992.7 465.1L998.2 465.9L1003.7 466.6L1009.1 467.1L1014.6 467.6L1020.2 467.9L1025.9 468.2L1031.8 468.3L1037.9 468.4L1044.2 468.5L1050.9 468.5L1057.9 468.5L1065.2 468.5L1073 468.4L1081.3 468.4L1090 468.4L1101.6 468.6L1112.2 469L1122 469.7L1131 470.6L1139.4 471.7L1147.1 473L1154.4 474.4L1161.3 475.9L1167.8 477.4L1174.1 479L1180.3 480.6L1186.5 482.1L1192.7 483.6L1199 484.9L1205.6 486.2L1212.6 487.2L1220 488.1L1228 488.8L1236.6 489.2L1246.1 489.4L1245.9 496.6L1236.4 496.4L1227.5 496L1219.3 495.3L1211.6 494.4L1204.4 493.3L1197.6 492L1191.1 490.6L1184.8 489.1L1178.6 487.6L1172.4 486L1166.1 484.4L1159.7 482.9L1153 481.4L1145.9 480.1L1138.3 478.8L1130.2 477.8L1121.4 476.9L1111.8 476.2L1101.4 475.8L1090 475.6L1081.3 475.6L1073 475.6L1065.3 475.7L1057.9 475.7L1050.9 475.7L1044.2 475.7L1037.8 475.6L1031.6 475.5L1025.6 475.4L1019.8 475.1L1014.1 474.7L1008.5 474.3L1002.8 473.7L997.2 473L991.6 472.2L985.8 471.2L979.9 470L973.8 468.7L967.6 467.2L962 465.5Z"/><path class="t" d="M981.4 463L979.9 470"/><path class="t" d="M992.7 465.1L991.6 472.2"/><path class="t" d="M1003.7 466.6L1002.8 473.7"/><path class="t" d="M1014.6 467.6L1014.1 474.7"/><path class="t" d="M1025.9 468.2L1025.6 475.4"/><path class="t" d="M1037.9 468.4L1037.8 475.6"/><path class="t" d="M1050.9 468.5L1050.9 475.7"/><path class="t" d="M1065.2 468.5L1065.3 475.7"/><path class="t" d="M1081.3 468.4L1081.3 475.6"/><path class="t" d="M1101.6 468.6L1101.4 475.8"/><path class="t" d="M1122 469.7L1121.4 476.9"/><path class="t" d="M1139.4 471.7L1138.3 478.8"/><path class="t" d="M1154.4 474.4L1153 481.4"/><path class="t" d="M1167.8 477.4L1166.1 484.4"/><path class="t" d="M1180.3 480.6L1178.6 487.6"/><path class="t" d="M1192.7 483.6L1191.1 490.6"/><path class="t" d="M1205.6 486.2L1204.4 493.3"/><path class="t" d="M1220 488.1L1219.3 495.3"/><path class="t" d="M1236.6 489.2L1236.4 496.4"/><path class="s" d="M1246 493Q1262 494 1276 501H1392"/><path class="s" d="M962 462Q916 458 914 451M914 440V161"/><path class="p" style="stroke:none" d="M828 141L830.2 74H957.8L960 141Z"/><path class="o" d="M828 141L830.2 74M957.8 74L960 141"/><path class="t" d="M818 74L885 74L891 66L897 82L903 74L970 74"/><path class="t" d="M828 135H960"/><path class="o p" d="M910 127V90Q910 83 920 83T930 90V127Z"/><path class="t" d="M926 108v5"/><path class="t" d="M930 127H936V131.5H942V136H948V141"/><path class="o p" d="M821.5 238.9H789V249.9H821.5"/><path class="o p" d="M821.5 395.1H789V406.1H821.5"/><path class="o p" d="M821.5 152V427H966.5V152Z"/><path class="t" d="M821.5 226.8H966.5"/><path class="t" d="M821.5 299.4H966.5"/><path class="t" d="M821.5 369.8H966.5"/><path class="t" d="M821.5 421H966.5"/><path class="s" d="M826 427V314.8H962V427"/><path class="s" d="M914 424.8V154"/><path class="o" d="M821.5 171L752 152M966.5 171L983 152"/><path class="o p" d="M728 141h263v11h-263z"/><path class="t" d="M728 145H991"/><path class="o" d="M729 117H990"/><path class="t" d="M729 125H990M729 133H990M729 141V117M752.7 141V117M776.5 141V117M800.2 141V117M823.9 141V117M847.6 141V117M871.4 141V117M895.1 141V117M918.8 141V117M942.5 141V117M966.3 141V117M990 141V117"/><path class="o p" d="M742 141V113H756V141Z"/><path class="o p" d="M740 113V89L676 70V64L747 77Q758 80 758 91V113Z"/><path class="t" d="M740 106H758"/><path class="t" d="M682 72V235.6"/><path class="o" d="M679 235.6h6v7h-6zM682 242.6v4q5 1 4 5t-7 0"/><path class="t p" d="M789 227H796.7v4H789"/><path class="t p" d="M789 273.2H796.7v4H789"/><path class="t p" d="M789 321.6H796.7v4H789"/><path class="t p" d="M789 367.8H796.7v4H789"/><path class="t p" d="M789 414H796.7v4H789"/><path class="o p" d="M796.5 422.6V114H800.9V422.6Z"/><path class="o p" d="M780 218H789V429.2H780Z"/><path class="o p" d="M225.6 376.4L216.4 377.9L216.4 390.3L225.6 391.8"/><path class="o p" d="M219 373.8L208.4 374.6L204 383L208 393.6L216.4 390.3L216.4 377.9Z"/><path class="o p" d="M377.4 207L365.3 213.6L374.1 262L491.8 262L511.6 210.3Z"/><path class="o p" d="M291.6 330.2L291.6 267.5L549 267.5L549 330.2Z"/><path class="o p" d="M348.8 263.1L355.4 245.5L497.3 247.7L555.6 263.1Z"/><path class="o p" d="M276.2 267.5L276.2 262.4L556.7 262.4L552.3 267.5Z"/><path class="o p" d="M362 208.1L360.9 202.6L519.3 207L516 211.8Z"/><path class="t f" d="M378.5 240.4L377.4 214L409.3 214.7L409.3 241.1Z"/><path class="t f" d="M413.7 241.1L413.7 214.7L445.6 215.4L445.6 241.8Z"/><path class="t f" d="M450 241.8L450 215.4L488.5 216.2L478.6 242.2Z"/><path class="t f" d="M483 242.2L492.9 216.2L504.6 216.7L494.7 242.6Z"/><path class="t f" d="M377.4 298.3L377.4 275.2L400.5 275.2L400.5 298.3Z"/><path class="t f" d="M405.6 298.3L405.6 275.2L428.7 275.2L428.7 298.3Z"/><path class="t f" d="M433.7 298.3L433.7 275.2L456.8 275.2L456.8 298.3Z"/><path class="t f" d="M461.9 298.3L461.9 275.2L485 275.2L485 298.3Z"/><path class="t f" d="M490 298.3L490 275.2L513.1 275.2L513.1 298.3Z"/><path class="t f" d="M518.2 298.3L518.2 275.2L541.3 275.2L541.3 298.3Z"/><path class="t" d="M313.6 325.8L313.6 279.6L333.4 279.6L333.4 325.8"/><path class="t" d="M329.4 301.6L329.4 304.9"/><path class="o p" d="M286.1 243.3h30v15h-30z"/><path class="t" d="M295.1 243.3v15M307.1 243.3v15"/><path class="o" d="M292.7 258.3L292.7 262.4M309.2 258.3L309.2 262.4"/><path class="t" d="M322.4 262.4L322.4 242.2L354.3 242.2M337.8 262.4L337.8 242.2"/><path class="o p" d="M392.8 203.5L400.5 152L412.6 152L425.8 204.4Z"/><path class="o" d="M406 152L406 127.8M399.4 138.8L412.6 138.8"/><path class="t" d="M396.1 181.7L420.3 181.7M398.3 166.3L416.1 166.3"/><path class="o" d="M420.7 183.9L447.8 183.9"/><path class="t" d="M437.9 183.9L437.9 178.4L446.7 178.4L446.7 183.9"/><path class="o" d="M423.6 178L461 178"/><path class="o" d="M416.3 166.3L440.1 166.3"/><path class="t" d="M430.2 166.3L430.2 160.8L439 160.8L439 166.3"/><path class="o" d="M415.9 160.4L453.3 160.4"/><path class="t" d="M374.1 202.6L368.6 134.4M474.2 205.7L474.2 165.2"/><path class="t" d="M500.6 206.3L500.6 201.5"/><path class="t p" d="M496.6 201.5L496.6 196L505.4 194.9L505.4 202.6Z"/><path class="o" d="M554.5 281.8L736 281.8"/><path class="t" d="M554.5 289.9L736 289.9M554.5 298.1L736 298.1M554.5 306L554.5 281.8M580.4 306L580.4 281.8M606.4 306L606.4 281.8M632.3 306L632.3 281.8M658.2 306L658.2 281.8M684.1 306L684.1 281.8M710.1 306L710.1 281.8M736 306L736 281.8"/><path class="o f" d="M666 271.9h32v34.1h-32z"/><path class="t" d="M666 288.8h32M682 271.9V306M671 271.9L682 260.9L693 271.9"/><path class="o p" d="M739.3 306L739.3 299.8L770.1 299.8L770.1 306"/><path class="t" d="M227.8 325.8L227.8 302.7L291.6 302.7M227.8 314.4L291.6 314.4M247.6 325.8L247.6 302.7M268.5 325.8L268.5 302.7"/><path class="o p" d="M225.6 325.8L225.6 403.9L247.6 406.1L634.8 407.2Q698.2 407.2 721.7 372L754.7 322.5V318.1H736V306H524.8L379.6 325.8Z"/><path class="t" d="M225.6 332L379.6 332L524.8 312.2L736 312.2"/><path class="t" d="M225.6 364.3L489.6 362.1Q643.6 355.5 732.7 355.5"/><path class="v" d="M40 372H721.7"/><path class="s" d="M225.6 348.9H599.6Q687.6 347.8 742.6 330.2"/><path class="s" d="M298.2 334.6L298.2 405"/><path class="s" d="M419.2 323.6L419.2 405"/><path class="s" d="M502.8 318.1L502.8 405"/><path class="s" d="M590.8 314.8L590.8 405"/><path class="s" d="M670 314.8L670 401.7"/><circle class="t" cx="634.8" cy="390.7" r="7.5"/><path class="t" d="M627.3 390.7h15M634.8 383.2v15"/><path class="t" d="M686.5 391.8h7"/><path class="t" d="M686.5 385.2h7"/><path class="t" d="M686.5 378.6h7"/><path class="t" d="M686.5 372h7"/><path class="t" d="M686.5 365.4h7"/><path class="t" d="M686.5 358.8h7"/><path class="o f" d="M736 306V318.1H754.7V328H774.5Q780 328 780 323.6V310.4Q780 306 774.5 306Z"/><path class="t" d="M754.7 318.1L754.7 306M765.7 328L765.7 306"/><path class="o f" d="M286.1 406.3L258.6 376.4H225.6V391.8H244.3Q250.9 394 254.2 405.9Z"/><path class="t" d="M237.7 376.4V391.8M248.7 376.4V392.9M258.6 406.3v-4M265.2 406.3v-4M271.8 406.3v-4M278.4 406.3v-4"/><path class="c" d="M216.4 384.1L321.3 384.1"/><path class="o f" d="M321.3 370.9L321.3 395.1L336.7 395.1L336.7 366.5L326.8 366.5Z"/><path class="o f" d="M336.7 365.4L336.7 394L402.7 394L402.7 365.4Z"/><path class="o p" d="M339.3 365.4V353.3h7.6V365.4z"/><path class="o p" d="M349.9 365.4V353.3h7.6V365.4z"/><path class="o p" d="M360.5 365.4V353.3h7.6V365.4z"/><path class="o p" d="M371 365.4V353.3h7.6V365.4z"/><path class="o p" d="M381.6 365.4V353.3h7.6V365.4z"/><path class="o p" d="M392.1 365.4V353.3h7.6V365.4z"/><circle class="t" cx="343.1" cy="379.7" r="2.6"/><circle class="t" cx="353.7" cy="379.7" r="2.6"/><circle class="t" cx="364.3" cy="379.7" r="2.6"/><circle class="t" cx="374.8" cy="379.7" r="2.6"/><circle class="t" cx="385.4" cy="379.7" r="2.6"/><circle class="t" cx="395.9" cy="379.7" r="2.6"/><path class="t" d="M333.4 398.8L406 398.8"/></g><g class="op" data-d="D"><path d="M830.2 74L828 141" pathLength="1"/><path d="M957.8 74L960 141" pathLength="1"/><path d="M728 141H991V152H728Z" pathLength="1"/><path d="M729 141V117H990V141" pathLength="1"/><path d="M821.5 171L752 152M966.5 171L983 152" pathLength="1"/><path d="M742 141V113H756V141Z" pathLength="1"/><path d="M740 113V89L676 70V64L747 77Q758 80 758 91V113Z" pathLength="1"/><path d="M821.5 152V427H966.5V152" pathLength="1"/><path d="M826 427V440M826 451V496" pathLength="1"/><path d="M962 427V440M962 451V496" pathLength="1"/><path d="M962 458.5L969.3 460.2L975.5 461.7L981.4 463L987.1 464.1L992.7 465.1L998.2 465.9L1003.7 466.6L1009.1 467.1L1014.6 467.6L1020.2 467.9L1025.9 468.2L1031.8 468.3L1037.9 468.4L1044.2 468.5L1050.9 468.5L1057.9 468.5L1065.2 468.5L1073 468.4L1081.3 468.4L1090 468.4L1101.6 468.6L1112.2 469L1122 469.7L1131 470.6L1139.4 471.7L1147.1 473L1154.4 474.4L1161.3 475.9L1167.8 477.4L1174.1 479L1180.3 480.6L1186.5 482.1L1192.7 483.6L1199 484.9L1205.6 486.2L1212.6 487.2L1220 488.1L1228 488.8L1236.6 489.2L1246.1 489.4L1245.9 496.6L1236.4 496.4L1227.5 496L1219.3 495.3L1211.6 494.4L1204.4 493.3L1197.6 492L1191.1 490.6L1184.8 489.1L1178.6 487.6L1172.4 486L1166.1 484.4L1159.7 482.9L1153 481.4L1145.9 480.1L1138.3 478.8L1130.2 477.8L1121.4 476.9L1111.8 476.2L1101.4 475.8L1090 475.6L1081.3 475.6L1073 475.6L1065.3 475.7L1057.9 475.7L1050.9 475.7L1044.2 475.7L1037.8 475.6L1031.6 475.5L1025.6 475.4L1019.8 475.1L1014.1 474.7L1008.5 474.3L1002.8 473.7L997.2 473L991.6 472.2L985.8 471.2L979.9 470L973.8 468.7L967.6 467.2L962 465.5Z" pathLength="1"/></g><g class="op" data-d="B"><path d="M225.6 325.8L225.6 403.9L247.6 406.1L634.8 407.2Q698.2 407.2 721.7 372L754.7 322.5V318.1H736V306H524.8L379.6 325.8Z" pathLength="1"/></g><g class="op" data-d="A"><path d="M336.7 365.4L336.7 394L402.7 394L402.7 365.4Z" pathLength="1"/><path d="M339.3 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M349.9 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M360.5 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M371 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M381.6 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M392.1 365.4V353.3h7.6V365.4" pathLength="1"/><path d="M321.3 370.9L321.3 395.1L336.7 395.1L336.7 366.5L326.8 366.5Z" pathLength="1"/><path d="M265.9 382.6H321.3M265.9 385.6H321.3" pathLength="1"/><path d="M286.1 406.3L258.6 376.4H225.6V391.8H244.3Q250.9 394 254.2 405.9Z" pathLength="1"/><path d="M225.6 376.4L216.4 377.9L216.4 390.3L225.6 391.8" pathLength="1"/><path d="M219 373.8L208.4 374.6L204 383L208 393.6L216.4 390.3L216.4 377.9Z" pathLength="1"/></g><g class="op" data-d="C"><path d="M736 306V318.1H754.7V328H774.5Q780 328 780 323.6V310.4Q780 306 774.5 306Z" pathLength="1"/><path d="M780 218H789V429.2H780Z" pathLength="1"/><path d="M796.5 422.6V114H800.9V422.6Z" pathLength="1"/><path d="M821.5 238.9H789V249.9H821.5" pathLength="1"/><path d="M821.5 395.1H789V406.1H821.5" pathLength="1"/></g><path class="felt" data-d="D" d="M674 62H995V155H970.5V452H1040L1262 480V506H822V452L821.5 427V173H724V101H674Z"/><path class="felt" data-d="B" d="M225.6 325.8L225.6 403.9L247.6 406.1L634.8 407.2Q698.2 407.2 721.7 372L754.7 322.5V318.1H736V306H524.8L379.6 325.8Z"/><path class="felt" data-d="A" d="M201.4 369.8H318V350H408.2V403.9H201.4Z"/><path class="felt" data-d="C" d="M733.8 295H774V212H774V175H820.5V435.2H774V330.2H754.7V319.2H733.8Z"/><g class="mark" data-d="A"><path class="l" d="M369.70000000000005 523L369.70000000000005 394"/><circle class="pkt" cx="369.70000000000005" cy="394" r="3.5"/><g class="mk" style="transform-origin:369.70000000000005px 523px"><rect x="354.70000000000005" y="508" width="30" height="30"/><text x="369.70000000000005" y="530">A</text></g></g><g class="mark" data-d="B"><path class="l" d="M546.8 523L546.8 406.98"/><circle class="pkt" cx="546.8" cy="406.98" r="3.5"/><g class="mk" style="transform-origin:546.8px 523px"><rect x="531.8" y="508" width="30" height="30"/><text x="546.8" y="530">B</text></g></g><g class="mark" data-d="C"><path class="l" d="M784.5 523L784.5 429.2"/><circle class="pkt" cx="784.5" cy="429.2" r="3.5"/><g class="mk" style="transform-origin:784.5px 523px"><rect x="769.5" y="508" width="30" height="30"/><text x="784.5" y="530">C</text></g></g><g class="mark" data-d="D"><path class="l" d="M940 523L940 427.0"/><circle class="pkt" cx="940" cy="427.0" r="3.5"/><g class="mk" style="transform-origin:940px 523px"><rect x="925" y="508" width="30" height="30"/><text x="940" y="530">D</text></g></g></svg></div>
+    <ul class="tegnf" role="list">
+      <li data-d="A"><i aria-hidden="true">A</i><b>Machinery</b><span>Engines and propulsion.</span><a href="hull-and-machinery-damage.html">Hull and machinery damage</a></li>
+      <li data-d="B"><i aria-hidden="true">B</i><b>Hull</b><span>Nature, cause and extent of the damage.</span></li>
+      <li data-d="C"><i aria-hidden="true">C</i><b>Boat landing</b><span>Damage to the vessel, the installation or both.</span></li>
+      <li data-d="D"><i aria-hidden="true">D</i><b>Installation</b><span>Liability and property damage when a vessel has struck it.<span class="kun-tlf">Damage to installations, quays and other vessels.</span></span></li>
+    </ul>
+    <div class="andet"><p><b>Damage to something else?</b> The drawing shows examples. Call or write, whatever is damaged.</p><p class="veje"><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></p></div>
+  </div>
+</section>
+<section class="luft medstort" id="scope" aria-labelledby="h-scope">
+  <figure class="stort kun-tlf"><img srcset="assets/photo/supply-vessel-480.jpg 480w, assets/photo/supply-vessel-800.jpg 800w, assets/photo/supply-vessel-1100.jpg 1100w" sizes="100vw" src="assets/photo/supply-vessel-1100.jpg" width="1100" height="735" alt="Red supply vessel beside an offshore platform" loading="lazy"><figcaption>Supply vessel at an offshore platform</figcaption></figure>
   <div class="wrap to">
     <div>
       <h2 id="h-scope">What we survey offshore</h2>
-      <p>We survey damage to offshore vessels and their machinery, and damage they cause to installations.</p>
     </div>
     <div>
-      <dl class="rows">
+      <dl class="rows aaben">
         <div><dt>Damage surveys</dt><dd>Hull and machinery, with a written report.</dd></div>
         <div><dt>Repair and conversion</dt><dd>On-site supervision of the work.</dd></div>
-        <div><dt>Dry-docking</dt><dd>Scope of work before docking, and attendance in dock.</dd></div>
-        <div><dt>Liability and property damage</dt><dd>Damage to installations, quays and other vessels.</dd></div>
+        <div><dt>Dry-docking</dt><dd>Attendance in dock on behalf of the owner.</dd></div>
+        <div class="kun-pc"><dt>Liability and property damage</dt><dd>Damage to installations, quays and other vessels.</dd></div>
       </dl>
     </div>
   </div>
 </section>
 
-<section class="sagkort" aria-labelledby="h-sagk">
-  <div class="wrap">
-    <figure><img src="assets/photo/crane-wreck.jpg" alt="Floating crane lifting a burnt wreck out of calm water inside an oil boom" width="600" height="800" loading="lazy"></figure>
-    <div>
-      <p class="over">Case</p>
-      <h2 id="h-sagk">Umoe Ventus, burnt out off Bagenkop</h2>
-      <p>The wind farm service vessel burnt out off Langeland in December 2015. We represented the hull insurer until a floating crane lifted the wreck in February 2016.</p>
-      <a class="go" href="cases.html">Read the case</a>
-    </div>
-  </div>
-</section>
-
-<nav class="andre" aria-label="Other areas">
-  <div class="wrap">
-    <span>Other areas</span>
-    <a href="ships-and-cargo.html">Ships and cargo</a>
-    <a href="fishing-and-small-craft.html">Fishing and small craft</a>
-    <a href="wind-and-power.html">Wind and power</a>
-  </div>
-</nav>
-
 <section class="baand" id="instruct" aria-labelledby="h-send">
   <div class="wrap">
     <div class="b1">
       <h2 id="h-send">Instruct a surveyor</h2>
-      <p>Send us the name and position of the vessel or installation, the date and nature of the damage, and your claim reference. The rest can follow by phone.</p>
-      <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction%3A%20offshore&amp;body=Vessel%20or%20installation%3A%20%0D%0APosition%20or%20port%3A%20%0D%0ADate%20and%20nature%20of%20the%20damage%3A%20%0D%0AContact%20on%20board%20or%20on%20site%3A%20%0D%0AYour%20claim%20reference%3A%20%0D%0AYour%20name%20and%20phone%20number%3A%20">Send an instruction</a><a class="nb go" href="tel:+4520277063">24-hour line: +45 20 27 70 63</a></div>
-      <p class="alt"><span>Or write to <a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></span><button class="kopi" type="button">Copy email address and checklist</button><span class="kopi-ok" role="status" aria-live="polite"></span></p>
+      <p>Write what is damaged, where it is and your claim number. The rest can follow by phone.</p>
+      <div class="acts"><a class="btn" href="mailto:info@nordic-marine.dk?subject=Survey%20instruction%3A%20offshore">Send an instruction</a><a class="nb go" href="tel:+4520277063"><span class="ln">24-hour line:&nbsp;</span>+45 20 27 70 63</a></div>
+      <p class="alt"><span>Or write to <a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></span><button class="kopi" type="button">Copy email address</button><span class="kopi-ok" role="status" aria-live="polite"></span></p>
     </div>
     <ul class="folk" role="list" aria-label="Direct numbers">
-      <li><img src="assets/photo/soeren.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Søren Meyer</b><span>CEO, senior marine engineering surveyor</span><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></div></li>
-      <li><img src="assets/photo/johnny.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Johnny L. Pedersen</b><span>Senior marine engineering surveyor</span><a class="nb" href="tel:+4524267828">+45 24 26 78 28</a></div></li>
-      <li><img src="assets/photo/christian.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Christian S. Meyer</b><span>Marine engineering surveyor</span><a class="nb" href="tel:+4520637811">+45 20 63 78 11</a></div></li>
+      <li><img srcset="assets/photo/soeren-240.jpg 240w, assets/photo/soeren.jpg?v=2 600w" sizes="(max-width:679px) 53px, 72px" src="assets/photo/soeren.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Søren Meyer</b><span>CEO, senior marine engineering surveyor</span><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></div></li>
+      <li><img srcset="assets/photo/johnny-240.jpg 240w, assets/photo/johnny.jpg?v=2 600w" sizes="(max-width:679px) 53px, 72px" src="assets/photo/johnny.jpg?v=2" alt="" width="600" height="800" loading="lazy"><div><b>Johnny L. Pedersen</b><span>Senior marine engineering surveyor</span><a class="nb" href="tel:+4524267828">+45 24 26 78 28</a></div></li>
+      <li><img srcset="assets/photo/christian-rund-240.jpg 240w, assets/photo/christian-rund.jpg?v=1 480w" sizes="(max-width:679px) 67px, 72px" src="assets/photo/christian-rund.jpg?v=1" alt="" width="480" height="480" loading="lazy"><div><b>Christian S. Meyer</b><span>Marine engineering surveyor</span><a class="nb" href="tel:+4520637811">+45 20 63 78 11</a></div></li>
     </ul>
   </div>
 </section>
@@ -120,53 +130,38 @@
 
 <footer class="foot dark">
   <div class="wrap">
-    <div class="f-top">
+    <div class="f-tre">
       <div class="f-om">
-        <img src="assets/logo/logo-negativ.svg?v=4" alt="Nordic Marine. Independent surveyors, a strong link since 2001" width="550" height="86" loading="lazy">
-        <p>Independent surveyors based in Svendborg, Denmark, working worldwide. Marine and non-marine surveys for insurers and owners.</p>
+        <img class="gl" src="assets/logo/nordic-marine-consult-paa-hvid.svg?v=1" alt="Nordic Marine Consult" width="232" height="201" loading="lazy">
+        <p class="f-slogan">Independent surveyors, a strong link since 2001</p>
       </div>
-      <div class="kol">
-        <h2>Contact</h2>
+      <div class="f-kon">
+        <p class="f-mail"><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></p>
+        <dl>
+          <div><dt>24-hour line</dt><dd><a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></dd></div>
+          <div><dt>Office</dt><dd><a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></dd></div>
+        </dl>
+        <address>Jessens Mole 1, 5700 Svendborg, Denmark</address>
+      </div>
+      <nav class="f-led" aria-label="Footer">
         <ul role="list">
-          <li class="nr"><span>24-hour line</span> <a class="nb" href="tel:+4520277063">+45 20 27 70 63</a></li>
-          <li class="nr"><span>Office</span> <a class="nb" href="tel:+4562215863">+45 62 21 58 63</a></li>
-          <li><a href="mailto:info@nordic-marine.dk">info@nordic-marine.dk</a></li>
-          <li><a href="mailto:info@nordic-marine.dk?subject=Survey%20instruction&amp;body=Vessel%2C%20cargo%20or%20plant%3A%20%0D%0APosition%2C%20port%20or%20yard%3A%20%0D%0ADate%20and%20nature%20of%20the%20damage%3A%20%0D%0AContact%20on%20board%20or%20at%20the%20yard%3A%20%0D%0AYour%20claim%20reference%3A%20%0D%0AYour%20name%20and%20phone%20number%3A%20">Send an instruction</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="cases.html">Cases</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>Office</h2>
-        <address>Nordic Marine Consult&nbsp;A/S<br>Jessens Mole 1<br>5700 Svendborg<br>Denmark</address>
-        <ul role="list">
-          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Jessens+Mole+1%2C+5700+Svendborg" rel="noopener">Show on map</a></li>
-        </ul>
-      </div>
-      <div class="kol">
-        <h2>Services</h2>
         <ul role="list">
           <li><a href="insurers.html">For insurers</a></li>
-          <li><a href="ships-and-cargo.html">Ships and cargo</a></li>
-          <li><a href="fishing-and-small-craft.html">Fishing and small craft</a></li>
-          <li><a href="offshore.html">Offshore</a></li>
-          <li><a href="wind-and-power.html">Wind and power</a></li>
+          <li><a href="lawyers.html">For lawyers</a></li>
+          <li><a href="owners.html">For owners</a></li>
         </ul>
-      </div>
-      <div class="kol">
-        <h2>The firm</h2>
-        <ul role="list">
-          <li><a href="about.html">About</a></li>
-          <li><a href="cases.html">Cases</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="privacy.html">Privacy and cookies</a></li>
-          <!-- sprog:fod --><li><a href="da/offshore.html" hreflang="da" lang="da">Dansk</a></li><!-- /sprog:fod -->
-        </ul>
-      </div>
+      </nav>
     </div>
-    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>This website sets no cookies. <a href="privacy.html">Read more</a></li><li>Background film: Adobe Stock</li></ul>
+    <ul class="f-bund" role="list"><li>© Nordic Marine Consult A/S</li><li>CVR 36423455</li><li>This website sets no cookies. <a href="privacy.html">Privacy and cookies</a></li><!-- sprog:fod --><li><a href="da/offshore.html" hreflang="da" lang="da">Dansk</a></li><!-- /sprog:fod --></ul>
   </div>
 </footer>
 
-<script src="assets/film/film.js?v=2"></script>
-<script src="assets/site.js?v=13"></script>
+<script src="assets/film/film.js?v=632f4200"></script>
+<script src="assets/site.js?v=49"></script>
 </body>
 </html>
