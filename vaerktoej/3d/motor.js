@@ -64,7 +64,8 @@ function head(parent,i){const g=grp(parent);
   mesh(cyl(.2,.06,'z',28),'dark',g,{p:[.35,.4,.87]});many(cyl(.03,.06,'z',6),'steel',g,[0,1,2,3,4,5].map(k=>[.35+Math.cos(k*1.047)*.15,.4+Math.sin(k*1.047)*.15,.91]));
   return g}
 const lag0=e=>ss(0,.52,e);
-export function motor(scene){
+// pust: a short pause, so the page can answer while the engine is built
+export async function motor(scene,pust=()=>{}){
   const G=grp(scene),o={G};
   // bed and back of the block stay, the front comes off
   const back=grp(G),ed=[[-1.35,-1.15],[1.35,-1.15],[1.35,1.75],[1.02,2.05],[1.02,3.62],[-1.02,3.62],[-1.02,2.05],[-1.35,1.75]];
@@ -77,6 +78,7 @@ export function motor(scene){
   // main bearing walls
   for(const x of[-1.6,0,1.6]){const e=ext(poly([[-1.15,-1.15],[1.0,-1.15],[1.0,-.42],[.6,.55],[-1.15,1.75]],[hole(0,0,.41)]),.14,.02);e.rotateY(-Math.PI/2);mesh(e,'paintd',back,{p:[x,0,0]})}
   many(cyl(.07,.16,'y',6),'steel',back,CX.flatMap(x=>[[x-.62,3.7,.72],[x+.62,3.7,.72],[x-.62,3.7,-.72],[x+.62,3.7,-.72]]),{layer:1});
+  await pust();
   // front
   const front=grp(G);o.front=front;
   const fr=mesh(ext(poly([[-3.4,-1.15],[3.4,-1.15],[3.4,1.8],[-3.4,1.8]],CX.map(x=>rrect(x-.58,-.55,1.16,1.95,.22))),.16,.03),'paint',front,{p:[0,0,1.33],layer:1});
@@ -89,9 +91,11 @@ export function motor(scene){
   const lob=new T.Shape();lob.absarc(0,0,.12,Math.PI*.12,Math.PI*.88,true);lob.absarc(0,.13,.045,Math.PI*.88,Math.PI*.12,true);const FAS=[0,Math.PI/2,Math.PI*1.5,Math.PI];
   CX.forEach((x,i)=>{for(const [dx,v] of[[-.24,0],[0,2.2],[.24,1.1]]){const g=ext(lob,.13,.012,20);g.rotateY(Math.PI/2);mesh(g,'steel',kn,{p:[x+dx,0,0],r:[FAS[i]+v,0,0],layer:1})}});
   o.stoed=CX.map(x=>{const g=grp(G,[x,0,0]);for(const dx of[-.24,.24]){mesh(cyl(.03,1.3,'y',12),'steel',g,{p:[dx,2.98,.84],layer:1});mesh(cyl(.06,.13,'y',14),'dark',g,{p:[dx,2.33,.84],layer:1})}return g});
+  await pust();
   o.doors=CX.map(x=>{const d=grp(G,[x,.42,1.45]);mesh(ext(rrect(-.68,-1.07,1.36,2.14,.28,T.Shape),.1,.03),'paint',d,{layer:1});mesh(ext(rrect(-.46,-.84,.92,1.68,.18,T.Shape),.06,.025),'paint',d,{p:[0,0,.06],layer:1});
     mesh(cyl(.2,.1,'z',32),'dark',d,{p:[0,.35,.12],layer:1});mesh(cyl(.15,.12,'z',32),'steel',d,{p:[0,.35,.13],layer:1});
     many(cyl(.055,.1,'z',6),'steel',d,[[-.58,-.9],[0,-.97],[.58,-.9],[-.58,-.3],[.58,-.3],[-.58,.3],[.58,.3],[-.58,.9],[0,.97],[.58,.9]].map(p=>[...p,.08]),{layer:1});return d});
+  await pust();
   // crankshaft
   const cr=grp(G);o.crank=cr;
   for(const x of[-3.2,-1.6,0,1.6,3.2])mesh(cyl(.38,x%3.2?.46:.7,'x',44),'steel',cr,{p:[x,0,0]});
@@ -100,11 +104,14 @@ export function motor(scene){
   const fw=grp(cr,[3.78,0,0]);mesh(lathe([[.3,-.2],[.62,-.2],[.62,-.1],[1.1,-.1],[1.1,-.2],[1.42,-.2],[1.42,.2],[1.1,.2],[1.1,.1],[.62,.1],[.62,.24],[.3,.24],[0,.24]],'x',72),'forged',fw);
   many(box(.2,.1,.05,0),'dark',fw,Array.from({length:72},(_,i)=>{const a=i/72*Math.PI*2;return[0,Math.cos(a)*1.45,Math.sin(a)*1.45,a]}));
   many(cyl(.06,.12,'x',6),'steel',fw,Array.from({length:8},(_,i)=>{const a=i/8*Math.PI*2;return[.28,Math.cos(a)*.46,Math.sin(a)*.46]}));
+  await pust();
   // running gear
-  o.cyl=CX.map((x,i)=>{const q={};q.rod=rod(grp(G),false);q.rod.g.parent.position.x=x;q.rod.g.rotation.y=Math.PI/2;
-    q.piston=piston(G);q.piston.rotation.y=Math.PI/2;q.piston.position.x=x;q.liner=liner(G);q.liner.position.x=x;if(i===BAD){q.skadet=linerSkadet(G);q.skadet.position.x=x}q.liner.children.forEach(m=>{});q.head=head(G,i);q.head.position.x=x;return q});
+  o.cyl=[];for(let i=0;i<4;i++){const x=CX[i],q={};await pust();q.rod=rod(grp(G),false);q.rod.g.parent.position.x=x;q.rod.g.rotation.y=Math.PI/2;
+    q.piston=piston(G);q.piston.rotation.y=Math.PI/2;q.piston.position.x=x;q.liner=liner(G);q.liner.position.x=x;if(i===BAD){q.skadet=linerSkadet(G);q.skadet.position.x=x}q.liner.children.forEach(m=>{});q.head=head(G,i);q.head.position.x=x;o.cyl.push(q)};
+  await pust();
   // the damaged rod: in the drawing it is always shown broken
   const H=grp(G,[CX[BAD],0,0]);o.badH=H;o.bad=rod(H,true);o.bad.g.rotation.y=Math.PI/2;
+  await pust();
   // exhaust and turbocharger
   const ex=grp(G);o.ex=ex;mesh(cyl(.3,6.3,'x',32),'lag',ex,{p:[0,.45,-1.5]});for(const x of[-1.6,0,1.6])mesh(cyl(.35,.12,'x',32),'steel',ex,{p:[x,.45,-1.5]});
   mesh(tube([[-3.1,.45,-1.5],[-3.6,.5,-1.45],[-3.85,.8,-1.0],[-3.85,.95,-.6]],.27),'lag',ex);
