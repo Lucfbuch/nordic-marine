@@ -1,5 +1,5 @@
 /* How a survey runs, in 3D. Only on insurers.html. .lev = the browser can show it, and motion is allowed */
-.tre{position:relative;--trin:72svh;height:calc(100svh + 5.15*var(--trin));background:#0B1F3F;color:#fff}
+.tre{position:relative;scroll-margin-top:calc(-1*var(--over,0px));--trin:72svh;height:calc(100svh + 5.15*var(--trin));background:#0B1F3F;color:#fff}
 .tre:has(.tre-h){height:calc(100svh + 7.55*var(--trin))}
 .tre.lev.foldet{height:100vh;height:100svh}.foldet .tre-f{background:#fff}
 .tre-f{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 60% 38%,#17335c 0,#0B1F3F 48%,#050f22 100%)}
@@ -54,6 +54,7 @@
 }
 /* small phones */
 @media (max-width:1000px) and (orientation:portrait) and (max-height:600px){.tre ol>li,.tre-h>li{top:64%}.tre .tre-f h2{top:68px;font-size:23px}.tre-h>li{font-size:24px}.tre-b{top:47.5%}}
+@media (max-width:350px) and (max-height:600px){.tre ol>li{top:63%}.tre li strong{font-size:18px}.tre li span{font-size:15.5px;line-height:1.36;margin-top:0}}
 /* a phone on its side: text on the left, picture on the right, as on a computer */
 @media (max-width:1000px) and (max-height:560px) and (orientation:landscape){
   .tre .tre-f h2{left:20px;top:calc(var(--head) + 14px);font-size:22px}

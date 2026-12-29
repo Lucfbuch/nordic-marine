@@ -80,7 +80,7 @@ void main(){
 
 export function world(canvas,{fov=28,dpr=2,fog=true,env=1,sun=[5,9,7],shadow=9}={}){
   const R=new T.WebGLRenderer({canvas,antialias:true,alpha:true,powerPreference:'high-performance'});
-  R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.setClearColor(0,0);R.autoClear=false;
+  R.debug.checkShaderErrors=false;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.setClearColor(0,0);R.autoClear=false;
   const S=new T.Scene(),C=new T.PerspectiveCamera(fov,1,.5,400);C.layers.enable(1);
   // studio: long soft lights in a dark room, so steel gets clean highlights
   const E=new T.Scene();E.background=new T.Color(0x0a1424);
