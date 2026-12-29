@@ -346,7 +346,7 @@
   });
 
   /* Phone: long rows show their heading, and a tap opens the text. On a computer the rows are plain text again */
-  var foldes=$$('.tegn~.luft .rows:not(.aaben)>div,.svar>div:nth-child(odd)').filter(function(d){return !d.querySelector('dt a, details')});
+  var foldes=$$('.tegn~.luft .rows:not(.aaben)>div,.ydl .rows>div,.svar>div:nth-child(odd)').filter(function(d){return !d.querySelector('dt a, details')});
   function folder(){
     foldes.forEach(function(d,i){
       var dt=d.querySelector('dt'), dd=d.querySelector('dd'), k=dt.querySelector('.fold');
