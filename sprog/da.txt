@@ -2052,3 +2052,48 @@ Rødt forsyningsskib ved en offshoreplatform
 
 Supply vessel at an offshore platform
 Forsyningsskib ved en offshoreplatform
+
+The engine may be in a ship.
+Motoren kan sidde i et skib.
+
+Or in a tractor.
+Eller i en traktor.
+
+Or in a crane.
+Eller i en kran.
+
+Ringing
+Ringer op
+
+New email
+Ny mail
+
+To
+Til
+
+Subject
+Emne
+
+Main engine damage
+Skade på hovedmotor
+
+The engine has stopped. Smoke from cylinder 2. Can you come and survey it?
+Motoren er stoppet. Røg fra cylinder 2. Kan I komme og besigtige den?
+
+Send
+Send
+
+Sent
+Sendt
+
+Broken connecting rod, cylinder 2
+Knækket plejlstang, cylinder 2
+
+Crankshaft checked
+Krumtapaksel kontrolleret
+
+New parts fitted
+Nye dele monteret
+
+Test run
+Prøvekørsel

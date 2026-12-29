@@ -1,14 +1,15 @@
 /* How a survey runs, in 3D. Only on insurers.html. .lev = the browser can show it, and motion is allowed */
-.tre{position:relative;height:calc(100svh + 4*72svh);background:#0B1F3F;color:#fff}
+.tre{position:relative;--trin:72svh;height:calc(100svh + 5.15*var(--trin));background:#0B1F3F;color:#fff}
+.tre:has(.tre-h){height:calc(100svh + 6.65*var(--trin))}
 .tre-f{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:radial-gradient(120% 80% at 60% 38%,#17335c 0,#0B1F3F 48%,#050f22 100%)}
-.tre canvas{position:absolute;left:0;top:var(--head);width:100%;height:calc(100% - var(--head));opacity:0;transition:opacity .6s;touch-action:pan-y;cursor:grab}
-.tre canvas:active{cursor:grabbing}
-.tre.klar canvas{opacity:1}
+.tre-f>canvas{position:absolute;left:0;top:var(--head);width:100%;height:calc(100% - var(--head));opacity:0;transition:opacity .6s;touch-action:pan-y;cursor:grab}
+.tre-f>canvas:active{cursor:grabbing}
+.tre.klar .tre-f>canvas{opacity:1}
 .tre-f::before,.tre-f::after{content:"";position:absolute;z-index:1;left:0;right:0;pointer-events:none;opacity:var(--slor,1);transition:opacity .25s}
 .tre-f::before{top:0;height:calc(var(--head) + 90px);background:linear-gradient(#0c2342 35%,rgba(12,35,66,0))}
 .tre-f::after{display:none}
 .tre-l{z-index:1;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0}
-.tre-l path{fill:none;stroke:#E23B45;stroke-width:1.5}.tre-l circle{fill:#E23B45}
+.tre-l path{fill:none;stroke:#E23B45;stroke-width:1.5}.tre-l .hj{stroke:#fff;stroke-width:2}.tre-l circle{fill:#E23B45}
 .tre .tre-f h2{position:absolute;z-index:2;left:var(--edge);top:calc(var(--head) + clamp(28px,7vh,72px));color:#fff;font-size:clamp(32px,3.1vw,52px);transition:color .25s;pointer-events:none}
 .tre ol{pointer-events:none}
 .tre ol>li{position:absolute;z-index:2;left:var(--edge);top:44%;width:min(30%,400px);opacity:0;transform:translateY(10px);transition:opacity .22s,transform .22s cubic-bezier(.2,.7,.2,1);color:#fff}
@@ -24,20 +25,30 @@
 .tre.lev .tre-f h2{color:transparent;background:linear-gradient(to right,#fff var(--hx,300vw),var(--navy) var(--hx,300vw));-webkit-background-clip:text;background-clip:text}
 .tre .lys li,.tre .lys .tre-t{color:var(--navy)}.tre .lys li span{color:var(--ink)}
 .tre-s{display:none}
+/* the places the engine can sit in, before the first step */
+.tre-h{pointer-events:none}
+.tre-h>li{position:absolute;z-index:2;left:var(--edge);top:44%;width:min(30%,400px);font:400 clamp(30px,2.7vw,44px)/1.18 Caslon,"Libre Caslon Text",Georgia,serif;text-wrap:balance;opacity:0;transform:translateY(10px);transition:opacity .22s,transform .22s cubic-bezier(.2,.7,.2,1)}
+.tre-h>li.paa{opacity:1;transform:none;transition:opacity .38s .1s,transform .38s .1s cubic-bezier(.2,.7,.2,1)}
+/* the photos in the report */
+.tre-b{position:absolute;z-index:1;right:3%;top:calc(var(--head) + 12vh);width:min(14.5%,220px);display:grid;gap:16px;pointer-events:none}
+.tre-b canvas{position:static;width:100%;height:auto;aspect-ratio:4/3;opacity:0;transform:scale(.97);transition:opacity .2s,transform .2s;outline:1px solid var(--navy);outline-offset:4px}
+.tre-b.paa canvas{opacity:1;transform:none;transition:opacity .35s,transform .35s cubic-bezier(.2,.7,.2,1)}.tre-b.paa canvas+canvas{transition-delay:.1s}
 @media (max-width:1000px){
-  .tre{height:calc(100svh + 4*64svh)}
+  .tre{--trin:64svh}
   .tre-f::after{display:block;bottom:0;height:36%;background:linear-gradient(to top,#071326 55%,rgba(7,19,38,.86) 78%,rgba(7,19,38,0))}
   .tre .tre-f h2{left:20px;top:calc(56px + 20px);font-size:clamp(24px,7.2vw,30px)}
   .tre ol>li{left:20px;right:20px;width:auto;top:69%;min-height:0;display:grid;grid-template-columns:44px 1fr}
   .tre li i{grid-row:1/3;font-size:44px;margin:-3px 0 0}
   .tre li strong{font-size:20px}.tre li span{font-size:17px;line-height:1.45;margin-top:2px;grid-column:2}
+  .tre-h>li{left:20px;right:20px;width:auto;top:70%;font-size:clamp(25px,7vw,34px)}
+  .tre-b{left:24px;right:24px;top:52.5%;width:auto;grid-template-columns:1fr 1fr;max-width:min(420px,42svh);margin:auto}
   .tre-t{left:20px;right:20px;bottom:10px;gap:6px}.tre-t button{flex:1}
 }
 @media (max-height:560px) and (max-width:1000px){.tre ol>li{top:62%}.tre .tre-f h2{font-size:22px;top:64px}}
 /* No motion wanted, no script or no WebGL: five pictures and the same text. The pictures are not fetched otherwise */
 .tre:not(.lev){height:auto;background:#0B1F3F}
 .tre:not(.lev) .tre-f{position:static;height:auto;padding:clamp(56px,9vh,104px) var(--edge)}
-.tre:not(.lev) .tre-f::before,.tre:not(.lev) .tre-f::after,.tre:not(.lev) canvas,.tre:not(.lev) .tre-t,.tre:not(.lev) .tre-l{display:none}
+.tre:not(.lev) .tre-f::before,.tre:not(.lev) .tre-f::after,.tre:not(.lev) .tre-f>canvas,.tre:not(.lev) .tre-t,.tre:not(.lev) .tre-l,.tre:not(.lev) .tre-h{display:none}
 .tre:not(.lev) .tre-f h2{position:static}
 .tre:not(.lev) ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:36px 28px;margin-top:36px}
 .tre:not(.lev) ol>li{position:static;width:auto;opacity:1;transform:none;display:block}
