@@ -49,7 +49,7 @@
   .tre-h>li{left:20px;right:20px;width:auto;top:70%;font-size:clamp(25px,7vw,34px)}
   .tre-b{left:24px;right:24px;top:52.5%;width:auto;grid-template-columns:1fr 1fr;max-width:min(420px,42svh);margin:auto}
   .tre-n{left:auto;right:20px;bottom:12px;padding:0 14px}
-  .tre-t{left:20px;right:158px;bottom:12px;gap:6px}.tre-t button{flex:1}
+  .tre-t{left:20px;right:182px;bottom:12px;gap:6px}.tre-t button{flex:1}
 }
 /* small phones */
 @media (max-width:1000px) and (orientation:portrait) and (max-height:600px){.tre ol>li,.tre-h>li{top:64%}.tre .tre-f h2{top:68px;font-size:23px}.tre-h>li{font-size:24px}.tre-b{top:47.5%}}
