@@ -232,10 +232,8 @@ main>.hoved.lav:has(.acts){background:var(--tb);padding:22px 0 26px}
 @media (max-width:349px){.top .logo .sidenavn{font-size:12px;letter-spacing:-.01em}}
 @media (max-width:679px){.luft .stort.venstre img{object-position:0 50%}}
 
-/* Services: the drawing comes between the two long lists, and the lists fold */
-#main:has(>.tegn.hele){display:flex;flex-direction:column}
-#main:has(>.tegn.hele)>.ydl{order:1}
-#main:has(>.tegn.hele)>.baand{order:2;background:#fff}
+/* Services: one shade behind the drawing, white behind the end, and the lists fold */
+.tegn.hele~.baand{background:#fff}
 #main>.tegn.hele,.js .hele .fast,.js .hele .valgt-del{background:var(--tone)}
 #main>section.luft.medstort.ydl{padding-bottom:0}
-#main:has(>.tegn.hele)>.omraader{padding-bottom:44px}
+.omraader:has(+.tegn.hele){padding-bottom:44px}
