@@ -1,4 +1,4 @@
-// "How a survey runs": the same engine sits in a ship, a tractor and a crane, and then it fails. Someone calls, the engine is opened,
+// "How a survey runs": the same engine sits in a ship, a power plant and a crane, and then it fails. Someone calls, the engine is opened,
 // the damage is found, the report arrives, the new rod is fitted, and the engine ends as a drawing in the report.
 import {world,ss,mix,cl,camMix,T} from './kit.js';
 import {motor,CX,BAD} from './motor.js';
@@ -12,7 +12,7 @@ function start(root){
   const w=world(cv,{dpr:2});w.R.localClippingEnabled=true;w.size();const m=motor(w.S),tlf=()=>w.w<1001;
   const O=$('.tre-o>li').map(e=>e.textContent),ord={linje:O[0],ringer:O[1],ny:O[2],til:O[3],emneT:O[4],emne:O[5],brev:O[6],send:O[7],sendt:O[8],forel:O[9],fund:O[10],opf:O[11],skridt:O.slice(12,15)};
   const K0={t:[.1,2.3,0],az:.62,el:.17,w:8.8,h:9.6,fov:26},K1={t:[0,6.3,0],az:.6,el:.1,w:8,h:16.2,fov:26},K2={t:[.8,5.95,5.2],az:.12,el:.04,w:2.2,h:3.9,fov:26},K3={t:[-.1,1.75,0],az:.42,el:.13,w:8.6,h:8,fov:26},K4={t:[-.1,1.75,0],az:0,el:0,w:9.6,h:7.6,fov:4},K=[K0,K1,K2,K3,K4];
-  const KS=[{t:[-5.2,5.6,0],az:.5,el:.16,w:35,h:23,fov:26},{t:[3,3.3,0],az:.5,el:.16,w:24,h:21,fov:26},{t:[-6,8.6,0],az:.5,el:.12,w:29,h:35,fov:26}].slice(0,I);
+  const KS=[{t:[-5.2,5.6,0],az:.5,el:.16,w:35,h:23,fov:26},{t:[5.1,8.4,0],az:.5,el:.16,w:35.5,h:26,fov:26},{t:[-6,8.6,0],az:.5,el:.12,w:29,h:35,fov:26}].slice(0,I);
   const V=7,TB=1.8; // running speed, and how long the engine takes to stop
   let u=-I,s1=0,X=0,XT=0,spin=0,last=0,drag=0,dragT=0,raf=0,seen=false,cur=-9,slow=0,ur=0,t0=-1,t1=-1,fl=0,flA=false;
   // the part of the canvas that is free: [x0,y0,x1,y1] of the whole picture. p: room is kept for the phone or the photos

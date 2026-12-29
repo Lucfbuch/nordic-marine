@@ -2056,8 +2056,8 @@ Forsyningsskib ved en offshoreplatform
 The engine may be in a ship.
 Motoren kan sidde i et skib.
 
-Or in a tractor.
-Eller i en traktor.
+Or in a power plant.
+Eller i et kraftvarmeværk.
 
 Or in a crane.
 Eller i en kran.

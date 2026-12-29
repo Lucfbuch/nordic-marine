@@ -1,4 +1,4 @@
-// The same engine in a ship, a tractor and a crane. Drawn with thin lines, so the engine is seen inside.
+// The same engine in a ship, a combined heat and power plant and a crane. Drawn with thin lines, so the engine is seen inside.
 // The engine stands along x, with its flywheel at +x. Its bed is at y = -1.5.
 import {T,mix,cl,grp} from './kit.js';
 import {LineSegments2} from 'three/examples/jsm/lines/LineSegments2.js';
@@ -32,21 +32,27 @@ function skib(){const a=tegner(),X0=-23,X1=9.6;
   a.l([4.2,.12,.12],[10.6,.12,.12]).l([4.2,-.12,-.12],[10.6,-.12,-.12]).c(10.6,0,0,.4,'x',20);for(let k=0;k<4;k++){const t=k*Math.PI/2+.4,p=[];for(let i=0;i<=16;i++){const q=i/16*Math.PI*2,r=1.25+Math.cos(q)*.9,w=t+Math.sin(q)*.34;p.push([10.6+Math.sin(q)*.22,Math.cos(w)*r,Math.sin(w)*r])}a.l(...p)}
   a.pr([[11.7,3],[13.3,2.8],[13.2,-2.3],[11.9,-2.3]],-.14,.14);a.l([12.3,3,0],[12.3,6,0]);
   return a}
-function hjul(a,x,y,z,r,b,n){for(const s of[-1,1]){a.c(x,y,z+s*b,r,'z',56).c(x,y,z+s*b,r*.6,'z',40).c(x,y,z+s*b*.7,r*.22,'z',24);for(let k=0;k<6;k++){const t=k*1.0472;a.l([x+Math.cos(t)*r*.22,y+Math.sin(t)*r*.22,z+s*b*.7],[x+Math.cos(t)*r*.6,y+Math.sin(t)*r*.6,z+s*b])}}
-  for(let k=0;k<n;k++){const t=k/n*Math.PI*2,u=t+.16;a.l([x+Math.cos(t)*r,y+Math.sin(t)*r,z-b],[x+Math.cos(u)*r*1.05,y+Math.sin(u)*r*1.05,z],[x+Math.cos(t)*r,y+Math.sin(t)*r,z+b])}}
-function traktor(){const a=tegner();
-  // bonnet around the engine, with the grille at -x
-  a.pr([[-5.2,-1.9],[-5.5,4.6],[-4.7,6.2],[4.8,6.9],[4.8,-1.9]],-2.1,2.1);for(let k=0;k<7;k++)a.l([-5.24-k*.045,-1+k*.8,-1.6],[-5.24-k*.045,-1+k*.8,1.6]);
-  for(let k=0;k<6;k++)for(const s of[-2.12,2.12])a.l([-3.4+k*.62,4.9,s],[-3.1+k*.62,3.6,s]);
-  a.c(-5.45,4.2,1.35,.38,'x',20).c(-5.45,4.2,-1.35,.38,'x',20);
-  // frame, front axle, gearbox
-  a.box(-6.4,-2.9,-1.1,5,-1.9,1.1).box(-7.4,-3,-1.5,-6.4,-1.2,1.5).pr([[4.8,-2.6],[4.8,2.2],[12.6,1.6],[12.6,-2.2]],-1.3,1.3);a.box(-3.9,-3.6,-3.2,-3.1,-2.9,3.2);
-  for(const s of[-1,1]){hjul(a,-3.5,-3.3,s*3.6,2.75,.75,22);hjul(a,10.2,-1.2,s*4,4.85,1.1,28);
-    const p=[];for(let i=0;i<=16;i++){const t=mix(2.75,.35,i/16);p.push([10.2+Math.cos(t)*5.4,-1.2+Math.sin(t)*5.4])}a.l(...p.map(q=>[...q,s*2.9])).l(...p.map(q=>[...q,s*5.2])).l([...p[0],s*2.9],[...p[0],s*5.2]).l([...p[16],s*2.9],[...p[16],s*5.2])}
-  // cab, seat, steering wheel, exhaust
-  a.pr([[5.2,1.8],[5,6.9],[6,12],[12.2,12],[13,5.2],[12.4,3.4],[7,1.8]],-2.8,2.8);a.pr([[5.6,12],[5.8,12.7],[12.5,12.7],[12.8,12]],-3,3);a.l([8.6,2.2,2.82],[8.8,11.9,2.82]);a.l([8.6,2.2,-2.82],[8.8,11.9,-2.82]);
-  a.pr([[9.4,4.6],[11.4,4.5],[12.1,7.8],[11.5,7.9],[10.9,5.3],[9.4,5.4]],-.95,.95);a.l([6.1,3.6,0],[7.2,6.9,0]);{const p=[];for(let i=0;i<=28;i++){const t=i/28*Math.PI*2;p.push([7.25-Math.sin(t)*.42,6.95+Math.sin(t)*.72,Math.cos(t)*.95])}a.l(...p)}
-  for(const s of[-.17,.17])a.l([3.7+s,6.8,1.5],[3.7+s,11.4,1.5],[3.5+s*1.4,11.9,1.5]);a.c(3.7,8,1.5,.36,'y',18).c(3.7,10,1.5,.36,'y',18).l([3.34,8,1.5],[3.34,10,1.5]).l([4.06,8,1.5],[4.06,10,1.5]);
+function vaerk(){const a=tegner(),X0=-8,X1=11.5,Z=6.4;
+  // the hall: a steel frame with a pitched roof, gates and windows
+  a.box(X0,-2.3,-Z,X1,-1.5,Z);for(let k=0;k<=4;k++){const x=X0+(X1-X0)*k/4;a.l([x,-1.5,Z],[x,8.4,Z],[x,11,0],[x,8.4,-Z],[x,-1.5,-Z])}
+  for(const z of[-Z,Z])a.l([X0,8.4,z],[X1,8.4,z]);a.l([X0,11,0],[X1,11,0]);a.l([X0,9.7,3.2],[X1,9.7,3.2]).l([X0,9.7,-3.2],[X1,9.7,-3.2]);
+  a.ring([X1,-1.5,-2.6],[X1,-1.5,2.6],[X1,5,2.6],[X1,5,-2.6]);for(let k=1;k<6;k++)a.l([X1,-1.5+k*1.08,-2.6],[X1,-1.5+k*1.08,2.6]);
+  for(let k=0;k<4;k++){const x=X0+(X1-X0)*(k+.2)/4;a.ring([x,6,-Z],[x+2.9,6,-Z],[x+2.9,7.7,-Z],[x,7.7,-Z]).l([x+1.45,6,-Z],[x+1.45,7.7,-Z])}
+  // generator on the same bed, behind the flywheel
+  a.box(-3.9,-2.1,-2,10,-1.5,2);a.c(5.3,0,0,.5,'x',24).c(4.1,0,0,.5,'x',24);for(const x of[5.3,5.8,9.2,9.7])a.c(x,.15,0,x>5.5&&x<9.5?1.75:1.5,'x',44);for(let k=0;k<16;k++){const t=k/16*Math.PI*2;a.l([5.8,.15+Math.cos(t)*1.75,Math.sin(t)*1.75],[9.2,.15+Math.cos(t)*1.75,Math.sin(t)*1.75])}
+  a.box(6.4,1.8,-.8,8.6,2.8,.8).box(6,-1.5,-1.5,9,-1.3,1.5);
+  // switchboard
+  a.box(3.4,-1.5,-6,9.4,2.6,-5);for(let k=1;k<5;k++)a.l([3.4+k*1.2,-1.5,-5],[3.4+k*1.2,2.6,-5]);
+  // exhaust: from the turbocharger through the boiler to the chimney
+  const ror=(p,r)=>{for(const [y,z] of[[r,0],[-r,0],[0,r],[0,-r]])a.l(...p.map((q,i)=>{const n=p[i+1]||p[i-1],v=Math.abs(n[1]-q[1])>Math.abs(n[0]-q[0])+Math.abs(n[2]-q[2]);return v?[q[0]+y,q[1],q[2]+z]:[q[0],q[1]+y,q[2]+z]}))};
+  ror([[-3.85,5.6,-.3],[-3.85,7.4,-.3]],.34);ror([[-3.85,7.4,-.3],[-3.85,7.4,-3.2]],.34);
+  for(const x of[-7,-6.4,-1.6,-1])a.c(x,6.6,-4.3,x<-6.5||x>-1.5?.8:1.25,'x',32);for(let k=0;k<10;k++){const t=k/10*Math.PI*2;a.l([-6.4,6.6+Math.cos(t)*1.25,-4.3+Math.sin(t)*1.25],[-1.6,6.6+Math.cos(t)*1.25,-4.3+Math.sin(t)*1.25])}
+  ror([[-7,6.6,-4.3],[-10.6,6.6,-4.3]],.45);
+  for(const [y,r] of[[-2.3,1.25],[3,1.15],[8.5,1.05],[14,.98],[19.5,.9],[20.3,1.02],[20.6,1.02]])a.c(-10.8,y,-4.3,r,'y',36);for(let k=0;k<10;k++){const t=k/10*Math.PI*2;a.l([-10.8+Math.cos(t)*1.25,-2.3,-4.3+Math.sin(t)*1.25],[-10.8+Math.cos(t)*.9,19.5,-4.3+Math.sin(t)*.9])}
+  a.box(-11.9,-2.7,-5.4,-9.7,-2.3,-3.2);
+  // hot water tank and district heating pipes
+  const TX=17.6,TZ=-2,TR=4.3;for(const y of[-2.3,1.4,5.1,8.8,12.5])a.c(TX,y,TZ,TR,'y',60);for(let k=0;k<16;k++){const t=k/16*Math.PI*2;a.l([TX+Math.cos(t)*TR,-2.3,TZ+Math.sin(t)*TR],[TX+Math.cos(t)*TR,12.5,TZ+Math.sin(t)*TR],[TX,13.9,TZ])}
+  for(const y of[-.6,.4])ror([[X1,y,4.4],[TX,y,4.4]],.22),ror([[TX,y,4.4],[TX,y,2.3]],.22);
   return a}
 function kran(){const a=tegner();
   // tracks
@@ -63,7 +69,7 @@ function kran(){const a=tegner();
   a.c(B[0],B[1],.3,.75,'z',26).c(B[0],B[1],-.3,.75,'z',26).l([B[0]-.75,B[1],0],[B[0]-.75,9,0]).box(B[0]-1.3,7.6,-.4,B[0]-.2,9,.4);a.c(B[0]-.75,6.8,0,.55,'z',22,1.7,6.6);
   return a}
 export function steder(S){
-  return[skib,traktor,kran].map((f,i)=>{const a=f(),g=new LineSegmentsGeometry();g.setPositions(a.P);
+  return[skib,vaerk,kran].map((f,i)=>{const a=f(),g=new LineSegmentsGeometry();g.setPositions(a.P);
     let x0=1e9,x1=-1e9;for(let k=0;k<a.P.length;k+=3){x0=Math.min(x0,a.P[k]);x1=Math.max(x1,a.P[k])}
     const p0=new T.Plane(new T.Vector3(1,0,0),0),p1=new T.Plane(new T.Vector3(-1,0,0),0);
     const m=new LineMaterial({color:0xdfe9f8,linewidth:1.25,transparent:true,opacity:.75,fog:true,toneMapped:false,clippingPlanes:[p0,p1],depthWrite:false});
